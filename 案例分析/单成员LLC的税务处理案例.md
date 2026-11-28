@@ -485,3 +485,21 @@ Khi nào bắt đầu đáng tính bài toán này? Theo kinh nghiệm, khi lợ
 - 한국어 (초역, 원어민 감수 대기): 개인 학습 노트이며 세무 자문이 아닙니다. 구체적인 사안은 자격 있는 CPA 또는 세무 전문가와 상담하십시오.
 - Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính): Ghi chú học tập cá nhân, không phải tư vấn thuế. Vui lòng tham khảo CPA có giấy phép hoặc chuyên gia thuế cho vấn đề cụ thể.
 - हिन्दी (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित): व्यक्तिगत अध्ययन नोट; कर सलाह नहीं। विशिष्ट मामलों के लिए लाइसेंसधारी CPA या कर विशेषज्ञ से परामर्श करें।
+
+---
+
+## 补译增量（2026-11-28 13:55 轮，韩/越/印各补 1 项：核心要点 condensed 译稿，初译待校）
+
+> 本节把本篇核心要点各浓缩成一段，补齐韩／越／印三语：单成员 LLC 默认 disregarded entity、收入进所有人 Schedule C、自雇税，以及加州 $800 年税与 LLC fee 的分层。数字只用本篇已有数字，不新增。
+
+### 한국어 (初译待校)
+
+핵심 요점: 단일 구성원 LLC는 연방 소득세에서 기본값이 disregarded entity(무시되는 실체)이다. 별도 선택을 하지 않으면 회사 자체는 세법상 존재하지 않는 것으로 보아, 사업 소득과 비용이 소유주 개인의 Form 1040 Schedule C에 그대로 올라가고 개인 누진세율로 과세되며, 소유주는 자기 회사에서 W-2 급여를 받을 수 없고 자영업세(self-employment tax)를 본인이 부담한다. 캘리포니아 층은 따로 있다. 연방에서 '무시된다'고 주에서는 면제되지 않아, LLC는 매년 $800의 연간세(annual tax)를 적자 해에도 내야 하고, 여기에 캘리포니아 출처 총소득(gross income) 기준의 LLC fee가 층을 이룬다: $250,000 미만 $0, $250,000–$499,999 $900, $500,000–$999,999 $2,500, $1,000,000–$4,999,999 $6,000, $5,000,000 이상 $11,790. 본문 사례처럼 총소득이 $120,000이면 LLC fee는 $0이지만 $800 연간세는 그대로이며, 소유주는 통과 소득에 대해 캘리포니아 개인소득세도 별도로 낸다. 즉 작은 LLC의 실제 세 부담은 연방 소득세, 자영업세, 캘리포니아 $800, 주 소득세의 네 덩어리를 함께 봐야 한다. (初译待校)
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Điểm cốt lõi: LLC một thành viên, về thuế thu nhập liên bang, mặc định là disregarded entity (thực thể bị bỏ qua). Nếu không làm lựa chọn nào khác, bản thân công ty coi như không tồn tại về luật thuế, thu nhập và chi phí kinh doanh lên thẳng Schedule C của Form 1040 cá nhân của chủ sở hữu và chịu thuế theo biểu lũy tiến cá nhân; chủ sở hữu không thể tự trả lương W-2 từ công ty mình, và phải tự gánh thuế tự doanh (self-employment tax). Tầng California là riêng: liên bang «bỏ qua» không có nghĩa bang miễn trừ — LLC mỗi năm phải nộp thuế năm (annual tax) $800, kể cả năm lỗ, và trên đó là phí LLC (LLC fee) phân bậc theo tổng thu nhập nguồn California (gross income): dưới $250,000 là $0; $250,000–$499,999 là $900; $500,000–$999,999 là $2,500; $1,000,000–$4,999,999 là $6,000; từ $5,000,000 trở lên là $11,790. Như trường hợp trong bài, tổng thu nhập $120,000 thì LLC fee là $0 nhưng $800 thuế năm vẫn nộp đủ, và chủ sở hữu còn nộp thuế thu nhập cá nhân California riêng trên thu nhập xuyên thấu. Nói gọn: gánh nặng thuế thật của một LLC nhỏ phải nhìn cùng nhau bốn khối — thuế thu nhập liên bang, thuế tự doanh, $800 của California và thuế thu nhập bang. (初译待校)
+
+### हिन्दी (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)
+
+मुख्य बिंदु: एकल-सदस्य LLC संघीय आयकर में डिफ़ॉल्ट रूप से disregarded entity (अनदेखी इकाई) होती है। कोई अन्य चुनाव न किया जाए तो कंपनी स्वयं कर-क़ानून में अस्तित्वहीन मानी जाती है, व्यवसाय की आय और व्यय सीधे स्वामी के व्यक्तिगत Form 1040 के Schedule C पर चढ़ते हैं और व्यक्तिगत प्रगतिशील दरों से कर लगता है; स्वामी अपनी ही कंपनी से W-2 वेतन नहीं ले सकता और स्व-रोज़गार कर (self-employment tax) उसे स्वयं वहन करना होता है। California की परत अलग है: संघीय स्तर पर 'अनदेखा' होने से राज्य में छूट नहीं मिलती — LLC को हर वर्ष $800 वार्षिक कर (annual tax) देना होता है, हानि वाले वर्ष में भी, और उस पर California स्रोत कुल आय (gross income) के अनुसार LLC fee की परतें हैं: $250,000 से कम पर $0; $250,000–$499,999 पर $900; $500,000–$999,999 पर $2,500; $1,000,000–$4,999,999 पर $6,000; $5,000,000 या अधिक पर $11,790। लेख के उदाहरण की तरह कुल आय $120,000 हो तो LLC fee $0 है, किंतु $800 वार्षिक कर पूरा देना होगा, और स्वामी को पास-थ्रू आय पर California व्यक्तिगत आयकर भी अलग से देना होता है। संक्षेप में, एक छोटे LLC का वास्तविक कर-भार चार खंडों को साथ देखकर ही समझा जा सकता है — संघीय आयकर, स्व-रोज़गार कर, California का $800 और राज्य आयकर। (初译待校)
