@@ -74,6 +74,9 @@ Tuyên bố: Ghi chú học tập cá nhân; không phải tư vấn pháp lý, 
 
 ## 补译增量（2026-11-27 12:55 轮，韩/越/印各补 1 项：主文一核心 condensed 译稿，初译待校）
 
+### Español (初译待校)
+La Ley GENIUS (firmada en 2025) establece un marco federal para las stablecoins de pago: solo los emisores autorizados pueden emitir stablecoins de pago al público estadounidense; los emisores deben mantener reservas de al menos uno a uno en activos de alta liquidez, como efectivo en dólares y bonos del Tesoro a corto plazo, divulgar periódicamente la composición de las reservas y garantizar que los tenedores puedan rescatarlas a la par. Los activos de reserva no pueden rehipotecarse arbitrariamente, y los emisores están sujetos a obligaciones de secreto bancario y de prevención del lavado de dinero. Esta sección trata de la emisión y la solvencia, no de la declaración de impuestos del tenedor: el libro fiscal está del lado del § 61 y de la calificación como propiedad (artículo sobre recompensas en stablecoins de este repositorio). (Traducción inicial, 初译待校)
+
 ### 한국어 (초역, 初译待校)
 GENIUS 법안(2025년 서명)은 결제형 스테이블코인에 연방 틀을 세웁니다. 허가받은 발행인만 미국 대중을 상대로 결제형 스테이블코인을 발행할 수 있고, 발행인은 달러 현금과 단기 국채 같은 고유동성 자산으로 최소 1대1의 준비금을 보유하며, 준비금 구성을 정기적으로 공시하고, 보유자가 액면가로 상환받을 수 있게 보장해야 합니다. 준비금 자산을 함부로 다시 담보로 제공할 수 없고, 발행인은 은행비밀법과 자금세탁방지 의무를 집니다. 이 판이 다루는 것은 발행과 지급 능력이지 보유자의 세금 신고가 아닙니다. 세금 장부는 제61조와 재산 정성 쪽(본 저장소의 스테이블코인 보상 글)에 있습니다. (초역, 初译待校)
 

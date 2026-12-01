@@ -74,6 +74,10 @@ Tuyên bố: Ghi chú học tập cá nhân; không phải tư vấn pháp lý, 
 
 ## 补译增量（2026-11-27 06:55 轮）
 
+Español（traducción inicial, pendiente de revisión）
+
+Primero, el ejemplo de cálculo de la contabilidad en dos pasos: una recompensa que vale 200 dólares al recibirla se declara primero como 200 dólares de ingreso ordinario y se registra una base de 200 dólares; si después se vende por 210 dólares, se declaran otros 10 dólares de ganancia de capital. No basta con declarar una sola vez en el momento de la venta. Segundo, los puntos clave de los registros: anote de cada recompensa la fecha, la cantidad, el valor en dólares al recibirla y el extracto de la plataforma, y concilie todo con el Formulario 1099 a fin de año.
+
 한국어（초역, 교정 대기 중）
 
 첫째, 두 단계 회계 처리의 계산 예시입니다. 수령 시 가치가 200달러인 보상은 먼저 일반소득 200달러로 신고하고 취득가액을 200달러로 기록합니다. 이후 210달러에 팔면 추가로 자본이익 10달러를 신고합니다. 매도 시점에 한 번만 신고해서는 안 됩니다. 둘째, 기록 보관 요점입니다. 보상마다 날짜, 수량, 수령 시 달러 가치와 플랫폼 명세를 기록하고, 연말에 1099 양식과 대조해야 합니다.
@@ -87,6 +91,9 @@ Thứ nhất, ví dụ tính toán về cách hạch toán hai bước: phần t
 पहला, दो-चरण लेखांकन का गणना-उदाहरण: प्राप्ति पर 200 डॉलर मूल्य के पुरस्कार को पहले 200 डॉलर सामान्य आय के रूप में दर्ज करें और आधार 200 डॉलर लिखें; बाद में 210 डॉलर में बेचने पर अतिरिक्त 10 डॉलर पूंजीगत लाभ दर्ज करें। केवल बिक्री के समय एक बार दर्ज करना पर्याप्त नहीं है। दूसरा, अभिलेख रखने के मुख्य बिंदु: हर पुरस्कार का दिनांक, मात्रा, प्राप्ति पर डॉलर मूल्य और प्लेटफ़ॉर्म विवरण दर्ज रखें, और वर्ष के अंत में Form 1099 से मिलान करें।
 
 ## 补译增量（2026-11-27 12:55 轮，韩/越/印各补 1 项：主文一核心 condensed 译稿，初译待校）
+
+### Español (初译待校)
+En el derecho fiscal federal, una stablecoin es propiedad, no moneda, y la fuente de esa calificación es el Aviso 2014-21 del IRS (IRS Notice 2014-21). Las recompensas, reembolsos o rendimientos que una plataforma paga por mantener, hacer staking o usar stablecoins se incluyen en el ingreso ordinario del § 61 por su valor justo de mercado en dólares en el momento de recibirlos, y ese importe incluido es la base de costo de esas monedas. Ejemplo didáctico ficticio: una recompensa que vale 200 dólares al recibirla se declara primero como 200 dólares de ingreso ordinario y se registra una base de 200 dólares; si después se vende por 210 dólares, se declaran además 10 dólares de ganancia de capital. La contabilidad debe llevarse en dos tramos; no se puede declarar una sola vez en el momento de la venta. (Traducción inicial, pendiente de revisión)
 
 ### 한국어 (초역, 初译待校)
 스테이블코인은 연방 세법상 화폐가 아니라 재산이며, 출처는 IRS Notice 2014-21입니다. 플랫폼이 보유·스테이킹·사용의 대가로 주는 보상, 리베이트, 수익은 받는 시점의 달러 공정가치로 제61조 일반소득에 포함되고, 그 포함액이 그 코인의 취득 원가 기준이 됩니다. 가상 교육 예시로, 받을 때 가치가 200달러인 보상은 먼저 200달러 일반소득으로 신고하고 기준을 200달러로 기록합니다. 나중에 210달러에 팔면 10달러의 자본이득을 다시 신고합니다. 장부는 두 구간으로 나눠 기록해야 하며, 매도 시점에 한 번만 신고해서는 안 됩니다. (초역, 初译待校)
