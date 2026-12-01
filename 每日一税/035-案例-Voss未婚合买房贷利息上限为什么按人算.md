@@ -52,3 +52,23 @@ IRS 不认两人份，只给一份：上限按房算，不按人算。按 IRS �
 - 人工一手来源复核：判决原文对上引证号、案号、判决日、执笔与 2 比 1、推翻税务法院与发回重算；IRS Actions on Decisions 官方页对上 2016-02、发布日 2016-08-01 与「按纳税人逐人适用、每人最高 $1,100,000」；第 163(h)(3) 条原文对上旧上限与减半档。教学比例本地复算无误。
 - 稿件未做修改（审稿方 FAIL 全部经一手来源裁决为误报）。
 - 定稿结论：通过（Pollinations 跨模型交叉审＋判决与 IRS 一手来源人工复核与冲突裁决，2026-11-24）。
+- 六语补译（2026-11-30）：本篇原为中文单语，现补齐其余五语核心规则对照（见文末补译节），六语齐套。
+
+---
+
+## 六语对照补译（2026-11-30 补齐）
+
+### English
+For unmarried co-owners of a home, the mortgage-interest debt limits under IRC § 163(h)(3) apply per taxpayer, not per residence. In Voss v. Commissioner, 796 F.3d 1051 (9th Cir. 2015), the Ninth Circuit reversed the Tax Court (Sophy, 138 T.C. 204 (2012)) and held that each unmarried co-owner applies the limit separately — at the time, $1,000,000 of acquisition debt plus $100,000 of home-equity debt, i.e., $1,100,000 per person. The court reasoned from the statute's halved limits for married taxpayers filing separately: a per-residence reading would make that halving pointless. The IRS acquiesced in Action on Decision 2016-02. The dollar figures have since changed — acquisition debt incurred after December 15, 2017 is capped at $750,000 ($375,000 if married filing separately), made permanent in 2025 — but the per-taxpayer reading of Voss still governs. This note is information only, not tax advice.
+
+### Español（初译待校）
+Para copropietarios no casados de una vivienda, los límites de deuda del interés hipotecario del IRC § 163(h)(3) se aplican por contribuyente, no por residencia. En Voss v. Commissioner, 796 F.3d 1051 (9th Cir. 2015), el Noveno Circuito revocó al Tribunal Fiscal (Sophy, 138 T.C. 204 (2012)) y sostuvo que cada copropietario no casado aplica el límite por separado —en ese momento $1,000,000 de deuda de adquisición más $100,000 de deuda sobre el valor de la vivienda, es decir $1,100,000 por persona— apoyándose en que la ley reduce a la mitad los límites para casados que declaran por separado, lo que carecería de sentido con una lectura por residencia. El IRS aceptó el fallo en la Action on Decision 2016-02. Las cifras cambiaron después: la deuda de adquisición posterior al 15 de diciembre de 2017 tiene un tope de $750,000 ($375,000 si es casado declarando por separado), hecho permanente en 2025, pero la lectura por contribuyente de Voss sigue vigente. Nota informativa; no es asesoramiento fiscal. (初译待校)
+
+### 한국어（初译待校）
+미혼 공동소유자의 경우 IRC § 163(h)(3)의 주택담보대출 이자 채무 한도는 주택별이 아니라 납세자별로 적용됩니다. Voss v. Commissioner, 796 F.3d 1051 (9th Cir. 2015)에서 제9순회법원은 조세법원 판결(Sophy, 138 T.C. 204 (2012))을 뒤집고, 미혼 공동소유자 각자가 한도를 따로 적용한다고 판시했습니다(당시 취득채무 $1,000,000 + 주택담보채무 $100,000 = 1인당 $1,100,000). 근거는 부부 별도 신고 시 한도가 절반이 되는 규정으로, 주택별 해석이면 그 절반 규정이 무의미해진다는 것입니다. IRS는 Action on Decision 2016-02로 이를 수용했습니다. 금액은 이후 바뀌어 2017년 12월 15일 이후 취득채무 한도는 $750,000(부부 별도 신고 $375,000)로, 2025년에 영구화되었지만 Voss의 납세자별 해석은 여전히 유효합니다. 본 글은 정보 제공용이며 세무 자문이 아닙니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Đối với đồng sở hữu nhà chưa kết hôn, các giới hạn nợ của lãi vay thế chấp theo IRC § 163(h)(3) áp dụng theo từng người nộp thuế, không theo từng căn nhà. Trong Voss v. Commissioner, 796 F.3d 1051 (9th Cir. 2015), Tòa Phúc thẩm Khu vực 9 đã đảo ngược Tòa Thuế (Sophy, 138 T.C. 204 (2012)) và phán quyết mỗi đồng sở hữu chưa kết hôn áp dụng giới hạn riêng — thời điểm đó là $1,000,000 nợ mua nhà cộng $100,000 nợ trên giá trị nhà, tức $1,100,000 mỗi người — dựa trên lập luận rằng luật giảm một nửa giới hạn cho vợ chồng khai riêng, điều này sẽ vô nghĩa nếu hiểu theo căn nhà. IRS đã chấp nhận trong Action on Decision 2016-02. Các con số sau đó đã thay đổi: nợ mua nhà phát sinh sau ngày 15/12/2017 bị giới hạn ở $750,000 ($375,000 nếu vợ chồng khai riêng), được cố định vĩnh viễn vào năm 2025, nhưng cách hiểu theo từng người nộp thuế của Voss vẫn còn hiệu lực. Bài viết chỉ mang tính thông tin, không phải tư vấn thuế. (初译待校)
+
+### हिन्दी（初译待校）
+अविवाहित सह-स्वामियों के लिए IRC § 163(h)(3) के अंतर्गत बंधक ब्याज की ऋण सीमाएँ प्रति आवास नहीं, प्रति करदाता लागू होती हैं। Voss v. Commissioner, 796 F.3d 1051 (9th Cir. 2015) में नौवें सर्किट ने कर न्यायालय (Sophy, 138 T.C. 204 (2012)) को उलटते हुए कहा कि प्रत्येक अविवाहित सह-स्वामी सीमा अलग से लागू करता है — उस समय अधिग्रहण ऋण $1,000,000 और गृह-इक्विटी ऋण $100,000, अर्थात प्रति व्यक्ति $1,100,000। तर्क यह था कि विवाहित अलग-अलग दाखिलकर्ताओं के लिए सीमा आधी करने का प्रावधान प्रति-आवास व्याख्या में अर्थहीन हो जाएगा। IRS ने Action on Decision 2016-02 में इसे स्वीकार किया। राशियाँ बाद में बदलीं — 15 दिसंबर 2017 के बाद के अधिग्रहण ऋण की सीमा $750,000 (विवाहित अलग दाखिल पर $375,000) है, जिसे 2025 में स्थायी किया गया — किंतु Voss की प्रति-करदाता व्याख्या आज भी लागू है। यह केवल जानकारी है, कर सलाह नहीं। (初译待校)
