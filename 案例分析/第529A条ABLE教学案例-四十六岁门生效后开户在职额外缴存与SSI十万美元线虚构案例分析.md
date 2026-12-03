@@ -1,0 +1,83 @@
+# 第 529A 条教学案例（虚构）：46 岁门生效后开户、在职额外缴存与 SSI 十万美元线
+
+> 板块：案例分析｜个人学习笔记，不构成税务建议。本篇为全虚构教学案例，人物、金额与情节均为自编，不对应任何真实个人。法源为《国内收入法典》第 529A 条、第 2503(b) 条与 SECURE 2.0 法（2022 年）第 124 条；案例中 2026 年赠与税年度免税额 19,000 美元为假设数，实际适用以 IRS 当年公告为准。
+
+---
+
+## 一、开户资格与当年缴存：40 岁致残、46 岁门对照与 34,000 美元总缴存
+
+### 中文
+
+虚构案例：甲（虚构人物）40 岁时因病致残，残疾发生于 46 岁之前。2026 年 SECURE 2.0 法第 124 条的 46 岁门生效后，甲符合第 529A 条的残疾发生年龄要件，可以开设 ABLE 账户；对照写清：若按旧规 26 岁门，甲 40 岁才致残，残疾发生年龄超过 26 岁，本不合格——同一事实，仅因生效年份与门槛不同，结论完全相反，这是本案的第一个判断点。缴存分两笔：2026 年家人为甲缴存 19,000 美元，等于本案假设的当年联邦赠与税年度免税额（第 2503(b) 条口径；此数为算例假设，须注明以 IRS 当年公告为准），正好用满一般年度上限；甲本人在职、年薪假设 15,000 美元，且当年未参加雇主退休计划，故可再缴 ABLE-to-Work 额外额——额外额上限为本人薪酬与单人联邦贫困线两者取低者，本算例中以薪酬 15,000 美元为低者，故额外缴存 15,000 美元。当年总缴存自洽相加：19,000＋15,000＝34,000 美元。注意额外额不是把一般上限整体放大，而是一般上限之外的叠加，且以未参加雇主退休计划为前提，条件不符则额外额归零。
+
+声明：本文为个人学习笔记，不构成税务建议。
+
+### English
+
+Fictional case: A (a fictional person) became disabled through illness at age 40, so the disability began before age 46. After the age-46 gate in section 124 of the SECURE 2.0 Act took effect in 2026, A satisfies the disability-onset age requirement of section 529A and may open an ABLE account; the contrast must be stated plainly: under the old age-26 gate, a disability beginning at age 40 would have failed, because onset came after age 26 — identical facts produce the opposite conclusion solely because of the effective year and the threshold, and that is the first judgment point of this case. Contributions come in two parts: in 2026, A's family contributes $19,000, equal to this case's assumed federal gift tax annual exclusion for the year (the section 2503(b) measure; this is a case assumption and the IRS figure for the actual year controls), exactly filling the general annual cap; A is employed with assumed annual compensation of $15,000 and did not participate in an employer retirement plan that year, so A may add an ABLE-to-Work amount — capped at the lesser of A's compensation and the single-person federal poverty line, and in this example compensation of $15,000 is the lower figure, so the extra contribution is $15,000. The year's total is internally consistent: 19,000 + 15,000 = $34,000. Note that the extra amount stacks on top of the general cap rather than enlarging it, and it depends on not participating in an employer retirement plan; if that condition fails, the extra amount is zero.
+
+Disclaimer: This article is a personal study note and does not constitute tax advice.
+
+### Español (初译待校)
+
+Caso ficticio: A (personaje ficticio) quedó discapacitado por enfermedad a los 40 años, de modo que la discapacidad comenzó antes de los 46. Tras la entrada en vigor en 2026 del umbral de 46 años de la sección 124 de la Ley SECURE 2.0, A cumple el requisito de edad de inicio de la discapacidad de la sección 529A y puede abrir una cuenta ABLE; el contraste debe quedar claro: con el antiguo umbral de 26 años, una discapacidad iniciada a los 40 no habría cumplido, porque el inicio fue posterior a los 26 años — los mismos hechos producen la conclusión contraria solo por el año de vigencia y el umbral, y ese es el primer punto de juicio del caso. Las aportaciones son dos: en 2026, la familia de A aporta 19.000 dólares, igual a la exclusión anual del impuesto federal sobre donaciones supuesta en este caso para ese año (medida de la sección 2503(b); es una hipótesis del caso y rige la cifra del IRS del año real), con lo que se agota exactamente el tope anual general; A trabaja, con una remuneración anual supuesta de 15.000 dólares, y ese año no participó en un plan de jubilación del empleador, por lo que puede añadir un importe ABLE-to-Work — con tope en el menor entre su remuneración y la línea federal de pobreza para una persona, y en este ejemplo la remuneración de 15.000 dólares es la cifra menor, así que la aportación extra es de 15.000 dólares. El total del año es coherente: 19.000 + 15.000 = 34.000 dólares. Nótese que el importe extra se suma por encima del tope general en lugar de ampliarlo, y depende de no participar en un plan de jubilación del empleador; si esa condición falla, el importe extra es cero. (初译待校)
+
+Descargo de responsabilidad: Este artículo es una nota de estudio personal y no constituye asesoramiento fiscal. (初译待校)
+
+### 한국어 (初译待校)
+
+가상 사례: 갑(가상의 인물)은 40세에 질병으로 장애가 발생하여 장애 발생 시점이 46세 이전이다. 2026년 SECURE 2.0법 제124조의 46세 문턱이 시행된 뒤 갑은 제529A조의 장애 발생 연령 요건을 충족하여 ABLE 계좌를 개설할 수 있다. 대조를 분명히 적는다. 옛 26세 문턱이었다면 40세에 발생한 장애는 26세 이후 발생이므로 요건을 충족하지 못했을 것이다. 같은 사실인데도 시행 연도와 문턱이 달라 결론이 정반대가 되며, 이것이 본 사례의 첫 번째 판단 포인트이다. 납입은 두 부분이다. 2026년에 가족이 19,000달러를 납입하는데, 이는 본 사례가 가정한 그해 연방 증여세 연간 제외액(제2503(b)조 기준)과 같으며 일반 연간 상한을 정확히 채운다. 이 수치는 사례상의 가정이므로 실제 연도는 IRS 발표 수치가 기준임을 밝혀야 한다. 갑 본인은 취업 중이고 연 보수는 가정한 15,000달러이며 그해 고용주 퇴직연금에 참여하지 않았으므로 ABLE-to-Work 추가 납입을 할 수 있다. 추가액 상한은 본인 보수와 1인 연방 빈곤선 중 낮은 금액인데, 본 산례에서는 보수 15,000달러가 더 낮으므로 추가 납입은 15,000달러이다. 그해 총납입은 앞뒤가 맞는다. 19,000＋15,000＝34,000달러이다. 추가액은 일반 상한을 통째로 키우는 것이 아니라 그 위에 얹히는 것이며, 고용주 퇴직연금 미참여가 전제이므로 조건이 어긋나면 추가액은 0이 된다. (初译待校)
+
+면책 조항: 이 글은 개인 학습 노트이며 세무 조언이 아닙니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Trường hợp hư cấu: A (nhân vật hư cấu) bị khuyết tật do bệnh tật ở tuổi 40, nên khuyết tật khởi phát trước tuổi 46. Sau khi ngưỡng 46 tuổi tại mục 124 của Đạo luật SECURE 2.0 có hiệu lực vào năm 2026, A đáp ứng yêu cầu tuổi khởi phát khuyết tật của điều 529A và có thể mở tài khoản ABLE; phần đối chiếu phải viết rõ: theo ngưỡng cũ 26 tuổi, khuyết tật khởi phát ở tuổi 40 sẽ không đạt, vì khởi phát sau tuổi 26 — cùng một sự kiện nhưng kết luận ngược hẳn chỉ vì năm hiệu lực và ngưỡng khác nhau, và đó là điểm phán đoán đầu tiên của trường hợp này. Tiền đóng gồm hai phần: năm 2026, gia đình A đóng 19.000 đô la, bằng mức loại trừ hằng năm của thuế quà tặng liên bang được giả định trong trường hợp này cho năm đó (thước đo tại điều 2503(b); đây là giả định của bài toán và con số của IRS cho năm thực tế mới là căn cứ), vừa đầy giới hạn hằng năm chung; A có việc làm với thu nhập lao động giả định 15.000 đô la mỗi năm và trong năm đó không tham gia kế hoạch hưu trí của người sử dụng lao động, nên A có thể đóng thêm khoản ABLE-to-Work — tối đa bằng mức thấp hơn giữa thu nhập lao động của A và chuẩn nghèo liên bang cho một người, và trong ví dụ này thu nhập 15.000 đô la là mức thấp hơn, nên khoản đóng thêm là 15.000 đô la. Tổng số đóng trong năm tự nhất quán: 19.000 + 15.000 = 34.000 đô la. Lưu ý khoản thêm này cộng chồng lên trên giới hạn chung chứ không nới rộng giới hạn đó, và nó phụ thuộc vào điều kiện không tham gia kế hoạch hưu trí của người sử dụng lao động; nếu điều kiện không đạt, khoản thêm bằng không. (初译待校)
+
+Tuyên bố miễn trừ: Bài viết này là ghi chú học tập cá nhân, không cấu thành tư vấn thuế. (初译待校)
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन लंबित)
+
+काल्पनिक मामला: A (एक काल्पनिक व्यक्ति) 40 वर्ष की आयु में बीमारी से दिव्यांग हुआ, इसलिए दिव्यांगता 46 वर्ष से पहले शुरू हुई। 2026 में SECURE 2.0 अधिनियम की धारा 124 की 46-वर्ष सीमा प्रभावी होने के बाद, A धारा 529A की दिव्यांगता-प्रारंभ आयु-शर्त पूरी करता है और ABLE खाता खोल सकता है; तुलना स्पष्ट लिखनी चाहिए: पुरानी 26-वर्ष सीमा के तहत 40 वर्ष में शुरू हुई दिव्यांगता अयोग्य होती, क्योंकि प्रारंभ 26 वर्ष के बाद हुआ था — एक ही तथ्य, केवल प्रभावी वर्ष और सीमा बदलने से निष्कर्ष उलट जाता है, और यही इस मामले का पहला निर्णय-बिंदु है। योगदान दो भागों में है: 2026 में A के परिवार ने 19,000 डॉलर जमा किए, जो इस मामले में उस वर्ष के लिए मानी गई संघीय उपहार-कर वार्षिक छूट (धारा 2503(b) का माप; यह मामले की मान्यता है और वास्तविक वर्ष का IRS आँकड़ा ही लागू होगा) के बराबर है और सामान्य वार्षिक सीमा को ठीक पूरा करता है; A कार्यरत है, उसका माना गया वार्षिक पारिश्रमिक 15,000 डॉलर है और उस वर्ष वह नियोक्ता सेवानिवृत्ति योजना में शामिल नहीं था, इसलिए वह ABLE-to-Work अतिरिक्त राशि जमा कर सकता है — इसकी सीमा उसके पारिश्रमिक और एकल-व्यक्ति संघीय ग़रीबी रेखा में से जो कम हो, उतनी है, और इस उदाहरण में 15,000 डॉलर का पारिश्रमिक ही कम है, इसलिए अतिरिक्त योगदान 15,000 डॉलर है। वर्ष का कुल योगदान आंतरिक रूप से सुसंगत है: 19,000 + 15,000 = 34,000 डॉलर। ध्यान दें, अतिरिक्त राशि सामान्य सीमा को बढ़ाती नहीं, उसके ऊपर जुड़ती है, और यह नियोक्ता सेवानिवृत्ति योजना में शामिल न होने की शर्त पर निर्भर है; शर्त पूरी न हो तो अतिरिक्त राशि शून्य है। (प्रारंभिक अनुवाद, संशोधन लंबित)
+
+अस्वीकरण: यह लेख व्यक्तिगत अध्ययन नोट है और कर सलाह नहीं है। (प्रारंभिक अनुवाद, संशोधन लंबित)
+
+---
+
+## 二、十万美元线与提取课税：108,000 美元余额、SSI 暂停与非合格提取
+
+### 中文
+
+续写同一虚构案例（数字均为假设、自洽）：账户经缴存与增值后，余额假设达到 108,000 美元。就 SSI 资源计算而言，其中前 100,000 美元不计入 SSI 资源限额（disregard），超出部分为 108,000－100,000＝8,000 美元，该 8,000 美元计入资源；当计入资源使甲超过 SSI 资源限额时，后果是 SSI 现金给付暂停（suspension）而非终止（termination）——余额回落到线内后，给付可恢复，不必按终止程序重新申请；同时 Medicaid 资格继续，不因账户余额超过 100,000 美元而中断。提取一侧分合格与非合格：甲从账户提取用于合格残疾费用（QDE，如住房、交通、辅助技术等）的部分免税；若提取用于非合格用途，按第 529A 条第 (c) 款口径，提取中归属于收益的部分计入所得并一般另加 10% 附加税，归属于缴存本金的部分不计税（此处按考试口径谨慎表述，具体适用以法条与 IRS 当期说明为准）。本案复盘三点：资格看残疾发生年龄而非开户年龄；缴存看一般上限与 ABLE-to-Work 叠加的双层结构；福利看 100,000 美元线只管 SSI 资源、暂停不等于终止、Medicaid 不随余额中断。
+
+声明：本文为个人学习笔记，不构成税务建议。
+
+### English
+
+Continuing the same fictional case (all figures are assumptions and internally consistent): after contributions and growth, the account balance is assumed to reach $108,000. For SSI resource counting, the first $100,000 of that balance is disregarded from the SSI resource limit, and the excess is 108,000 − 100,000 = $8,000, which does count as a resource; when the counted resources push A over the SSI resource limit, the consequence is suspension, not termination, of SSI cash payments — once the balance falls back within the line, payments can resume without a fresh application under termination procedures; Medicaid eligibility continues and is not interrupted merely because the balance exceeds $100,000. Withdrawals split into qualified and nonqualified: amounts A withdraws for qualified disability expenses (QDE), such as housing, transportation, and assistive technology, are tax-free; if a withdrawal is used for a nonqualified purpose, then under the section 529A(c) framework the earnings portion of the distribution is included in income and generally bears an additional 10 percent tax, while the portion attributable to contributions is not taxed (stated cautiously in exam terms; the statute and current IRS guidance control in any real case). Three recap points: eligibility turns on the age at disability onset, not the age at account opening; contributions follow a two-layer structure of the general cap plus the ABLE-to-Work stack; and on benefits, the $100,000 line governs SSI resources only, suspension is not termination, and Medicaid does not stop with the balance.
+
+Disclaimer: This article is a personal study note and does not constitute tax advice.
+
+### Español (初译待校)
+
+Continuación del mismo caso ficticio (todas las cifras son hipótesis y coherentes entre sí): tras las aportaciones y el crecimiento, se supone que el saldo de la cuenta llega a 108.000 dólares. Para el cómputo de recursos del SSI, los primeros 100.000 dólares de ese saldo no cuentan en el límite de recursos del SSI (disregard), y el exceso es 108.000 − 100.000 = 8.000 dólares, que sí cuenta como recurso; cuando los recursos computados hacen que A supere el límite de recursos del SSI, la consecuencia es la suspensión, no la terminación, de los pagos en efectivo del SSI — cuando el saldo vuelve a situarse dentro de la línea, los pagos pueden reanudarse sin una nueva solicitud bajo el procedimiento de terminación; la elegibilidad para Medicaid continúa y no se interrumpe solo porque el saldo supere los 100.000 dólares. Los retiros se dividen en calificados y no calificados: los importes que A retira para gastos calificados de discapacidad (QDE), como vivienda, transporte y tecnología de asistencia, están libres de impuestos; si un retiro se usa con un fin no calificado, conforme al marco de la sección 529A(c), la parte del retiro atribuible a rendimientos se incluye en la renta y soporta en general un impuesto adicional del 10%, mientras que la parte atribuible a las aportaciones no tributa (formulado con cautela en términos de examen; en un caso real rigen la ley y la orientación vigente del IRS). Tres puntos de repaso: la elegibilidad depende de la edad al inicio de la discapacidad, no de la edad de apertura de la cuenta; las aportaciones siguen una estructura de dos capas, el tope general más el añadido ABLE-to-Work; y en prestaciones, la línea de 100.000 dólares solo gobierna los recursos del SSI, la suspensión no es terminación, y Medicaid no se detiene por el saldo. (初译待校)
+
+Descargo de responsabilidad: Este artículo es una nota de estudio personal y no constituye asesoramiento fiscal. (初译待校)
+
+### 한국어 (初译待校)
+
+같은 가상 사례의 계속이다(모든 숫자는 가정이며 앞뒤가 맞는다). 납입과 증가를 거쳐 계좌 잔액이 108,000달러에 도달했다고 가정한다. SSI 자원 계산에서는 그 잔액 중 처음 100,000달러가 SSI 자원 한도에서 제외되고(disregard), 초과분은 108,000－100,000＝8,000달러로 이 8,000달러는 자원에 산입된다. 산입된 자원 때문에 갑이 SSI 자원 한도를 넘으면 결과는 SSI 현금 급여의 종료(termination)가 아니라 정지(suspension)이다. 잔액이 다시 선 안으로 내려오면 급여는 종료 절차에 따른 신규 신청 없이 재개될 수 있다. 동시에 Medicaid 자격은 계속되며 계좌 잔액이 100,000달러를 넘는다는 이유만으로 중단되지 않는다. 인출은 적격과 비적격으로 나뉜다. 갑이 적격 장애 비용(QDE, 주거·교통·보조 기술 등)에 쓰려고 인출한 부분은 비과세이다. 비적격 용도로 인출하면 제529A조 (c)항의 틀에 따라 인출액 중 수익에 귀속되는 부분은 소득에 산입되고 일반적으로 10%의 추가세가 붙으며, 납입 원금에 귀속되는 부분은 과세되지 않는다(시험 기준으로 신중히 서술한 것이며, 실제 사안에서는 법령과 IRS의 현행 설명이 기준이다). 복기 세 가지: 자격은 계좌 개설 연령이 아니라 장애 발생 연령으로 판단한다. 납입은 일반 상한에 ABLE-to-Work가 얹히는 이중 구조이다. 급여에서는 100,000달러 선이 SSI 자원만을 다스리고, 정지는 종료가 아니며, Medicaid는 잔액 때문에 멈추지 않는다. (初译待校)
+
+면책 조항: 이 글은 개인 학습 노트이며 세무 조언이 아닙니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Tiếp nối cùng trường hợp hư cấu (mọi con số đều là giả định và tự nhất quán): sau khi đóng góp và tăng trưởng, giả định số dư tài khoản đạt 108.000 đô la. Trong cách tính tài sản của SSI, 100.000 đô la đầu tiên của số dư đó không tính vào giới hạn tài sản SSI (disregard), và phần vượt là 108.000 − 100.000 = 8.000 đô la, phần này được tính là tài sản; khi tài sản được tính khiến A vượt giới hạn tài sản SSI, hậu quả là khoản thanh toán tiền mặt SSI bị tạm dừng (suspension) chứ không bị chấm dứt (termination) — khi số dư quay lại trong giới hạn, khoản thanh toán có thể khôi phục mà không cần nộp đơn mới theo thủ tục chấm dứt; đồng thời tư cách hưởng Medicaid vẫn tiếp tục và không bị gián đoạn chỉ vì số dư vượt quá 100.000 đô la. Việc rút tiền chia thành đủ điều kiện và không đủ điều kiện: số tiền A rút cho chi phí khuyết tật đủ điều kiện (QDE), như nhà ở, đi lại và công nghệ hỗ trợ, được miễn thuế; nếu rút cho mục đích không đủ điều kiện, theo khung tại điều 529A(c), phần lãi trong khoản rút được tính vào thu nhập và thường chịu thêm thuế bổ sung 10%, trong khi phần thuộc về tiền đóng gốc không bị đánh thuế (trình bày thận trọng theo chuẩn đề thi; trường hợp thực tế lấy luật và hướng dẫn hiện hành của IRS làm căn cứ). Ba điểm ôn lại: tư cách xét theo tuổi khi khuyết tật khởi phát, không phải tuổi khi mở tài khoản; tiền đóng theo cấu trúc hai lớp gồm giới hạn chung cộng chồng khoản ABLE-to-Work; và về phúc lợi, mốc 100.000 đô la chỉ chi phối tài sản SSI, tạm dừng không phải chấm dứt, và Medicaid không dừng theo số dư. (初译待校)
+
+Tuyên bố miễn trừ: Bài viết này là ghi chú học tập cá nhân, không cấu thành tư vấn thuế. (初译待校)
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन लंबित)
+
+उसी काल्पनिक मामले की आगे की कड़ी (सभी आँकड़े मान्यताएँ हैं और आंतरिक रूप से सुसंगत हैं): योगदान और वृद्धि के बाद, खाते की शेष राशि 108,000 डॉलर मानी जाती है। SSI संसाधन-गणना में, उस शेष राशि के पहले 100,000 डॉलर SSI संसाधन-सीमा में नहीं गिने जाते (disregard), और अतिरिक्त भाग 108,000 − 100,000 = 8,000 डॉलर है, जो संसाधन में गिना जाता है; जब गिने गए संसाधनों से A SSI संसाधन-सीमा से ऊपर चला जाता है, तो परिणाम SSI नकद भुगतान का निलंबन (suspension) है, समाप्ति (termination) नहीं — शेष राशि के फिर से सीमा के भीतर आते ही भुगतान समाप्ति-प्रक्रिया के तहत नए आवेदन के बिना फिर शुरू हो सकता है; साथ ही Medicaid की पात्रता जारी रहती है और केवल शेष राशि के 100,000 डॉलर से अधिक होने से नहीं रुकती। निकासी योग्य और अयोग्य में बँटती है: A जो राशि योग्य दिव्यांगता व्यय (QDE), जैसे आवास, परिवहन और सहायक प्रौद्योगिकी, के लिए निकालता है वह कर-मुक्त है; यदि निकासी अयोग्य उद्देश्य के लिए हो, तो धारा 529A(c) के ढाँचे के तहत वितरण का आय-भाग आय में शामिल होता है और सामान्यतः उस पर 10% अतिरिक्त कर लगता है, जबकि योगदान-मूलधन वाला भाग करयोग्य नहीं है (परीक्षा की दृष्टि से सावधानी से कहा गया है; वास्तविक मामले में कानून और IRS का वर्तमान मार्गदर्शन ही मान्य होगा)। पुनरावलोकन के तीन बिंदु: पात्रता खाता खोलने की आयु से नहीं, दिव्यांगता शुरू होने की आयु से तय होती है; योगदान सामान्य सीमा के ऊपर ABLE-to-Work जुड़ने वाली दोहरी संरचना से चलता है; और लाभों में 100,000 डॉलर की रेखा केवल SSI संसाधनों को नियंत्रित करती है, निलंबन समाप्ति नहीं है, और Medicaid शेष राशि के कारण नहीं रुकता। (प्रारंभिक अनुवाद, संशोधन लंबित)
+
+अस्वीकरण: यह लेख व्यक्तिगत अध्ययन नोट है और कर सलाह नहीं है। (प्रारंभिक अनुवाद, संशोधन लंबित)
