@@ -65,3 +65,18 @@ Các chi tiết bổ sung như sau. Trước hết cần dựng nền chế đ�
 ### हिन्दी (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)
 
 पूरक विवरण इस प्रकार है। पहले संस्थागत पृष्ठभूमि स्पष्ट करें: qualified cost sharing arrangement (QCSA) वह संरचना है जिसमें समूह की संबंधित पार्टियाँ अमूर्त संपत्तियों का संयुक्त विकास करती हैं और लाभ-अनुपात के अनुसार लागत बाँटती हैं; 2003 के संशोधन से पूर्व के पाठ के तहत Xilinx में करदाता इसीलिए जीता था क्योंकि स्वतंत्र पक्ष वास्तव में stock-based compensation की लागत साझा नहीं करते थे — यही इस मामले का प्रस्थान बिंदु है। जब Altera और उसकी सहायक कंपनियों के बीच R&D लागत-साझेदारी को IRS ने नए नियम से समायोजित किया, तो विवाद कर-गणना से हटकर स्वयं नियम की वैधता पर आ गया। यह ठीक से पकड़ना चाहिए कि Tax Court का अमान्यकरण तर्क Chevron के पहले चरण पर नहीं, प्रशासनिक कानून पर था: Treasury ने नियम-निर्माण के दौरान टिप्पणियों में उठाए गए महत्वपूर्ण साक्ष्य और तर्क — स्वतंत्र पक्ष ऐसा लागत साझा नहीं करते, यह अनुभवजन्य प्रमाण — का उत्तर नहीं दिया था, इसलिए नियम-निर्माण अभिलेख Motor Vehicle Mfrs. Assn. v. State Farm की तर्कसंगत निर्णय-प्रक्रिया (reasoned decisionmaking) जाँच में विफल रहा। इसके विपरीत Ninth Circuit ने (2–1 से) माना कि § 482 के दूसरे वाक्य का «commensurate with income» प्राधिकार नियम का समर्थन करता है, और Treasury की व्याख्या — जो आंतरिक लागत-साझेदारी की पद्धतिगत सुसंगति पर टिकी है और जिसे स्वतंत्र पक्षों के व्यवहार से मद-दर-मद मेल खाने की आवश्यकता नहीं — APA जाँच को भी संतुष्ट करती है। व्यावहारिक निष्कर्ष दृढ़ है: QCSA रखने वाले समूहों को stock compensation को साझा लागत-पूल में डालकर कर-मॉडलिंग करनी चाहिए, सीमा-पार R&D व्यवस्थाओं के हस्तांतरण-मूल्य दस्तावेज़ नियम के वैध होने की पूर्वधारणा पर तैयार करने चाहिए, और नियम के पलटने की आशा पर स्थिति नहीं लेनी चाहिए। उद्धरण की सावधानी भी वैसी ही है: यह मामला Loper Bright के बाद भी इसीलिए उद्धृत होता है क्योंकि APA अभिलेख और तर्कसंगत जाँच पर इसकी चर्चा Chevron के भाग्य के साथ स्वतः नहीं गिरती, और 2019 के Chevron तर्क को वर्तमान ढाँचे की तरह यथावत नहीं उतारना चाहिए।
+
+
+## 补译增量（2026-12-08 13:55轮）·六语核心摘要
+
+中文：Altera Corp. v. Commissioner, 145 T.C. 91 (2015)，第九巡回 2019 年反转：税务法院全院认定要求成本分摊协议计入股票薪酬的 Reg. § 1.482-7 无效（理由说明不足），第九巡回以 Chevron 尊重推翻，规则有效——行政法理由说明标准与转让定价实体规则的交界案。
+
+English: Altera Corp. v. Commissioner, 145 T.C. 91 (2015), reversed, 926 F.3d 1061 (9th Cir. 2019): the Tax Court, reviewed by the court, invalidated Reg. § 1.482-7's stock-compensation cost-sharing rule for inadequate reasoned explanation; the Ninth Circuit reversed on Chevron deference and upheld the rule.
+
+Español（初译待校）: Altera Corp. v. Commissioner, 145 T.C. 91 (2015), revocado por el Noveno Circuito en 2019: el Tribunal Fiscal invalidó la regla del Reg. § 1.482-7 sobre compensación en acciones en acuerdos de costos compartidos; el circuito la validó por deferencia Chevron.
+
+한국어（初译待校）: Altera Corp. v. Commissioner, 145 T.C. 91 (2015), 제9순회 2019년 파기: 조세법원은 비용분담 약정에 주식보상을 포함시키는 Reg. § 1.482-7을 이유 설명 부족으로 무효화했으나, 제9순회법원은 Chevron 존중으로 이를 뒤집어 규칙을 유지했습니다.
+
+Tiếng Việt（初译待校）: Altera Corp. v. Commissioner, 145 T.C. 91 (2015), bị Khu vực 9 đảo ngược năm 2019: Tòa án Thuế tuyên vô hiệu quy tắc Reg. § 1.482-7 về đưa thù lao bằng cổ phiếu vào thỏa thuận chia sẻ chi phí; tòa phúc thẩm giữ lại quy tắc theo nguyên tắc tôn trọng Chevron.
+
+हिन्दी（初译待校）: Altera Corp. v. Commissioner, 145 T.C. 91 (2015), नौवें सर्किट द्वारा 2019 में उलटा गया: कर न्यायालय ने लागत-साझेदारी में स्टॉक मुआवज़े को शामिल करने वाले Reg. § 1.482-7 को अमान्य ठहराया था; सर्किट ने Chevron सम्मान के आधार पर नियम को बरकरार रखा।
