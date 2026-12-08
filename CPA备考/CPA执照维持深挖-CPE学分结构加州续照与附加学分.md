@@ -160,3 +160,13 @@ Thứ nhất, giới hạn theo hình thức học: tự học (self-study) có 
 ### हिन्दी (初译待校)
 
 पहला, प्रारूप-सीमाएँ: स्व-अध्ययन (self-study) से पूरे क्रेडिट मिल सकते हैं पर समापन परीक्षा में 90% या अधिक अंक चाहिए; अध्यापन क्रेडिट अधिकतम 50% और लेख-प्रकाशन अधिकतम 25% तक ही गिने जाते हैं। पूर्णता प्रमाणपत्र और अंक-अभिलेख 5 वर्ष तक रखने होते हैं ताकि CBA की यादृच्छिक जाँच में दिखाए जा सकें। दूसरा, Regulatory Review की लय: हर 6 वर्ष में CBA-अनुमोदित सूची का 2-घंटे का पाठ्यक्रम पूरा करना होता है, उत्तीर्ण सीमा वहाँ भी 90% है, और यह हर चक्र के 4-घंटे नैतिकता पाठ्यक्रम का विकल्प नहीं है — दोनों मदें 80 घंटों के भीतर ही हैं, अतिरिक्त नहीं। (初译待校)
+
+
+## 补译增量（2026-12-08 01:55轮：五语补齐核心摘要，正文原有段落未改动）
+
+- 中文：加州 CPA 续照以两年为周期完成继续教育学分（CPE），含伦理等指定类别；执照维持与 CPE 记录保存是续照审查的核心。
+- English: California CPA renewal runs on a two-year cycle of continuing professional education (CPE), including designated categories such as ethics; CPE record retention is central to renewal audits.
+- Español（初译待校）：La renovación de la licencia CPA en California sigue un ciclo de dos años de educación continua (CPE), con categorías designadas como ética; conservar los registros de CPE es central en las auditorías de renovación.
+- 한국어（初译待校）：캘리포니아 CPA 갱신은 윤리 등 지정 범주를 포함한 2년 주기의 CPE로 이루어지며, CPE 기록 보관이 갱신 심사의 핵심입니다.
+- Tiếng Việt（初译待校）：Gia hạn CPA tại California theo chu kỳ hai năm CPE, gồm các hạng mục chỉ định như đạo đức; lưu giữ hồ sơ CPE là trọng tâm của kiểm tra gia hạn.
+- हिन्दी（初译待校）：कैलिफ़ोर्निया CPA नवीनीकरण दो-वर्षीय CPE चक्र पर चलता है, जिसमें नैतिकता जैसी निर्दिष्ट श्रेणियाँ शामिल हैं; CPE अभिलेख रखना नवीनीकरण ऑडिट का केंद्र है।
