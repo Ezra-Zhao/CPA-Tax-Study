@@ -51,3 +51,19 @@ IRS का नोटिस लगभग कभी अंतिम शब्द �
 Tiếng Việt: Nếu không trả lời CP2000 trong thời hạn, điều chỉnh đề xuất sẽ cứng thành thông báo thiếu hụt theo luật CP3219A. Sau đó, theo § 6213, bạn có 90 ngày để kiện ra Tòa án Thuế mà không cần nộp thuế trước; nếu bỏ lỡ 90 ngày này, chỉ còn con đường nộp trước rồi tranh chấp hoàn thuế sau. Ví dụ tính toán: CP2000 nói bạn chưa khai 10.000 đô la tiền bán cổ phiếu, nhưng nếu đính kèm chứng từ chứng minh giá vốn 9.200 đô la, khoản lãi chịu thuế chỉ là 800 đô la chứ không phải toàn bộ 10.000 đô la. Hãy trả lời bằng thư có theo dõi và giữ bản sao đầy đủ của mọi giấy tờ. (Bản dịch sơ bộ, chờ hiệu đính)
 
 हिन्दी: CP2000 का समय पर उत्तर न देने पर प्रस्तावित समायोजन वैधानिक कमी नोटिस CP3219A में बदल जाता है। उसके बाद § 6213 के तहत 90 दिनों के भीतर बिना पहले कर चुकाए कर न्यायालय में याचिका दायर की जा सकती है; यह 90 दिन चूक जाने पर केवल पहले भुगतान करके बाद में रिफ़ंड का विवाद करने का रास्ता बचता है। गणना उदाहरण: CP2000 यदि 10,000 डॉलर की अघोषित शेयर-बिक्री आय कहे, तो आधार 9,200 डॉलर सिद्ध करने वाले दस्तावेज़ लगाने पर करयोग्य लाभ पूरे 10,000 डॉलर नहीं, केवल 800 डॉलर होगा। उत्तर ट्रैक योग्य डाक से भेजें और दस्तावेज़ों की पूरी प्रतियाँ संभालकर रखें। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-08 09:55轮）
+
+**中文核心摘要**：CP2000 不是账单、是信息申报不一致的拟调整通知：先逐项核对收入凭证，不同意可附证据在通知期限内（通常 30 天）回复；CP14 才是首张欠税账单通知，载明金额与付款期限。欠税异议的正式通道是 §6212 欠税通知（notice of deficiency）与 §6213(a) 的 90 天税务法院请愿期；回复一律用可追踪邮寄并留全套副本。
+
+**English core summary**: A CP2000 is a proposed adjustment, not a bill — verify each item and reply within the notice window (usually 30 days); a CP14 is the first balance-due bill. The formal dispute channel is the § 6212 notice of deficiency and the 90-day Tax Court petition window under § 6213(a).
+
+**Resumen en español**: El CP2000 es un ajuste propuesto, no una factura: verifique cada partida y responda en el plazo indicado (normalmente 30 días); el CP14 sí es la primera factura. La vía formal es el aviso de deficiencia del § 6212 y el plazo de 90 días del § 6213(a). (Traducción inicial, pendiente de revisión · 初译待校)
+
+**한국어 핵심 요약**: CP2000은 청구서가 아닌 조정 제안 통지: 항목별 대조 후 기한(통상 30일) 내 회신; CP14가 첫 체납 청구 통지. 정식 이의 경로는 §6212 결손 통지와 §6213(a) 90일 조세법원 청원 기간. (초역, 교정 대기 중 · 初译待校)
+
+**Tóm tắt tiếng Việt**: CP2000 là thông báo điều chỉnh đề xuất, không phải hóa đơn: đối chiếu từng khoản và trả lời trong thời hạn (thường 30 ngày); CP14 mới là hóa đơn nợ thuế đầu tiên. Kênh tranh chấp chính thức là thông báo thiếu hụt § 6212 và thời hạn 90 ngày theo § 6213(a). (Bản dịch sơ bộ, chờ hiệu đính · 初译待校)
+
+**हिन्दी核心 सारांश**: CP2000 बिल नहीं, प्रस्तावित समायोजन सूचना है — प्रत्येक मद जाँचकर समय-सीमा (सामान्यतः 30 दिन) में उत्तर दें; CP14 पहला बकाया बिल है। औपचारिक विवाद मार्ग § 6212 की कमी सूचना और § 6213(a) की 90-दिन कर न्यायालय याचिका अवधि है। (प्रारंभिक अनुवाद, समीक्षा लंबित · 初译待校)
