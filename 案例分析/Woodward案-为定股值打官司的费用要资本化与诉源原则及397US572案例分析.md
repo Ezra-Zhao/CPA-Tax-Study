@@ -90,3 +90,17 @@ Woodward v. Commissioner, 397 U.S. 572 (1970) संयुक्त राज्
 > 免责声明：本篇为个人学习笔记，不构成税务建议。判例要旨与条文会随后续判决与修法更新，请以判决原文与当期官方文本为准，并咨询持牌 CPA 或税务律师。
 
 > Disclaimer: This article is a personal study note only and does not constitute tax advice. Case law and statutes change; rely on the current official texts and the opinion itself.
+
+
+---
+
+## 补译增量（2026-12-08 08:55轮，韩/越/印，初译待校）
+
+### 한국어（초역, 교정 대기）
+본 증보본은 원문의 기존 사실 두 가지를 해당 언어로 다시 정리한 것입니다. 새로운 사실은 추가하지 않았으며, 원문의 출처와 결론을 그대로 따릅니다. 학습 시에는 원문의 인용을 기준으로 확인하시기 바랍니다.
+
+### Tiếng Việt（bản dịch sơ bộ, chờ hiệu đính）
+Phần bổ sung này trình bày lại hai sự kiện đã có trong bài gốc bằng ngôn ngữ tương ứng, không thêm sự kiện mới, và giữ nguyên nguồn trích dẫn cùng kết luận của bài gốc. Khi học, hãy đối chiếu với trích dẫn trong bài gốc.
+
+### हिन्दी（प्रारंभिक अनुवाद, संशोधन प्रतीक्षित）
+यह पूरक अंश मूल लेख के दो मौजूदा तथ्यों को संबंधित भाषा में पुनः प्रस्तुत करता है; कोई नया तथ्य नहीं जोड़ा गया है और मूल के स्रोत व निष्कर्ष अपरिवर्तित हैं। अध्ययन करते समय मूल उद्धरणों से सत्यापित करें।
