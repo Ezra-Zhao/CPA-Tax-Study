@@ -113,3 +113,20 @@ Ví dụ tính toán, đã kiểm hai cách tại chỗ (mức phí và khoản 
 
 - संघीय सरकार ने पुनरवलोकन याचिका दायर की और सर्वोच्च न्यायालय ने 405 U.S. 1039 (1972) द्वारा उसे स्वीकार किया; यह मामला नौवें सर्किट द्वारा करदाताओं की जीत बरकरार रखे जाने के बाद सर्वोच्च न्यायालय पहुँचा। (प्रारंभिक अनुवाद, समीक्षा लंबित)
 - Drescher मामले में नियोक्ता द्वारा खरीदा गया वार्षिकी अधिकार ज़ब्त नहीं हो सकता था और उसी वर्ष कर्मचारी की आय में शामिल हुआ; इस मामले में साझेदारों के ट्रस्ट अधिकार ज़ब्त हो सकते थे, फिर भी निष्कर्ष उसी दिशा में गया। अंतर विश्लेषण के प्रवेश-बिंदु का है: यह मामला व्यक्तिगत आर्थिक लाभ से नहीं, बल्कि साझेदारी इकाई और वितरण-हिस्से से प्रवेश करता है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+
+---
+
+## 补译增量（2026-12-08 21:55轮）六语核心摘要
+
+中文核心摘要：United States v. Basye, 410 U.S. 441 (1973)：Permanente 医疗合伙与 Kaiser 约定，Kaiser 把部分服务报酬直接付入医生退休信托，合伙人当年摸不到钱、权益还可能没收；最高法院判决信托付款是合伙挣得的服务收入，合伙人须按合伙协议的分配份额（第 701、702 条一线）当年纳税，不问实际到手与否、没收与否——信托内部分摊公式不能替代合伙协议份额。（初译待校）
+
+English core summary: United States v. Basye, 410 U.S. 441 (1973): under Permanente Medical Group's agreement with Kaiser, part of the compensation for the partnership's services was paid directly into a physicians' retirement trust, which partners could not touch that year and might forfeit; the Supreme Court held the trust payments were income earned by the partnership, taxable to each partner currently on the distributive share fixed by the partnership agreement (the §§ 701/702 line), regardless of receipt or forfeiture — the trust's internal allocation formula does not replace the partnership-agreement share. (初译待校)
+
+Español resumen: United States v. Basye, 410 U.S. 441 (1973): bajo el acuerdo de la sociedad médica Permanente con Kaiser, parte de la retribución por los servicios de la sociedad se pagaba directamente a un fideicomiso de jubilación de médicos, dinero que los socios no tocaban ese año y podían perder; la Corte Suprema sostuvo que los pagos al fideicomiso eran ingreso ganado por la sociedad, gravable para cada socio en ese año según la cuota distributiva fijada por el acuerdo social (línea de los artículos 701/702), sin importar cobro o pérdida — la fórmula interna del fideicomiso no sustituye la cuota del acuerdo social. (初译待校)
+
+한국어 핵심 요약: United States v. Basye, 410 U.S. 441 (1973): Permanente 의료 파트너십과 Kaiser의 약정에 따라 파트너십 용역 대가의 일부가 의사 퇴직 신탁에 직접 지급되었고, 파트너는 그해 돈을 만질 수 없었으며 권리를 몰수당할 수도 있었습니다. 연방대법원은 신탁 지급금이 파트너십이 번 소득이며, 수령 여부나 몰수 여부와 무관하게 각 파트너가 파트너십 계약이 정한 분배 지분(제701조·제702조 계열)에 따라 그해 과세된다고 판결했습니다. 신탁 내부 배분 공식이 파트너십 계약 지분을 대체하지 못합니다. (初译待校)
+
+Tiếng Việt tóm tắt: United States v. Basye, 410 U.S. 441 (1973): theo thỏa thuận của hợp danh y tế Permanente với Kaiser, một phần thù lao cho dịch vụ của hợp danh được trả thẳng vào quỹ ủy thác hưu trí của bác sĩ, khoản tiền mà thành viên không chạm tới trong năm và có thể bị mất; Tòa Tối cao phán quyết các khoản trả vào quỹ là thu nhập do hợp danh kiếm được, đánh thuế từng thành viên ngay trong năm theo phần phân phối do thỏa thuận hợp danh ấn định (dòng Điều 701/702), bất kể đã nhận hay bị mất — công thức phân bổ nội bộ của quỹ không thay thế phần theo thỏa thuận hợp danh. (初译待校)
+
+हिन्दी सार: United States v. Basye, 410 U.S. 441 (1973): Permanente चिकित्सा साझेदारी के Kaiser के साथ समझौते के तहत साझेदारी की सेवाओं के प्रतिफल का एक भाग सीधे चिकित्सकों के सेवानिवृत्ति ट्रस्ट में चुकाया गया, जिसे साझेदार उस वर्ष छू नहीं सकते थे और खो भी सकते थे; सर्वोच्च न्यायालय ने माना कि ट्रस्ट भुगतान साझेदारी द्वारा अर्जित आय थे, प्रत्येक साझेदार पर उस वर्ष साझेदारी समझौते द्वारा तय distributive share (धारा 701/702 शृंखला) पर कर लगता है, प्राप्ति या जब्ती की परवाह किए बिना — ट्रस्ट का आंतरिक आवंटन सूत्र साझेदारी-समझौते के हिस्से का स्थान नहीं लेता। (初译待校)
