@@ -293,3 +293,20 @@ IAS 33 और ASC 260 मोटे तौर पर अभिसरित है
 > Lưu ý: Đây là ghi chú học tập cá nhân, không phải tư vấn thuế, kế toán hay đầu tư; xử lý cụ thể căn cứ vào văn bản chuẩn mực hiện hành và ý kiến chuyên môn. (bản dịch sơ bộ·待校)
 >
 > अस्वीकरण: ये व्यक्तिगत अध्ययन नोट हैं और कर, लेखा या निवेश सलाह नहीं हैं; किसी विशिष्ट व्यवहार के लिए मानकों के वर्तमान पाठ और पेशेवर सलाह को आधार बनाएँ। (प्रारंभिक अनुवाद·待校)
+
+
+---
+
+## 补译增量（2026-12-09 03:55轮）
+
+中文核心摘要：ASC 260 每股收益分两层：基本 EPS =（净利润 − 优先股股利）÷ 加权平均普通股股数；稀释 EPS 在此之上假想所有稀释性潜在普通股都转成普通股——期权与认股权证用库藏股法（假定行权所得按平均市价回购股票，只把净增股数计入分母），可转换证券用假设转换法（分子加回税后利息或优先股股利、分母加上转换股数）；反稀释的证券必须剔除，亏损期间潜在普通股一律反稀释、不计入。个人学习笔记，不构成税务或投资建议。
+
+English core summary: ASC 260 computes EPS in two layers: basic EPS equals (net income minus preferred dividends) divided by weighted-average common shares; diluted EPS assumes all dilutive potential common shares convert — options and warrants use the treasury stock method (assumed proceeds repurchase shares at the average market price, only the net share increase enters the denominator), and convertibles use the if-converted method (add back after-tax interest or preferred dividends to the numerator and converted shares to the denominator). Antidilutive securities are excluded, and in a loss period all potential shares are antidilutive. Personal study notes, not tax or investment advice.
+
+Resumen en español: el ASC 260 calcula el EPS en dos capas: el básico es (ingreso neto menos dividendos preferentes) dividido entre el promedio ponderado de acciones comunes; el diluido supone la conversión de todas las acciones potenciales dilutivas: opciones y warrants con el método de acciones en tesorería (el producto del ejercicio recompra acciones al precio medio y solo entra el aumento neto) y convertibles con el método de conversión supuesta (se suma el interés después de impuestos al numerador y las acciones convertidas al denominador). Los valores antidilutivos se excluyen, y en periodos de pérdida todo valor potencial es antidilutivo. (初译待校)
+
+한국어 핵심 요약: ASC 260의 주당이익은 두 층입니다: 기본 EPS는 (순이익 − 우선주 배당) ÷ 가중평균 보통주 주식수이고, 희석 EPS는 희석성 잠재 보통주가 모두 전환된다고 가정합니다 — 옵션·워런트는 자사주법(행사 대금으로 평균 시가에 자사주를 산다고 가정하고 순증가 주식수만 분모에 가산), 전환증권은 전환가정법(세후 이자나 우선주 배당을 분자에 더하고 전환 주식수를 분모에 가산)을 씁니다. 반희석 증권은 제외하고, 손실 기간에는 모든 잠재 주식이 반희석입니다. (初译待校)
+
+Tóm tắt cốt lõi tiếng Việt: ASC 260 tính EPS hai lớp: EPS cơ bản bằng (lãi ròng trừ cổ tức ưu đãi) chia cho số cổ phiếu phổ thông bình quân gia quyền; EPS pha loãng giả định mọi cổ phiếu tiềm năng gây pha loãng đều chuyển đổi — quyền chọn và chứng quyền dùng phương pháp cổ phiếu quỹ (tiền thu giả định mua lại cổ phiếu theo giá thị trường trung bình, chỉ phần tăng ròng vào mẫu số), chứng khoán chuyển đổi dùng phương pháp nếu-chuyển-đổi (cộng lại lãi sau thuế vào tử số và cổ phiếu chuyển đổi vào mẫu số). Chứng khoán chống pha loãng bị loại, và trong kỳ lỗ mọi cổ phiếu tiềm năng đều chống pha loãng. (初译待校)
+
+हिन्दी मूल सारांश: ASC 260 EPS की दो परतें गिनता है: मूल EPS = (शुद्ध आय − अधिमान्य लाभांश) ÷ भारित-औसत सामान्य शेयर; तनुकृत EPS सभी तनुकारक संभावित सामान्य शेयरों के रूपांतरण की कल्पना करता है — विकल्प व वारंट के लिए कोषागार-शेयर विधि (प्राप्ति से औसत बाज़ार मूल्य पर पुनर्खरीद मानी जाती है, केवल शुद्ध वृद्धि हर में जाती है) और परिवर्तनीय प्रतिभूतियों के लिए यदि-परिवर्तित विधि (कर-पश्चात ब्याज अंश में, परिवर्तित शेयर हर में जुड़ते हैं)। प्रतितनुकारक प्रतिभूतियाँ बाहर रहती हैं, और हानि-अवधि में सभी संभावित शेयर प्रतितनुकारक होते हैं। (初译待校)
