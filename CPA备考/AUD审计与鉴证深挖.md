@@ -368,3 +368,19 @@ Phần AUD kéo dài 4 giờ, gồm câu hỏi trắc nghiệm và mô phỏng t
 ### हिन्दी（初译待校）
 
 AUD खंड 4 घंटे का होता है, जिसमें बहुविकल्पीय प्रश्न और task-based simulations (TBS) होते हैं; AICPA blueprint में लेखापरीक्षा निष्पादन और साक्ष्य मूल्यांकन का भार सबसे अधिक है। उत्तर लिखते समय पहले materiality और audit risk का संबंध स्थापित करना, फिर प्रक्रिया चुनना सुरक्षित क्रम है।
+
+## 补译增量（2026-12-09 09:55轮）
+
+核心摘要：AICPA 的 AU-C 澄清审计准则管非发行人审计：审计提供的是合理保证（reasonable assurance）而非绝对保证，目标是对财务报表整体是否不存在重大错报发表意见；计划、风险评估、证据充分适当性与审计报告措辞均按 AU-C 分节走，加州考生另注意州会计委员会的执照衔接。
+
+Core summary: The AICPA's clarified AU-C sections govern audits of nonissuers: an audit provides reasonable, not absolute, assurance, and its objective is an opinion on whether the financial statements as a whole are free of material misstatement; planning, risk assessment, sufficiency and appropriateness of evidence, and report wording follow the AU-C sections, with California candidates also noting State Board of Accountancy licensure links. (English core summary)
+
+Resumen: las secciones AU-C aclaradas del AICPA rigen las auditorías de no emisores: la auditoría ofrece seguridad razonable, no absoluta, y su objetivo es opinar si los estados financieros en conjunto están libres de incorrección material; la planificación, la evaluación de riesgos, la suficiencia de la evidencia y la redacción del informe siguen las AU-C, con la conexión de licencia de la Junta de Contabilidad de California. (初译待校)
+
+핵심 요약: AICPA의 AU-C 명확화 감사기준은 비상장(비발행인) 감사를 규율한다. 감사는 절대적이 아닌 합리적 확신(reasonable assurance)을 제공하며, 목표는 재무제표 전체에 중요한 왜곡표시가 없는지에 대한 의견 표명이다. 계획, 위험 평가, 증거의 충분성·적합성, 보고서 문안은 AU-C 절을 따르고, 캘리포니아 응시자는 주 회계위원회 면허 연계를 함께 본다. (初译待校)
+
+Tóm tắt cốt lõi: các phần AU-C đã làm rõ của AICPA điều chỉnh kiểm toán của đơn vị không phát hành: kiểm toán cung cấp bảo đảm hợp lý, không phải tuyệt đối, và mục tiêu là ý kiến về việc báo cáo tài chính tổng thể có sai sót trọng yếu hay không; lập kế hoạch, đánh giá rủi ro, tính đầy đủ và phù hợp của bằng chứng và cách diễn đạt báo cáo đều theo các phần AU-C, thí sinh California lưu ý thêm liên kết cấp phép của Hội đồng Kế toán bang. (初译待校)
+
+मुख्य सार: AICPA के स्पष्ट AU-C खंड ग़ैर-जारीकर्ताओं के ऑडिट को नियंत्रित करते हैं: ऑडिट उचित (reasonable) आश्वासन देता है, पूर्ण नहीं, और इसका उद्देश्य यह राय देना है कि वित्तीय विवरण समग्र रूप से महत्वपूर्ण ग़लतबयानी से मुक्त हैं या नहीं; योजना, जोखिम आकलन, साक्ष्य की पर्याप्तता व उपयुक्तता और रिपोर्ट की भाषा AU-C खंडों के अनुसार चलती है, कैलिफ़ोर्निया अभ्यर्थी राज्य लेखा बोर्ड के लाइसेंस संबंध भी नोट करें। (初译待校)
+
+声明：本文为个人学习笔记，不构成专业建议。
