@@ -162,3 +162,20 @@ Bổ sung 2 (nối với luật thành văn hiện hành — hai cổng của Đ
 पूरक 1 (24 दिन और 3 आधार-अंक की संवेदनशीलता गणना): कर न्यायालय ने जिस संवेदनशीलता को देखा, उसे फिर से गिनें: 175,000,000 डॉलर पर 0.03% (3 आधार अंक) और 24/365 लगाने से लगभग 3,452 डॉलर आते हैं, जो न्यायालय के निर्धारित लगभग 3,500 डॉलर से मेल खाते हैं; इस पर Colgate पक्ष का 17.07% हिस्सा लगाने से लगभग 600 डॉलर बनते हैं (3,500 × 17.07% ≈ 597 डॉलर)। लाखों डॉलर की लेनदेन लागत के सामने रखते ही व्यावसायिक उद्देश्य का मात्रात्मक आधार ग़ायब हो जाता है।
 
 पूरक 2 (वर्तमान संहिताबद्ध कड़ी — § 7701(o) के दो द्वार और § 6662(b)(6) का कठोर दायित्व): 2010 के संहिताकरण के बाद आर्थिक सार को § 7701(o) के दोनों द्वार एक साथ पार करने होते हैं: संबंधित लेनदेन कर के अलावा करदाता की आर्थिक स्थिति को सारतः बदले, और करदाता के पास उस लेनदेन का सारभूत ग़ैर-कर उद्देश्य हो; दोनों में से एक भी छूटे तो परीक्षण विफल। आर्थिक सार के आधार पर अस्वीकृत कटौती पर § 6662(b)(6) का कठोर-दायित्व दंड लगता है: विवरणी पर प्रकट करने पर 20%, न करने पर 40%, और § 6664(c) का उचित-कारण बचाव इस प्रकार के लेनदेन के लिए उपलब्ध नहीं है।
+
+
+---
+
+## 补译增量（2026-12-08 20:55轮）六语核心摘要
+
+中文核心摘要：ACM Partnership v. Commissioner：税务法院（T.C. Memo. 1997-115）认定或有分期出售交易缺乏经济实质、所制造的税务损失不可扣除，第三巡回法院 1998 年维持（157 F.3d 231）——本案是经济实质原则在合伙避税交易中的标志性适用，判旨看交易有无真实经济风险与非税目的。（初译待校）
+
+English core summary: ACM Partnership v. Commissioner: the Tax Court (T.C. Memo. 1997-115) held that a contingent installment sale transaction lacked economic substance and the manufactured tax loss was not deductible; the Third Circuit affirmed in 1998 (157 F.3d 231) — a landmark application of the economic-substance doctrine to partnership tax shelters, turning on real economic risk and non-tax purpose. (初译待校)
+
+Español resumen: ACM Partnership v. Commissioner: el Tribunal Fiscal (T.C. Memo. 1997-115) sostuvo que una venta a plazos contingente carecía de sustancia económica y la pérdida fiscal fabricada no era deducible; el Tercer Circuito confirmó en 1998 (157 F.3d 231), aplicación emblemática de la doctrina de sustancia económica a refugios fiscales de sociedades. (初译待校)
+
+한국어 핵심 요약: ACM Partnership v. Commissioner: 조세법원은 (T.C. Memo. 1997-115) 조건부 할부 판매 거래에 경제적 실질이 없어 인위적으로 만든 세무 손실은 공제할 수 없다고 했고, 제3순회법원이 1998년 이를 유지했습니다(157 F.3d 231). 실제 경제적 위험과 비세무 목적을 본, 파트너십 조세 회피 거래에 대한 경제 실질 원칙의 대표적 적용입니다. (初译待校)
+
+Tiếng Việt tóm tắt: ACM Partnership v. Commissioner: Tòa Thuế (T.C. Memo. 1997-115) phán quyết giao dịch bán trả góp có điều kiện thiếu thực chất kinh tế và khoản lỗ thuế được tạo ra không được khấu trừ; Tòa Phúc thẩm Khu vực 3 giữ nguyên năm 1998 (157 F.3d 231) — áp dụng tiêu biểu của học thuyết thực chất kinh tế đối với giao dịch tránh thuế qua hợp danh. (初译待校)
+
+हिन्दी सार: ACM Partnership v. Commissioner: कर न्यायालय (T.C. Memo. 1997-115) ने माना कि आकस्मिक किस्त बिक्री लेन-देन में आर्थिक सार नहीं था और बनाया गया कर नुकसान कटौती योग्य नहीं; तीसरे सर्किट ने 1998 में पुष्टि की (157 F.3d 231) — साझेदारी कर-आश्रयों पर आर्थिक सार सिद्धांत का प्रमुख अनुप्रयोग। (初译待校)
