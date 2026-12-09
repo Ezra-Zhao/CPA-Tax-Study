@@ -333,3 +333,19 @@ This article is a personal study note, not tax, financial, or legal advice. Span
 Bài viết này là ghi chú học tập cá nhân, không phải tư vấn thuế, tài chính hay pháp lý. Với việc cụ thể, hãy tham vấn CPA có giấy phép hoặc luật sư thuế. Bản dịch tiếng Việt là bản dịch học tập, chờ người bản ngữ hiệu đính.
 
 यह लेख एक व्यक्तिगत अध्ययन नोट है और कर, वित्तीय या कानूनी सलाह नहीं है। विशिष्ट मामलों के लिए लाइसेंसधारी CPA या कर वकील से परामर्श करें। हिन्दी अनुवाद एक अध्ययन अनुवाद है, मूल-भाषी समीक्षा लंबित है।
+
+---
+
+## 补译增量（2026-12-08 17:55轮）
+
+中文核心摘要：REG 是 CPA Evolution 三门 Core 之一，卷面由联邦税法主线、商法与职业伦理构成；复习顺序先抓财产交易与基数，再轮转个人税与实体税，最后收口商法与伦理程序。核心纪律只有一条：每个数字都要落到法条或 AICPA 蓝图口径上——基数、持有期与定性决定后续一切计算，及格线是 75 分（scaled score）。本节为全篇核心摘要的六语对照补译，不改动原文任何段落。
+
+English core summary: REG is one of the three Core sections of CPA Evolution, built on a federal-tax spine with business law and professional ethics around it. The study order that works is property transactions and basis first, then individual and entity taxation in rotation, and finally business law and ethics procedures. One discipline governs everything: every number must land on a Code section or the AICPA Blueprints — basis, holding period, and character drive every later computation — and the passing line is a scaled score of 75. This section is a six-language core-summary supplement; it changes no paragraph of the original text.
+
+Resumen central en español (初译待校): REG es una de las tres secciones Core de CPA Evolution, construida sobre una columna de impuesto federal con derecho mercantil y ética profesional alrededor. El orden de estudio eficaz es: primero transacciones de bienes y base, luego impuestos de personas y de entidades en rotación, y al final derecho mercantil y procedimientos de ética. Una sola disciplina lo gobierna todo: cada cifra debe apoyarse en un precepto del Código o en los Blueprints de la AICPA — base, plazo de tenencia y carácter determinan todo cálculo posterior — y la línea de aprobación es 75 puntos en escala. Esta sección es un suplemento de resumen central en seis idiomas; no modifica ningún párrafo del texto original.
+
+한국어 핵심 요약 (初译待校): REG는 CPA Evolution 세 Core 과목 중 하나로, 연방 세법을 척추로 하고 상법과 직업윤리가 그 둘레를 이룹니다. 효과적인 학습 순서는 재산 거래와 기준을 먼저, 그다음 개인세와 실체세를 번갈아 돌리고, 마지막에 상법과 윤리 절차를 묶는 것입니다. 규율은 하나뿐입니다. 모든 숫자는 법조문이나 AICPA 블루프린트에 근거해야 하고 — 기준, 보유 기간, 성격이 이후 모든 계산을 결정합니다 — 합격선은 환산 점수 75점입니다. 본 절은 여섯 언어 핵심 요약 보충이며 원문의 어떤 단락도 바꾸지 않습니다.
+
+Tóm tắt cốt lõi tiếng Việt (初译待校): REG là một trong ba môn Core của CPA Evolution, dựng trên trục thuế liên bang với luật kinh doanh và đạo đức nghề nghiệp bao quanh. Thứ tự ôn tập hiệu quả là: giao dịch tài sản và cơ sở trước, rồi luân phiên thuế cá nhân và thuế thực thể, cuối cùng khép lại bằng luật kinh doanh và thủ tục đạo đức. Chỉ một kỷ luật chi phối tất cả: mọi con số phải neo vào một điều luật hoặc Blueprints của AICPA — cơ sở, thời gian nắm giữ và tính chất quyết định mọi phép tính về sau — và vạch đậu là điểm quy đổi 75. Mục này là phần bổ sung tóm tắt cốt lõi sáu thứ tiếng; không sửa bất kỳ đoạn nào của văn bản gốc.
+
+हिन्दी मूल सारांश (初译待校): REG, CPA Evolution के तीन Core विषयों में से एक है, जो संघीय कर की रीढ़ पर बना है और उसके चारों ओर वाणिज्य कानून व व्यावसायिक नैतिकता हैं। प्रभावी अध्ययन-क्रम है: पहले संपत्ति लेन-देन और आधार, फिर व्यक्तिगत व इकाई कर बारी-बारी से, और अंत में वाणिज्य कानून व नैतिकता प्रक्रियाएँ। एक ही अनुशासन सब पर लागू है: हर आँकड़ा किसी संहिता-धारा या AICPA Blueprints पर टिकना चाहिए — आधार, धारण अवधि और स्वरूप ही आगे की हर गणना तय करते हैं — और उत्तीर्ण रेखा 75 scaled अंक है। यह खंड छह-भाषा मूल-सारांश पूरक है; यह मूल पाठ के किसी अनुच्छेद को नहीं बदलता।
