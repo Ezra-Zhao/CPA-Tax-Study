@@ -138,3 +138,19 @@ Phần BAR kéo dài 4 giờ, với các lĩnh vực trọng tâm là phân tíc
 ### हिन्दी（初译待校）
 
 BAR खंड 4 घंटे का होता है और इसके मुख्य क्षेत्र वित्तीय विवरण विश्लेषण, पूर्वानुमान जानकारी, मूल्यांकन और जोखिम प्रबंधन हैं। गणना वाले प्रश्नों में पहले इकाई और अवधि (वार्षिक या त्रैमासिक) जांचने की आदत गलतियाँ घटाती है।
+
+## 补译增量（2026-12-09 02:55轮）
+
+中文核心摘要：CPA 考试 BAR（商业分析与报告）考查财务报表分析、预测与估值、企业风险管理与内部控制、技术与数据分析等高阶主题，备考须把比率分析、现金流预测与 COSO 框架连成一条线，并按 AICPA 现行蓝图核对权重。
+
+English summary: The CPA BAR section (Business Analysis and Reporting) covers financial statement analysis, forecasting and valuation, enterprise risk management and internal control, and technology and data analytics; preparation should connect ratio analysis, cash-flow forecasting, and the COSO framework, checked against the current AICPA blueprint weights. (初译待校)
+
+Resumen en español: La sección BAR del CPA (Análisis y Reporte de Negocios) cubre análisis de estados financieros, pronósticos y valoración, gestión de riesgos empresariales y control interno, y tecnología y análisis de datos; la preparación debe conectar el análisis de ratios, la proyección de flujos de efectivo y el marco COSO, contrastados con los pesos vigentes del blueprint de la AICPA. (初译待校)
+
+한국어 요약: CPA BAR(비즈니스 분석 및 보고)는 재무제표 분석, 예측과 가치평가, 전사적 위험관리와 내부통제, 기술과 데이터 분석을 다룹니다. 준비는 비율 분석, 현금흐름 예측, COSO 프레임워크를 한 줄로 연결하고 현행 AICPA 블루프린트 비중과 대조해야 합니다. (初译待校)
+
+Tóm tắt tiếng Việt: Phần BAR của kỳ thi CPA (Phân tích và Báo cáo Kinh doanh) bao gồm phân tích báo cáo tài chính, dự báo và định giá, quản trị rủi ro doanh nghiệp và kiểm soát nội bộ, cùng công nghệ và phân tích dữ liệu; việc ôn tập nên nối phân tích tỷ lệ, dự báo dòng tiền và khung COSO thành một mạch, đối chiếu với trọng số blueprint AICPA hiện hành. (初译待校)
+
+हिन्दी सारांश: CPA का BAR खंड (व्यवसाय विश्लेषण व रिपोर्टिंग) वित्तीय विवरण विश्लेषण, पूर्वानुमान व मूल्यांकन, उद्यम जोखिम प्रबंधन व आंतरिक नियंत्रण, तथा प्रौद्योगिकी व डेटा विश्लेषण को समेटता है; तैयारी में अनुपात विश्लेषण, नकदी-प्रवाह पूर्वानुमान और COSO ढाँचे को एक सूत्र में जोड़कर वर्तमान AICPA ब्लूप्रिंट भारों से जाँचना चाहिए। (初译待校)
+
+声明：本文为个人学习笔记，不构成税务建议。
