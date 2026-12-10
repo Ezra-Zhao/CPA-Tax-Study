@@ -481,3 +481,23 @@ FAR की सामग्री बहुत है, लेकिन संर�
 - संदर्भ स्रोत मद पहली: AICPA के 《Uniform CPA Examination Blueprints》 का वर्तमान संस्करण (FAR के सामग्री-क्षेत्र भार और कौशल मिश्रण का आधार) aicpa-cima.com पर मिलता है, और FASB लेखांकन मानक संहिता (ASC 606 आय, ASC 842 पट्टे आदि मानकों का मूल पाठ) asc.fasb.org पर मिलती है। यह स्रोत-सूची केवल इस लेख के चीनी संदर्भ-स्रोत खंड में है, कोरियाई, वियतनामी और हिन्दी खंडों में नहीं।
 - संदर्भ स्रोत मद दूसरी: उसी चीनी स्रोत-सूची में FASB का वैचारिक ढाँचा (Statements of Financial Accounting Concepts), GASB की आधिकारिक सामग्री (राज्य और स्थानीय सरकार लेखांकन की मूल बातें, gasb.org) और SEC की वित्तीय रिपोर्टिंग आवश्यकताएँ (सूचीबद्ध कंपनियों का रिपोर्टिंग मानक, sec.gov) भी दर्ज हैं।
 
+
+## 补译增量（2026-12-10 10:55轮）六语核心摘要
+
+### 中文
+核心摘要：FAR（财务会计与报告）是 CPA Evolution 三门核心科目之一，内容量居各科之首，只考财务报告本身：概念框架与财务报表、具体报表账户（现金、应收款、存货、固定资产、债券、租赁、权益等），以及交易处理（差错更正、期后事项等），并保留政府会计与非营利组织会计的基础部分。备考顺序按「先框架、再账户、后交易」推进：先把 CON 框架与报表结构打牢，再逐个账户练确认与计量，最后用综合题与模拟题把交易处理串起来；计算与披露并重，只刷选择题、不练模拟题（Sim）是本篇点名的常见误区。
+
+### English
+Core summary: FAR (Financial Accounting and Reporting) is one of the three Core sections of CPA Evolution and the largest by content volume. It tests financial reporting itself: the conceptual framework and financial statements, specific statement accounts (cash, receivables, inventory, property and equipment, bonds, leases, equity, and more), and transaction processing (error corrections, subsequent events, and similar topics), while retaining foundational coverage of governmental and not-for-profit accounting. The study sequence runs framework first, accounts second, transactions last: lock down the conceptual framework and statement structure, then drill recognition and measurement account by account, and finally integrate with comprehensive problems and simulations. Computation and disclosure carry equal weight; practicing only multiple-choice questions without simulations is the pitfall this article flags.
+
+### Español（初译待校）
+Resumen: FAR (Contabilidad Financiera e Informes) es una de las tres secciones centrales de CPA Evolution y la de mayor volumen de contenido. Evalúa la información financiera en sí: el marco conceptual y los estados financieros, las cuentas concretas (efectivo, cuentas por cobrar, inventarios, propiedades y equipo, bonos, arrendamientos, patrimonio, entre otras) y el procesamiento de transacciones (corrección de errores, hechos posteriores, etc.), conservando la base de contabilidad gubernamental y de entidades sin fines de lucro. El orden de estudio es: primero el marco, luego las cuentas y por último las transacciones; el cálculo y la revelación pesan por igual, y practicar solo preguntas de opción múltiple sin simulaciones es el error que este artículo señala.
+
+### 한국어（初译待校）
+핵심 요약: FAR(재무회계 및 보고)는 CPA Evolution 핵심 3과목 중 하나로 내용량이 가장 많습니다. 재무보고 자체만을 다룹니다. 개념 프레임워크와 재무제표, 개별 계정(현금, 매출채권, 재고자산, 유형자산, 사채, 리스, 자본 등), 거래 처리(오류 수정, 후속 사건 등)를 다루고 정부 회계와 비영리 회계의 기초 부분도 유지합니다. 학습 순서는 '프레임워크 먼저, 계정 다음, 거래 마지막'입니다. 계산과 공시를 함께 중시해야 하며, 객관식만 풀고 시뮬레이션을 연습하지 않는 것이 이 글이 지적하는 흔한 함정입니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: FAR (Kế toán tài chính và Báo cáo) là một trong ba môn cốt lõi của CPA Evolution và có khối lượng nội dung lớn nhất. Môn này chỉ kiểm tra báo cáo tài chính: khuôn khổ khái niệm và báo cáo tài chính, các tài khoản cụ thể (tiền, phải thu, hàng tồn kho, tài sản cố định, trái phiếu, thuê tài sản, vốn chủ sở hữu...) và xử lý giao dịch (sửa lỗi, sự kiện sau ngày khóa sổ...), đồng thời giữ phần nền tảng về kế toán chính phủ và tổ chức phi lợi nhuận. Thứ tự ôn tập: khuôn khổ trước, tài khoản sau, giao dịch cuối cùng; tính toán và thuyết minh quan trọng như nhau, và chỉ luyện câu hỏi trắc nghiệm mà không luyện bài mô phỏng (Sim) là sai lầm bài viết này chỉ ra.
+
+### हिन्दी（初译待校）
+मुख्य सारांश: FAR (वित्तीय लेखांकन और रिपोर्टिंग) CPA Evolution के तीन Core खंडों में से एक है और सामग्री की दृष्टि से सबसे बड़ा है। यह केवल वित्तीय रिपोर्टिंग परखता है: अवधारणात्मक ढाँचा व वित्तीय विवरण, विशिष्ट खाते (नकद, प्राप्य, माल-सूची, संपत्ति व उपकरण, बॉन्ड, पट्टे, इक्विटी आदि) और लेनदेन प्रसंस्करण (त्रुटि-सुधार, पश्चात् घटनाएँ आदि), साथ ही सरकारी व ग़ैर-लाभकारी लेखांकन की नींव भी रखता है। अध्ययन क्रम है: पहले ढाँचा, फिर खाते, अंत में लेनदेन। गणना व प्रकटीकरण दोनों समान महत्व रखते हैं; केवल बहुविकल्पीय प्रश्नों का अभ्यास कर simulations छोड़ देना इस लेख की चेतावनी है।
