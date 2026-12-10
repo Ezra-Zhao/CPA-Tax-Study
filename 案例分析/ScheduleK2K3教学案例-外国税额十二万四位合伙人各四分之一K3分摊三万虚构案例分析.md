@@ -82,3 +82,26 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+
+---
+
+## 补译增量（2026-12-10 02:55轮）
+
+### 中文核心摘要
+虚构教学算例：合伙企业在合伙层面汇总外国税额 $120,000，四位合伙人各持四分之一权益，Schedule K-3 按份额分摊，每人 $120,000 × 25% = $30,000；K-2 管合伙层面的国际项目汇总、K-3 管每位合伙人分到的份额，合伙人再凭 K-3 数字进自己的外国税收抵免（Form 1116）限额计算。本轮补译：原文段落未改动，本增量为六语核心摘要补齐。
+
+### English Core Summary
+Fictional teaching computation: a partnership aggregates $120,000 of foreign taxes at the partnership level; four partners each hold a one-quarter interest, so Schedule K-3 allocates $120,000 × 25% = $30,000 to each. Schedule K-2 reports the partnership-level international totals and Schedule K-3 each partner's share, which the partner then feeds into the foreign tax credit limitation on Form 1116.
+
+### Español Resumen central【初译待校】
+Cómputo docente ficticio: una sociedad agrega $120,000 de impuestos extranjeros a nivel de la entidad; cuatro socios tienen cada uno una cuarta parte, así que el Anexo K-3 asigna $120,000 × 25% = $30,000 a cada uno. El Anexo K-2 reporta los totales internacionales a nivel de la sociedad y el K-3 la parte de cada socio, que luego alimenta la limitación del crédito por impuestos extranjeros en el Formulario 1116.
+
+### 한국어 핵심 요약【初译待校】
+가상 교육용 계산: 파트너십이 법인 단계에서 외국 세액 $120,000을汇总하고, 네 명의 파트너가 각 4분의 1 지분을 보유하므로 Schedule K-3는 각자에게 $120,000 × 25% = $30,000을 배분한다. Schedule K-2는 파트너십 단계의 국제 항목 합계를, K-3는 각 파트너의 몫을 보고하며, 파트너는 그 숫자를 Form 1116의 외국세액공제 한도 계산에 넣는다.
+
+### Tiếng Việt Tóm tắt cốt lõi【初译待校】
+Phép tính giảng dạy hư cấu: một công ty hợp danh tổng hợp $120,000 thuế nước ngoài ở cấp thực thể; bốn thành viên mỗi người giữ một phần tư, nên Schedule K-3 phân bổ $120,000 × 25% = $30,000 cho mỗi người. Schedule K-2 báo cáo tổng số quốc tế ở cấp công ty và K-3 báo cáo phần của từng thành viên, phần này sau đó được đưa vào phép tính giới hạn tín dụng thuế nước ngoài trên Mẫu 1116.
+
+### हिन्दी मुख्य सारांश【初译待校】
+काल्पनिक शिक्षण गणना: एक साझेदारी इकाई स्तर पर $120,000 विदेशी करों को एकत्र करती है; चार साझेदारों में से प्रत्येक के पास एक-चौथाई हित है, अतः Schedule K-3 प्रत्येक को $120,000 × 25% = $30,000 आवंटित करता है। Schedule K-2 साझेदारी-स्तरीय अंतर्राष्ट्रीय योग रिपोर्ट करता है और K-3 प्रत्येक साझेदार का हिस्सा, जिसे साझेदार फिर Form 1116 पर विदेशी कर क्रेडिट सीमा में डालता है।
