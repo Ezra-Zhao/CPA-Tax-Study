@@ -88,3 +88,24 @@ Tóm tắt cốt lõi: Sproull v. Commissioner, 16 T.C. 244 (1951) là án lệ 
 
 मुख्य सार: Sproull v. Commissioner, 16 T.C. 244 (1951) आर्थिक लाभ सिद्धांत का आधार मामला है: 1945 में नियोक्ता ने कर्मचारी के लिए बनाए गए ट्रस्ट में 10,500 डॉलर अपरिवर्तनीय रूप से स्थानांतरित किए, और यद्यपि कर्मचारी को अभी नकदी नहीं मिली थी, कर न्यायालय ने माना कि उसने 1945 में करयोग्य आर्थिक लाभ प्राप्त किया — क्योंकि धन बिना शर्त अलग रखा गया था, अजब्तीय था और केवल उसके लाभ के लिए था। कसौटी यह नहीं कि नकदी हाथ में आई या नहीं, बल्कि यह कि वर्तमान, सुरक्षित आर्थिक हित प्रदान हुआ या नहीं। इसके विपरीत, केवल अवित्तपोषित वादा वर्तमान कर नहीं बनाता। यह सिद्धांत बाद में धारा 83 और 402(b) में आंशिक रूप से संहिताबद्ध हुआ। (初译待校)
 
+
+
+## 补译增量（2026-12-10 07:55轮）六语核心摘要
+
+### 中文
+*Sproull v. Commissioner*, 16 T.C. 244 (1951)，第六巡回上诉法院维持：雇主把款项**不可撤销地**拨入信托、专为纳税人利益时，纳税人即便尚未实际收到现金，也已取得**经济利益**（economic benefit），应在拨付当年计入收入——课税时点看利益是否已无条件地归属于他，而非现金到手之日。本摘要为补译增量，原文段落未改动。
+
+### English
+*Sproull v. Commissioner*, 16 T.C. 244 (1951), aff'd (6th Cir.): when an employer **irrevocably** funds a trust solely for the taxpayer's benefit, the taxpayer receives an **economic benefit** taxable in the year of funding, even before any cash is actually received — the taxable moment is when the benefit is unconditionally set apart for him, not when cash reaches his hands. This supplement adds a six-language summary; the original text is unchanged.
+
+### Español（初译待校）
+*Sproull v. Commissioner*, 16 T.C. 244 (1951): cuando el empleador financia **irrevocablemente** un fideicomiso en beneficio exclusivo del contribuyente, este obtiene un **beneficio económico** gravable en el año de la aportación, aunque aún no haya recibido el dinero.
+
+### 한국어（初译待校）
+*Sproull v. Commissioner*, 16 T.C. 244 (1951): 고용주가 납세자만을 위해 신탁에 **취소 불가능하게** 자금을 적립하면, 현금을 실제로 받지 않았더라도 적립 연도에 **경제적 이익**이 귀속되어 과세됩니다.
+
+### Tiếng Việt（初译待校）
+*Sproull v. Commissioner*, 16 T.C. 244 (1951): khi người sử dụng lao động góp tiền **không thể thu hồi** vào quỹ tín thác chỉ vì lợi ích của người nộp thuế, người đó nhận **lợi ích kinh tế** chịu thuế ngay trong năm góp tiền, dù chưa nhận tiền mặt.
+
+### हिन्दी（初译待校）
+*Sproull v. Commissioner*, 16 T.C. 244 (1951): जब नियोक्ता करदाता के ही लाभ के लिए ट्रस्ट में **अपरिवर्तनीय** रूप से धन डालता है, तो नकदी हाथ में न आए तो भी उसी वर्ष **आर्थिक लाभ** करयोग्य होता है।
