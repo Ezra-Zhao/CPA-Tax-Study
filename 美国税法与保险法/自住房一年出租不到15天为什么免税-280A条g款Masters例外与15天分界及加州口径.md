@@ -52,3 +52,23 @@ Cho thuê từ 15 ngày trở lên thì §280A(g) không còn áp dụng. Khung 
 
 > 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 > Note: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-09 23:55轮）六语核心摘要
+
+### 中文
+核心事实：第 280A(g) 条规定自住住宅税年内出租少于 15 天，出租收入全额不计入总收入、出租费用也不得扣除（「大师赛例外」）；达到 15 天免税门关闭，转入一般框架——个人使用大于「14 天」与「出租天数 10%」较大者时，第 280A(c)(5) 条与 (e) 款限制出租扣除且不得造出亏损。留天数记录、合同与收款凭证备 1099 对账；加州处理以 FTB Publication 1001 差异表核对为准。
+
+### English
+Core facts: under § 280A(g), renting a residence for fewer than 15 days in the tax year excludes the rental income entirely and allows no rental expenses (the Masters exception). At 15 or more days the exclusion closes and the general framework applies: if personal use exceeds the greater of 14 days or 10% of rental days, § 280A(c)(5) and (e) cap rental deductions so they cannot create a loss. Keep day counts, contracts, and payment records for any 1099; verify California treatment against FTB Publication 1001.
+
+### Español (初译待校)
+Hechos centrales: según el § 280A(g), alquilar la residencia menos de 15 días en el año fiscal excluye por completo el ingreso por alquiler y no permite gastos de alquiler (excepción Masters). Con 15 días o más se cierra la exclusión: si el uso personal supera el mayor entre 14 días o el 10% de los días de alquiler, los §§ 280A(c)(5) y (e) limitan las deducciones sin permitir pérdida. Guarde conteos, contratos y comprobantes; verifique California en la Publicación 1001 de la FTB.
+
+### 한국어 (初译待校)
+핵심 사실: 제280A(g)조상 과세연도에 거주용 주택을 15일 미만 임대하면 임대소득 전액이 제외되고 임대 비용도 공제할 수 없습니다(마스터스 예외). 15일 이상이면 제외가 닫히고, 개인 사용일이 14일과 임대일의 10% 중 큰 값을 초과하면 제280A(c)(5)조와 (e)항이 손실을 만들지 못하도록 공제를 제한합니다. 일수·계약·수령 기록을 보관하고, 캘리포니아 처리는 FTB Publication 1001로 확인하십시오.
+
+### Tiếng Việt (初译待校)
+Sự kiện cốt lõi: theo § 280A(g), cho thuê nhà ở dưới 15 ngày trong năm thuế thì thu nhập cho thuê được loại toàn bộ và không được khấu trừ chi phí (ngoại lệ Masters). Từ 15 ngày trở lên, nếu số ngày dùng cá nhân vượt giá trị lớn hơn giữa 14 ngày và 10% số ngày cho thuê, § 280A(c)(5) và (e) giới hạn khấu trừ, không tạo lỗ. Giữ sổ đếm ngày, hợp đồng, chứng từ; đối chiếu California với FTB Publication 1001.
+
+### हिन्दी (初译待校)
+मुख्य तथ्य: § 280A(g) के तहत कर वर्ष में निवास 15 दिनों से कम किराए पर देने से किराया आय पूरी तरह बाहर रहती है और किराया व्यय भी नहीं मिलता (Masters exception)। 15 या अधिक दिनों पर, यदि व्यक्तिगत उपयोग 14 दिनों या किराया दिनों के 10% में से बड़े मान से अधिक हो तो § 280A(c)(5) और (e) कटौतियाँ सीमित करते हैं, हानि नहीं बनती। दिन-गणना, अनुबंध और रसीदें रखें; कैलिफ़ोर्निया व्यवहार FTB Publication 1001 से जाँचें।
