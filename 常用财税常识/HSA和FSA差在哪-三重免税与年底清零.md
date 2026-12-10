@@ -113,3 +113,26 @@ Danh sách quyết định. 1) Chương trình của bạn có phải HDHP đủ
 Tiếng Việt: Bổ sung một ranh giới hay nhầm: HSA đòi hỏi tham gia HDHP, thuộc sở hữu cá nhân nên giữ được khi đổi việc hay nghỉ hưu và không giới hạn chuyển sang năm sau. FSA y tế thông thường gắn với quan hệ lao động; chỉ khi chủ lao động cho phép mới có chuyển hạn mức giới hạn (mức trần IRS công bố hằng năm) hoặc thời gian ân hạn, chọn một trong hai. Cả hai đều dùng định nghĩa chi phí y tế đủ điều kiện theo § 213(d) và không được hoàn trùng cùng một khoản chi từ cả hai tài khoản.
 
 हिन्दी: एक अक्सर भ्रमित सीमा जोड़ते हैं: HSA के लिए HDHP में नामांकन पूर्व-शर्त है, खाता व्यक्ति का अपना होता है इसलिए नौकरी बदलने या सेवानिवृत्ति के बाद भी रहता है और rollover की सीमा नहीं है। सामान्य medical FSA रोज़गार से बँधा होता है; केवल नियोक्ता अनुमति दे तो सीमित rollover (IRS द्वारा वार्षिक घोषित सीमा) या grace period में से एक मिलता है। दोनों में योग्य चिकित्सा व्यय की परिभाषा § 213(d) से आती है, और एक ही खर्च दोनों खातों से दोबारा नहीं लिया जा सकता।
+
+
+---
+
+## 补译增量（2026-12-09 19:55轮）
+
+### 中文核心摘要
+本增量只复述原文已有两项事实：其一，2026 年 HSA 供款上限为个人 4,400 美元、家庭 8,750 美元（原文引 Rev. Proc. 2025-19 与 § 223(b)）；其二，健康 FSA 的钱遵循「不用就没收」，雇主最多只能二选一给缓冲——要么最多结转 680 美元到下一年（2026 年口径，原文引 Rev. Proc. 2025-32），要么给最长 2 个半月的宽限期，两者不能同时有。原文段落未改动。
+
+### English
+This increment restates only two facts already in the article above: first, the 2026 HSA contribution limit is $4,400 for self-only coverage and $8,750 for family coverage (as cited in the article to Rev. Proc. 2025-19 and section 223(b)); second, health FSA money follows use-or-lose, and the employer may offer at most one cushion — either a carryover of up to $680 into the next year (the 2026 figure, as cited in the article to Rev. Proc. 2025-32) or a grace period of up to two and a half months, never both.
+
+### Español
+Este incremento repite solo dos hechos ya presentes en el artículo: primero, el límite de aportes a la HSA para 2026 es de 4.400 dólares en cobertura individual y 8.750 en cobertura familiar (según lo citado en el artículo a la Rev. Proc. 2025-19 y la sección 223(b)); segundo, el dinero de la FSA de salud sigue la regla de «úselo o piérdalo», y el empleador puede ofrecer como máximo un colchón —o una transferencia de hasta 680 dólares al año siguiente (cifra 2026, según lo citado en el artículo a la Rev. Proc. 2025-32) o un período de gracia de hasta dos meses y medio, nunca ambos—.
+
+### 한국어（初译待校）
+본 증량은 원문에 이미 있는 사실 두 가지만 다시 적습니다. 첫째, 2026년 HSA 납입 한도는 본인 4,400달러, 가족 8,750달러입니다(원문이 Rev. Proc. 2025-19와 § 223(b)를 인용). 둘째, 건강 FSA는 「안 쓰면 몰수」가 원칙이고 고용주는 완충을 최대 하나만 줄 수 있습니다. 다음 해로 최대 680달러 이월(2026년 기준, 원문이 Rev. Proc. 2025-32를 인용) 또는 최장 2.5개월의 유예기간 중 하나이며, 둘 다는 안 됩니다.
+
+### Tiếng Việt（初译待校）
+Phần bổ sung này chỉ nhắc lại hai sự kiện đã có trong bài: thứ nhất, hạn mức đóng HSA năm 2026 là 4.400 đô la cho cá nhân và 8.750 đô la cho gia đình (như bài đã dẫn Rev. Proc. 2025-19 và mục 223(b)); thứ hai, tiền trong FSA y tế theo nguyên tắc «không dùng là mất», và người sử dụng lao động chỉ được cho tối đa một đệm — hoặc chuyển sang năm sau tối đa 680 đô la (con số 2026, như bài đã dẫn Rev. Proc. 2025-32) hoặc thời gian ân hạn tối đa hai tháng rưỡi, không bao giờ cả hai.
+
+### हिन्दी（初译待校）
+यह वृद्धि केवल दो तथ्य दोहराती है जो लेख में पहले से हैं: पहला, 2026 के लिए HSA योगदान सीमा स्वयं के लिए 4,400 डॉलर और परिवार के लिए 8,750 डॉलर है (जैसा लेख में Rev. Proc. 2025-19 और धारा 223(b) के संदर्भ से दिया है); दूसरा, health FSA का पैसा «use-or-lose» नियम पर चलता है और नियोक्ता अधिक से अधिक एक ही राहत दे सकता है — या अगले वर्ष में अधिकतम 680 डॉलर का carryover (2026 का आँकड़ा, जैसा लेख में Rev. Proc. 2025-32 के संदर्भ से दिया है) या अधिकतम ढाई महीने की grace period, दोनों एक साथ कभी नहीं।
