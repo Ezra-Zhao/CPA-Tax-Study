@@ -348,3 +348,24 @@ Thứ nhất, tách bạch giữa cấp phép và ra đề: giấy phép CPA do 
 ### हिन्दी (初译待校)
 
 पहला, लाइसेंस और परीक्षा का पृथक्करण: CPA लाइसेंस प्रत्येक राज्य का Board of Accountancy देता है, जबकि परीक्षा स्वयं राष्ट्रव्यापी एकसमान है, जिसे AICPA विकसित करता है और NASBA व राज्य बोर्डों के साथ मिलकर आयोजित किया जाता है। दूसरा, 2024 के बाद की संरचना: CPA Evolution मॉडल के तहत परीक्षा में 3 Core खंड और अभ्यर्थी की पसंद का 1 Discipline खंड, कुल 4 खंड होते हैं; इस अवलोकन का शेष भाग पात्रता, अंकन नियम और व्यावहारिक अध्ययन क्रम इसी संरचना पर रखता है। (初译待校)
+
+
+## 补译增量（2026-12-10 09:55轮）六语核心摘要
+
+### 中文
+核心摘要：CPA 执照由各州会计委员会发、考试全国统一（AICPA 出题，NASBA 与各州共同管理）。2024 年起 **CPA Evolution** 新结构：三门核心 **AUD（审计）、FAR（财务会计与报告）、REG（税务与商法）** 必考，再从 **BAR（商业分析与报告）、ISC（信息系统与控制）、TCP（税务合规与筹划）** 中自选一门学科，共四门。报考资格看州：多数州要求学士学位、合计 150 学分（具体会计/商科学分各州不同，不少州正推进 150 学分替代路径立法，报考前查目标州现行规则）；考试通过后还须满足经验要求（多数州 1–2 年、须在持牌 CPA 监督下）与州伦理考试等执照要件，才发执照。滚动窗口与成绩有效期按 NASBA/各州现行规则核对。
+
+### English
+Core summary: CPA licenses are issued by state boards of accountancy, while the exam is uniform nationwide (written by the AICPA and administered with NASBA and the states). Under **CPA Evolution** (from January 2024), candidates take three core sections — **AUD, FAR, and REG** — plus one discipline section chosen from **BAR, ISC, and TCP**, four sections in total. Eligibility is state-specific: most states require a bachelor's degree and 150 semester hours overall, with state-varying accounting and business course requirements (several states are adopting alternative pathways to the 150-hour rule — check the target state's current rules). Passing the exam is not the license: most states also require 1–2 years of experience under a licensed CPA and a state ethics exam before licensure. Testing windows and score-credit periods follow current NASBA and state rules.
+
+### Español（初译待校）
+Resumen: la licencia CPA la emiten las juntas estatales de contabilidad y el examen es uniforme en todo el país (lo redacta el AICPA y se administra con NASBA y los estados). Con **CPA Evolution** (desde enero de 2024) se cursan tres secciones centrales —**AUD, FAR y REG**— y una disciplina a elegir entre **BAR, ISC y TCP**: cuatro en total. La elegibilidad depende del estado: la mayoría exige licenciatura y 150 horas semestrales, con requisitos de cursos de contabilidad y negocios que varían (varios estados están adoptando vías alternativas a la regla de las 150 horas). Aprobar no basta: la mayoría de estados pide además 1–2 años de experiencia supervisada por un CPA y un examen estatal de ética. Las ventanas de examen y la vigencia de las calificaciones siguen las reglas vigentes de NASBA y de cada estado.
+
+### 한국어（初译待校）
+핵심 요약: CPA 면허는 주 회계위원회가 발급하고 시험은 전국 통일입니다(AICPA 출제, NASBA와 각 주가 공동 관리). 2024년부터의 **CPA Evolution** 구조는 핵심 3과목 **AUD·FAR·REG**에 선택 학문 1과목(**BAR·ISC·TCP** 중 택일)을 더한 총 4과목입니다. 응시 자격은 주마다 다릅니다. 대부분 학사 학위와 총 150학점을 요구하고 회계·경영 과목 요건은 주별로 다르며, 여러 주가 150학점 대체 경로를 도입 중이므로 목표 주의 현행 규칙을 확인해야 합니다. 시험 합격이 곧 면허는 아닙니다. 대부분 주는 면허 CPA 감독하의 1~2년 경력과 주 윤리 시험 등 추가 요건을 요구합니다. 응시 기간과 성적 유효 기간은 NASBA와 각 주의 현행 규칙을 따릅니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Giấy phép CPA do hội đồng kế toán của từng bang cấp, còn kỳ thi thống nhất toàn quốc (AICPA ra đề, phối hợp với NASBA và các bang). Theo **CPA Evolution** (từ tháng 1 năm 2024), thí sinh thi ba môn cốt lõi — **AUD, FAR, REG** — cộng một môn chuyên ngành tự chọn trong **BAR, ISC, TCP**, tổng cộng bốn môn. Điều kiện dự thi theo bang: hầu hết yêu cầu bằng cử nhân và tổng 150 giờ tín chỉ học kỳ, với yêu cầu môn kế toán/kinh doanh khác nhau theo bang (nhiều bang đang áp dụng lộ trình thay thế cho quy tắc 150 giờ — kiểm tra quy định hiện hành của bang mục tiêu). Đậu kỳ thi chưa phải là giấy phép: hầu hết các bang còn yêu cầu 1–2 năm kinh nghiệm dưới sự giám sát của CPA có giấy phép và kỳ thi đạo đức của bang. Khung thời gian thi và thời hạn công nhận điểm theo quy định hiện hành của NASBA và từng bang.
+
+### हिन्दी（初译待校）
+मुख्य सारांश: CPA लाइसेंस राज्य लेखा बोर्ड देते हैं, जबकि परीक्षा राष्ट्रव्यापी एकसमान है (AICPA प्रश्न बनाता है, NASBA और राज्य मिलकर संचालन करते हैं)। **CPA Evolution** (जनवरी 2024 से) में तीन मूल खंड — **AUD, FAR, REG** — और **BAR, ISC, TCP** में से एक चुना हुआ अनुशासन खंड, कुल चार खंड होते हैं। पात्रता राज्य-विशिष्ट है: अधिकांश राज्यों में स्नातक डिग्री और कुल 150 सेमेस्टर घंटे चाहिए, लेखा व व्यवसाय पाठ्यक्रमों की शर्तें राज्यानुसार भिन्न हैं (कई राज्य 150-घंटा नियम के वैकल्पिक मार्ग अपना रहे हैं — लक्षित राज्य के वर्तमान नियम जाँचें)। परीक्षा पास करना ही लाइसेंस नहीं है: अधिकांश राज्यों में लाइसेंसधारी CPA के पर्यवेक्षण में 1–2 वर्ष का अनुभव और राज्य नैतिकता परीक्षा भी आवश्यक है। परीक्षा-खिड़कियाँ और अंक-मान्यता अवधि NASBA व राज्य के वर्तमान नियमों के अनुसार होती है।
