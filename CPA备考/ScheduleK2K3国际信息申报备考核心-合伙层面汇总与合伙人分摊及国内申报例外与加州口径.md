@@ -82,3 +82,31 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+---
+
+## 补译增量（2026-12-09 16:55轮）六语核心摘要
+
+### 中文
+
+Schedule K-2/K-3 是合伙（Form 1065）与 S 公司国际税务信息的统一报表：K-2 在实体层面汇总国际项目，K-3 按合伙人/股东分摊到个人；无外国活动或外国合伙人时可能适用国内申报例外（domestic filing exception），须逐年核对 IRS 当年标准。加州按其自身合伙申报口径衔接。个人学习笔记，不构成税务建议。
+
+### English
+
+Schedules K-2 and K-3 standardize international tax reporting for partnerships (Form 1065) and S corporations: K-2 totals international items at the entity level and K-3 allocates them to each partner or shareholder; a domestic filing exception may apply when there is no foreign activity or foreign partner, subject to the IRS criteria for the year. California follows its own partnership filing coordinates. Personal study notes only; not tax advice.
+
+### Español（初译待校）
+
+Los Anexos K-2 y K-3 uniforman la información fiscal internacional de sociedades colectivas (Formulario 1065) y corporaciones S: el K-2 suma las partidas internacionales a nivel de entidad y el K-3 las asigna a cada socio o accionista; puede aplicar la excepción de presentación doméstica (domestic filing exception) si no hay actividad extranjera ni socios extranjeros, según los criterios del IRS del año. California sigue sus propias coordenadas. Notas personales de estudio; no es asesoría fiscal.（初译待校）
+
+### 한국어（初译待校）
+
+Schedule K-2/K-3는 파트너십(Form 1065)과 S법인의 국제 세무 정보를 통일한 서식입니다. K-2는 실체 수준에서 국제 항목을 합산하고 K-3는 이를 각 파트너·주주에게 배분합니다. 외국 활동이나 외국 파트너가 없으면 국내 신고 예외(domestic filing exception)가 적용될 수 있으며, 해당 연도 IRS 기준을 확인해야 합니다. 캘리포니아는 자체 파트너십 신고 좌표를 따릅니다. 개인 학습 노트이며 세무 자문이 아닙니다.（初译待校）
+
+### Tiếng Việt（初译待校）
+
+Phụ lục K-2 và K-3 chuẩn hóa báo cáo thuế quốc tế cho công ty hợp danh (Mẫu 1065) và công ty S: K-2 tổng hợp các khoản quốc tế ở cấp thực thể, K-3 phân bổ cho từng thành viên hoặc cổ đông; có thể áp dụng ngoại lệ nộp hồ sơ nội địa (domestic filing exception) khi không có hoạt động nước ngoài hay thành viên nước ngoài, theo tiêu chí IRS của năm đó. California theo tọa độ khai báo hợp danh riêng. Ghi chú học tập cá nhân, không phải tư vấn thuế.（初译待校）
+
+### हिन्दी（初译待校）
+
+अनुसूची K-2 और K-3 साझेदारियों (फ़ॉर्म 1065) और S निगमों की अंतरराष्ट्रीय कर रिपोर्टिंग को एकरूप बनाती हैं: K-2 इकाई स्तर पर अंतरराष्ट्रीय मदों का योग करती है और K-3 उन्हें प्रत्येक साझेदार या शेयरधारक को बाँटती है; यदि कोई विदेशी गतिविधि या विदेशी साझेदार न हो तो घरेलू दाख़िला अपवाद (domestic filing exception) लागू हो सकता है, उस वर्ष के IRS मानदंडों के अधीन। California अपने साझेदारी दाख़िला निर्देशांकों का पालन करता है। व्यक्तिगत अध्ययन नोट; कर सलाह नहीं।（初译待校）
