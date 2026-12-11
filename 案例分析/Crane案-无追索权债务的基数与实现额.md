@@ -327,3 +327,30 @@ Bài viết này chỉ là ghi chú học tập cá nhân, không cấu thành t
 
 ### हिन्दी (प्रारंभिक अनुवाद · 初译待校)
 चीनी मुख्य पाठ के गणना-विवरणों को तीनों भाषाओं में फिर से मिलाया जाता है। Crane मामले की चिंगारी मूल्यह्रास थी: उन्होंने ऋण सहित पूर्ण मूल्य पर 28,045.10 डॉलर मूल्यह्रास पहले ही लिया था, फिर भी बिक्री पर कहा कि उन्हें केवल इक्विटी (equity) मिली थी जिसका मूल्य शून्य था, इसलिए आधार शून्य है और प्राप्त राशि केवल शुद्ध नकद 2,500 डॉलर है। आयुक्त की गणना उल्टी थी: समायोजित आधार मृत्यु-तिथि मूल्य 262,042.50 में से अनुमेय मूल्यह्रास 28,045.10 घटाकर 233,997.40 डॉलर; प्राप्त राशि शुद्ध नकद 2,500 और खरीदार द्वारा उठाया गया बंधक 255,000 मिलाकर 257,500 डॉलर; अंतर वर्गीकरण-पूर्व लगभग 23,502.60 डॉलर का लाभ है (मूल निर्धारण में कीमत को भूमि व भवन में बाँटकर भूमि की पूंजीगत हानि और भवन के साधारण लाभ को अलग रखने से शुद्ध करयोग्य लाभ 23,767.03 डॉलर का अलग आँकड़ा भी था)। धारा 1016 के अनुसार मूल्यह्रास वास्तव में कम दावा किया गया हो तो भी आधार अनुमेय राशि से ही घटता है। फुटनोट 37 का छोड़ा प्रश्न Tufts में बंद हुआ: उचित बाजार मूल्य लगभग 14 लाख डॉलर और बिना-सहारा बकाया ऋण लगभग 1,851,500 डॉलर होने पर भी प्राप्त राशि मूल्य से नहीं, पूरे ऋण से गिनी गई। उत्तर का क्रम है: पहले आधार, फिर प्राप्त राशि, वर्गीकरण अंत में; और सौदे से पहले प्रेत लाभ (phantom gain) अवश्य जाँचें — नकद लगभग न मिले फिर भी ऋण के प्राप्त राशि में होने से कर बन सकता है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-11 03:55轮）：Crane 案六语核心摘要
+
+### 中文
+
+Crane v. Commissioner, 331 U.S. 1 (1947)：纳税人继承附无追索权抵押的公寓楼，最高法院认定无追索权债务计入取得基数，处置时也计入实现额（amount realized）——债务人虽无个人偿还义务，经济利益与借入免税逻辑要求两端对称处理；该案是 Tufts 案（债务超过市值时实现额按债务全额）的源头先例。
+
+### English
+
+Crane v. Commissioner, 331 U.S. 1 (1947): the taxpayer inherited an apartment building subject to a nonrecourse mortgage, and the Supreme Court held that nonrecourse debt is included in basis on acquisition and in the amount realized on disposition — although the borrower has no personal liability, symmetry is required because the loan proceeds were received tax-free and the property's economic benefit included the debt; the case is the source precedent for Tufts (amount realized equals the full debt even above fair market value).
+
+### Español（初译待校）
+
+Crane v. Commissioner, 331 U.S. 1 (1947): la contribuyente heredó un edificio de apartamentos gravado con una hipoteca sin recurso (nonrecourse), y la Corte Suprema sostuvo que la deuda sin recurso se incluye en la base al adquirir y en el monto realizado (amount realized) al disponer: aunque el deudor no tenga obligación personal de pago, se exige simetría porque el préstamo se recibió libre de impuestos y el beneficio económico del bien incluía la deuda; el caso es el precedente fuente de Tufts (el monto realizado es la deuda íntegra aun por encima del valor de mercado).
+
+### 한국어（初译待校）
+
+Crane v. Commissioner, 331 U.S. 1 (1947): 납세자가 무소구(nonrecourse) 저당이 설정된 아파트 건물을 상속했는데, 연방대법원은 무소구 채무가 취득 시 원가(basis)에 포함되고 처분 시 실현액(amount realized)에도 포함된다고 판시했습니다. 차입자에게 개인적 상환 의무는 없지만, 대출금을 비과세로 받았고 재산의 경제적 이익에 채무가 포함되므로 양단의 대칭이 요구됩니다. 이 사건은 Tufts(채무가 공정시장가치를 넘어도 실현액은 채무 전액) 판결의 원천 선례입니다.
+
+### Tiếng Việt（初译待校）
+
+Crane v. Commissioner, 331 U.S. 1 (1947): người nộp thuế thừa kế một tòa nhà chung cư có thế chấp không truy đòi (nonrecourse), và Tòa Tối cao phán rằng nợ không truy đòi được tính vào cơ sở (basis) khi nhận và vào số tiền thực hiện (amount realized) khi chuyển nhượng — dù người vay không có nghĩa vụ trả cá nhân, tính đối xứng là bắt buộc vì khoản vay được nhận miễn thuế và lợi ích kinh tế của tài sản bao gồm khoản nợ; vụ này là tiền lệ nguồn của Tufts (số tiền thực hiện bằng toàn bộ nợ ngay cả khi vượt giá trị thị trường).
+
+### हिन्दी（初译待校）
+
+Crane v. Commissioner, 331 U.S. 1 (1947): करदाता को बिना सहारा (nonrecourse) बंधक वाली अपार्टमेंट इमारत विरासत में मिली, और सर्वोच्च न्यायालय ने माना कि बिना सहारा ऋण अधिग्रहण पर आधार (basis) में और निपटान पर प्राप्त राशि (amount realized) में शामिल होता है — यद्यपि उधारकर्ता का व्यक्तिगत दायित्व नहीं है, सममिति आवश्यक है क्योंकि ऋण कर-मुक्त प्राप्त हुआ था और संपत्ति के आर्थिक लाभ में ऋण शामिल था; यह मामला Tufts (ऋण बाज़ार मूल्य से अधिक हो तब भी प्राप्त राशि पूर्ण ऋण के बराबर) का स्रोत पूर्वोदाहरण है।
+
