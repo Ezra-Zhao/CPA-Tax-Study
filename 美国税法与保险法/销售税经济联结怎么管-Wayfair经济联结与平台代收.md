@@ -60,3 +60,23 @@ Bổ sung (đối chiếu bản Trung 2 — cách tính ngưỡng và nghĩa v�
 *Ghi chú học tập cá nhân, không phải tư vấn thuế.*
 
 *व्यक्तिगत अध्ययन नोट; कर सलाह नहीं।*
+
+## 补译增量（2026-12-11 04:55轮）：六语核心摘要
+
+### 中文
+South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018) 推翻 Quill 的实体存在规则：卖家在州内无实体存在，仅凭经济与虚拟联系（economic and virtual contacts）即可构成销售税征收义务的 substantial nexus。南达科他法的安全港门槛是年销售额 100,000 美元或 200 笔交易；各州随后普遍立法采用经济联结（多为 100,000 美元线）与平台代收（marketplace facilitator）规则。加州门槛经 AB 147 定为 500,000 美元（《税收与收入法典》第 6203 条）。原文段落未改动，本增量补齐六语核心摘要与标准语言标记。
+
+### English
+South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018), overruled Quill's physical-presence rule: economic and virtual contacts alone can establish the substantial nexus for a sales-tax collection duty. South Dakota's safe-harbor thresholds were $100,000 in sales or 200 transactions; states broadly followed with economic-nexus statutes (commonly a $100,000 line) and marketplace-facilitator collection laws. California's threshold, set by AB 147, is $500,000 (Revenue and Taxation Code § 6203).
+
+### Español（初译待校）
+South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018), derogó la regla de presencia física de Quill: los contactos económicos y virtuales bastan para el nexo sustancial que fundamenta el deber de recaudar el impuesto sobre ventas. Los umbrales de Dakota del Sur eran 100.000 dólares en ventas o 200 transacciones; los estados adoptaron en masa el nexo económico (a menudo 100.000 dólares) y leyes de recaudación por plataformas (marketplace facilitator). El umbral de California, fijado por la AB 147, es de 500.000 dólares (§ 6203 del Código de Ingresos e Impuestos).
+
+### 한국어（初译待校）
+South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018)는 Quill의 물리적 존재 규칙을 뒤집었습니다. 경제적·가상적 접촉만으로도 판매세 징수 의무의 substantial nexus가 성립합니다. 사우스다코타의 안전항 문턱은 연 매출 100,000달러 또는 200건 거래였고, 각 주는 경제联结(대체로 100,000달러 선)과 플랫폼 대리징수(marketplace facilitator) 규칙을 잇달아 입법했습니다. 캘리포니아 문턱은 AB 147로 500,000달러로 정해졌습니다(《세입·과세법전》 제6203조).
+
+### Tiếng Việt（初译待校）
+South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018) đã lật bỏ quy tắc hiện diện vật lý của Quill: chỉ riêng liên hệ kinh tế và ảo cũng đủ tạo nexus đáng kể cho nghĩa vụ thu thuế bán hàng. Ngưỡng an toàn của South Dakota là 100.000 đô la doanh số hoặc 200 giao dịch; các bang sau đó phổ biến ban hành nexus kinh tế (thường là mốc 100.000 đô la) và luật thu hộ qua sàn (marketplace facilitator). Ngưỡng của California do AB 147 ấn định là 500.000 đô la (§ 6203 Bộ luật Doanh thu và Thuế).
+
+### हिन्दी（初译待校）
+South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018) ने Quill के भौतिक-उपस्थिति नियम को उलट दिया: केवल आर्थिक व आभासी संपर्क ही बिक्री-कर वसूली दायित्व के लिए substantial nexus बना सकते हैं। साउथ डकोटा की सुरक्षा-सीमाएँ 100,000 डॉलर बिक्री या 200 लेनदेन थीं; राज्यों ने व्यापक रूप से आर्थिक nexus (प्रायः 100,000 डॉलर) व marketplace facilitator वसूली कानून अपनाए। कैलिफ़ोर्निया की सीमा AB 147 द्वारा 500,000 डॉलर है (Revenue and Taxation Code § 6203)।
