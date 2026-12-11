@@ -54,3 +54,32 @@ IRS के समक्ष प्रैक्टिस Treasury Circular No. 230
 
 - हित-संघर्ष (§ 10.29): संघर्ष होने पर सिद्धांततः प्रतिनिधित्व वर्जित है, सिवाय तब जब अभ्यासकर्ता को युक्तियुक्त विश्वास हो कि वह सक्षम सेवा दे सकता है और प्रत्येक प्रभावित ग्राहक लिखित सूचित सहमति दे।
 - अनुशासन व्यावसायिक उत्तरदायित्व कार्यालय (OPR) के पास है — निंदा, निलंबन और नाम-विलोपन (§ 10.50 आदि) — और यह IRC § 6694 (स्थिति दंड) व § 6695 (प्रक्रिया दंड) वाले विवरणी-तैयारकर्ता दंडों से अलग खाता है। दोनों को न मिलाएँ।
+
+
+---
+
+## 补译增量（2026-12-11 00:55轮）
+
+### 中文（核心摘要）
+
+本篇核心：Circular 230（31 C.F.R. Part 10）是联邦税务执业的执业规则，管的是在 IRS 面前执业的律师、注册会计师与注册代理人（enrolled agent）等「从业者」。考试抓四点：①资格与权限——谁能在 IRS 面前执业、注册代理人的取得与维持；②尽职义务——§10.22 的勤勉（due diligence）贯穿申报立场、书面建议与依赖他人信息三处，知道或应当知道信息错误就不能装不知道；③收费红线——§10.27 原则上禁止或有收费（contingent fee），只有审查中的退税索赔、司法程序等少数例外；④制裁——§10.50 起的谴责、停业、除名与罚款，行为标准落在「故意、鲁莽或重大过失」上。加州坐标：为收费帮人报税但无联邦执业资格者，走加州 CTEC（California Tax Education Council）注册税务编制者通道，与联邦从业者资格是两套系统，不能混用。
+
+### English (Core Summary)
+
+Core of this article: Circular 230 (31 C.F.R. Part 10) governs practice before the IRS by attorneys, CPAs, enrolled agents and other "practitioners." Four exam anchors: (1) who may practice and how enrolled-agent status is obtained and kept; (2) the §10.22 due-diligence duty running through return positions, written advice and reliance on information from others — a practitioner who knows or should know information is wrong cannot look away; (3) the §10.27 general ban on contingent fees, with narrow exceptions such as refund claims under examination and judicial proceedings; and (4) sanctions under §10.50 et seq. — censure, suspension, disbarment and monetary penalties — keyed to willfulness, recklessness or gross incompetence. California coordinate: paid preparers without federal practitioner status register through CTEC, a separate system from federal practice rights.
+
+### Español（初译待校）
+
+Núcleo de este artículo: la Circular 230 (31 C.F.R. Parte 10) regula la práctica ante el IRS de abogados, contadores públicos y agentes registrados. Cuatro puntos de examen: (1) quién puede ejercer y cómo se obtiene y mantiene la condición de agente registrado; (2) el deber de diligencia debida de la Sección 10.22, que atraviesa las posiciones en declaraciones, el asesoramiento escrito y la confianza en información de terceros — quien sabe o debería saber que la información es errónea no puede mirar hacia otro lado; (3) la prohibición general de honorarios contingentes de la Sección 10.27, con excepciones estrechas como reclamos de reembolso bajo examen y procedimientos judiciales; y (4) las sanciones de la Sección 10.50 y siguientes — censura, suspensión, inhabilitación y multas — ligadas a la intencionalidad, la temeridad o la incompetencia grave. Coordenada de California: los preparadores remunerados sin condición federal se registran ante CTEC, un sistema distinto de los derechos federales de práctica.
+
+### 한국어（初译待校）
+
+이 글의 핵심: Circular 230(31 C.F.R. Part 10)은 변호사, 공인회계사, 등록대리인(enrolled agent) 등 「실무자」의 IRS 앞 실무를 규율합니다. 시험 포인트 네 가지입니다. (1) 누가 실무를 할 수 있고 등록대리인 자격을 어떻게 취득·유지하는지, (2) 신고 입장, 서면 자문, 타인 정보에 대한 의존 전반에 걸친 §10.22의 주의의무(due diligence) — 정보가 틀렸다는 것을 알았거나 알 수 있었으면 외면할 수 없습니다, (3) 심사 중인 환급 청구나 사법 절차 같은 좁은 예외를 제외한 §10.27의 성공보수(contingent fee) 원칙적 금지, (4) §10.50 이하의 문책, 정직, 자격 박탈, 금전 제재 — 고의, 무모함, 중대한 무능이 기준입니다. 캘리포니아 좌표: 연방 실무 자격이 없는 유료 작성자는 CTEC에 등록하며, 이는 연방 실무권과 별개의 제도입니다.
+
+### Tiếng Việt（初译待校）
+
+Cốt lõi của bài viết: Circular 230 (31 C.F.R. Part 10) điều chỉnh việc hành nghề trước IRS của luật sư, CPA, đại lý được đăng ký (enrolled agent) và các "người hành nghề" khác. Bốn điểm thi chính: (1) ai được hành nghề và cách đạt được và duy trì tư cách enrolled agent; (2) nghĩa vụ thẩm tra tại §10.22 xuyên suốt các vị thế trên tờ khai, tư vấn bằng văn bản và việc dựa vào thông tin của người khác — người hành nghề biết hoặc đáng lẽ phải biết thông tin sai thì không thể làm ngơ; (3) lệnh cấm chung về phí hoa hồng theo kết quả tại §10.27, với ngoại lệ hẹp như yêu cầu hoàn thuế đang bị kiểm tra và thủ tục tư pháp; và (4) chế tài tại §10.50 trở đi — khiển trách, đình chỉ, tước quyền hành nghề và phạt tiền — gắn với tính cố ý, liều lĩnh hoặc thiếu năng lực nghiêm trọng. Tọa độ California: người khai thuế thu phí không có tư cách hành nghề liên bang phải đăng ký qua CTEC, một hệ thống tách biệt với quyền hành nghề liên bang.
+
+### हिन्दी（初译待校）
+
+इस लेख का सार: Circular 230 (31 C.F.R. Part 10) वकीलों, CPA, enrolled agent और अन्य "practitioners" की IRS के समक्ष प्रैक्टिस को नियंत्रित करती है। परीक्षा के चार बिंदु: (1) कौन प्रैक्टिस कर सकता है और enrolled-agent दर्जा कैसे मिलता और बना रहता है; (2) §10.22 का due-diligence कर्तव्य, जो रिटर्न स्थितियों, लिखित सलाह और दूसरों की जानकारी पर निर्भरता — तीनों पर लागू होता है; जो जानता है या जिसे जानना चाहिए था कि जानकारी ग़लत है, वह आँख नहीं मूंद सकता; (3) §10.27 के अंतर्गत contingent fee पर सामान्य प्रतिबंध, जिसमें जाँचाधीन रिफ़ंड दावों और न्यायिक कार्यवाहियों जैसी संकीर्ण छूटें हैं; और (4) §10.50 से आगे की सज़ाएँ — निंदा, निलंबन, वंचना और आर्थिक दंड — जो जानबूझकर किए गए आचरण, लापरवाही या घोर अक्षमता से जुड़ी हैं। कैलिफ़ोर्निया निर्देशांक: संघीय प्रैक्टिस-दर्जे के बिना शुल्क लेकर रिटर्न बनाने वाले CTEC में पंजीकरण करते हैं, जो संघीय प्रैक्टिस अधिकारों से अलग प्रणाली है।

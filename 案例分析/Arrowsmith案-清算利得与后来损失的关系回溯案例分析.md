@@ -148,3 +148,32 @@ Hai chi tiết bổ sung. Thứ nhất, khi nhận phân chia thanh lý, hai c�
 
 ### हिन्दी (प्रारंभिक अनुवाद, संशोधन अपेक्षित)
 दो पूरक विवरण। पहला, परिसमापन वितरण लेते समय दोनों शेयरधारकों ने उन्हें पूंजीगत लाभ के रूप में घोषित किया और कर चुकाया; बाद में चुकाए गए निर्णय-धन का स्वरूप मूल परिसमापन लेन-देन से जोड़कर तय होना इसी पूर्व-भाग के कारण है। दूसरा, इस मामले में विवाद न राशि पर था न भुगतान के दायित्व पर; प्रश्न केवल स्वरूप का था — वह व्यय साधारण हानि है या पूंजीगत हानि — और तत्कालीन 1939 संहिता में पूंजीगत हानि का मूल्य कहीं कम था, इसलिए उसी एक शब्द ने कर तय किया। (प्रारंभिक अनुवाद)
+
+
+---
+
+## 补译增量（2026-12-11 00:55轮）
+
+### 中文（核心摘要）
+
+本案核心：Arrowsmith v. Commissioner, 344 U.S. 6 (1952)，美国最高法院。两名股东早年对公司清算分配按资本利得报了税；几年后公司旧账上的一笔判决债务落到他们头上、由他们个人掏钱偿还，这笔后来付款的性质该怎么定？最高法院说：后来的付款与早年的清算分配是同一笔交易的两个部分，性质要「回头看」——早年按资本利得处理的分配，后来的偿还付款就按资本损失处理，不能改走普通损失。这条「关系回溯」（relation-back）思路是后来税收利益规则（tax benefit rule）与 §1341 请求权原则讨论的源头之一。考试落点：性质判定不看付款当年的孤立形态，看它与原始交易的联系；资本与普通的分界一旦由原始交易定下，后续调整沿用同一性质。加州坐标：加州个人所得税同样区分资本与普通性质处理，联邦定性结论在州申报时作调整起点。
+
+### English (Core Summary)
+
+Core of this case: Arrowsmith v. Commissioner, 344 U.S. 6 (1952), U.S. Supreme Court. Two shareholders had reported an earlier corporate liquidation distribution as capital gain; years later a judgment debt of the old corporation landed on them personally and they paid it. How should that later payment be characterized? The Supreme Court held that the later payment and the earlier liquidation distribution were parts of one transaction, so character is determined by looking back: because the distribution had been capital, the later payment was a capital loss, not an ordinary loss. This relation-back reasoning is one of the sources of the later tax benefit rule and the claim-of-right discussions under §1341. Exam point: character follows the original transaction, not the isolated form of the payment in the year it is made. California coordinate: California likewise distinguishes capital from ordinary character, and the federal characterization is the starting point for the state return adjustment.
+
+### Español（初译待校）
+
+Núcleo de este caso: Arrowsmith v. Commissioner, 344 U.S. 6 (1952), Corte Suprema de EE. UU. Dos accionistas habían declarado una distribución anterior por liquidación de la sociedad como ganancia de capital; años después, una deuda judicial de la antigua sociedad recayó personalmente sobre ellos y la pagaron. ¿Cómo calificar ese pago posterior? La Corte Suprema sostuvo que el pago posterior y la distribución liquidativa anterior eran partes de una misma transacción, de modo que la calificación se determina mirando hacia atrás: como la distribución había sido de capital, el pago posterior fue una pérdida de capital, no una pérdida ordinaria. Este razonamiento de retro-relación es una de las fuentes de la posterior regla del beneficio fiscal y de los debates sobre el principio de derecho de reclamación bajo la Sección 1341. Punto de examen: la calificación sigue a la transacción original, no a la forma aislada del pago en el año en que se realiza. Coordenada de California: California también distingue el carácter de capital del ordinario, y la calificación federal es el punto de partida del ajuste estatal.
+
+### 한국어（初译待校）
+
+이 사건의 핵심: Arrowsmith v. Commissioner, 344 U.S. 6 (1952), 미국 연방대법원 판결입니다. 두 주주는 과거 회사 청산 분배를 자본이득으로 신고했습니다. 몇 년 뒤 옛 회사의 판결 채무가 개인에게 넘어와 본인 돈으로 갚았습니다. 이 나중 지급의 성격은 어떻게 정할까요? 대법원은 나중 지급과 과거 청산 분배가 하나의 거래의 두 부분이라고 보아, 성격을 「되돌아보아」 정해야 한다고 했습니다. 분배가 자본 성격이었으므로 나중 지급은 일반 손실이 아니라 자본 손실입니다. 이 관계 소급(relation-back) 논리는 이후 세금 혜택 규칙(tax benefit rule)과 제1341조 청구권 원칙 논의의 원천 중 하나가 됐습니다. 시험 포인트: 성격은 지급이 이루어진 연도의 고립된 형태가 아니라 원래 거래를 따라갑니다. 캘리포니아 좌표: 캘리포니아도 자본 성격과 일반 성격을 구분하며, 연방의 성격 판정이 주 신고 조정의 출발점입니다.
+
+### Tiếng Việt（初译待校）
+
+Cốt lõi của vụ án: Arrowsmith v. Commissioner, 344 U.S. 6 (1952), Tòa Tối cao Hoa Kỳ. Hai cổ đông đã khai khoản phân phối thanh lý công ty trước đó là lãi vốn; nhiều năm sau, một khoản nợ theo phán quyết của công ty cũ rơi xuống cá nhân họ và họ phải trả. Khoản thanh toán sau này nên được định tính thế nào? Tòa Tối cao phán rằng khoản thanh toán sau và khoản phân phối thanh lý trước là hai phần của cùng một giao dịch, nên tính chất phải được xác định bằng cách nhìn lại: vì khoản phân phối mang tính vốn, khoản thanh toán sau là lỗ vốn, không phải lỗ thông thường. Lý luận "quan hệ truy hồi" này là một trong những nguồn gốc của quy tắc lợi ích thuế (tax benefit rule) và các thảo luận về nguyên tắc quyền yêu cầu theo Điều 1341 sau này. Điểm thi: tính chất đi theo giao dịch gốc, không theo hình thức riêng lẻ của khoản thanh toán trong năm nó được thực hiện. Tọa độ California: California cũng phân biệt tính chất vốn và thông thường, và kết luận định tính liên bang là điểm khởi đầu cho điều chỉnh trên tờ khai của bang.
+
+### हिन्दी（初译待校）
+
+इस मामले का सार: Arrowsmith v. Commissioner, 344 U.S. 6 (1952), अमेरिकी सुप्रीम कोर्ट। दो शेयरधारकों ने पहले की कंपनी-परिसमापन वितरण को पूंजीगत लाभ के रूप में बताया था; वर्षों बाद पुरानी कंपनी का एक निर्णय-ऋण व्यक्तिगत रूप से उन पर आ पड़ा और उन्होंने उसे चुकाया। इस बाद के भुगतान का चरित्र कैसे तय हो? सुप्रीम कोर्ट ने कहा कि बाद का भुगतान और पहले का परिसमापन वितरण एक ही लेन-देन के दो भाग हैं, इसलिए चरित्र पीछे मुड़कर तय होगा: वितरण पूंजीगत था, इसलिए बाद का भुगतान साधारण हानि नहीं, पूंजीगत हानि है। यही relation-back तर्क बाद के tax benefit rule और धारा 1341 के claim-of-right सिद्धांत की चर्चाओं का एक स्रोत बना। परीक्षा बिंदु: चरित्र मूल लेन-देन का अनुसरण करता है, भुगतान वाले वर्ष के अलग-थलग रूप का नहीं। कैलिफ़ोर्निया निर्देशांक: कैलिफ़ोर्निया भी पूंजीगत और साधारण चरित्र में अंतर करता है, और संघीय चरित्र-निर्धारण राज्य रिटर्न समायोजन का प्रारंभ-बिंदु है।
