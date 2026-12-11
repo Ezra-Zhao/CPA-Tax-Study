@@ -62,3 +62,32 @@ Công cụ phái sinh được chia hai loại: công cụ chứng minh được
 *개인 학습 노트이며 세무 자문이 아닙니다. (初译待校)*
 *Ghi chú học tập cá nhân, không cấu thành tư vấn thuế. (初译待校)*
 *यह व्यक्तिगत अध्ययन नोट है और कर सलाह नहीं है। (初译待校)*
+
+
+---
+
+## 补译增量（2026-12-10 22:55轮）六语核心摘要
+
+### 中文
+
+本篇核心：GASB 第 53 号下，政府衍生工具须同时具备结算因素、杠杆、净额结算三特征才入范围，一律按公允价值报告（政府基金报表除外），2009 年 6 月 15 日后开始的期间生效。套期先过关联性门槛，再用四法之一于每财年末评估有效性：关键条款一致法（定性）、合成工具法、金额抵销法（比值 80%–125% 为有效；算例 120÷110≈109% 有效）、回归分析法（R²≥0.80、斜率 −0.80 至 −1.25 且统计显著）。有效套期的公允价值变动进递延流出/流入，无效部分与投资衍生工具进当期投资收益；套期终止时递延按规则转出。加州《政府法典》第 5922(a)(2) 条要求地方理事机构事先认定互换能降风险或降借款成本——法条管能不能签，53 号管怎么记账披露。
+
+### English
+
+Core summary: under GASB Statement 53, a government derivative must have all three characteristics — settlement factors, leverage, and net settlement — and is reported at fair value (except in governmental fund statements), effective for periods beginning after June 15, 2009. Hedge accounting first passes an association gate, then effectiveness is tested at each fiscal year-end by one of four methods: consistent critical terms (qualitative), synthetic instrument, dollar-offset (a ratio of 80%–125% is effective; the worked check 1.20 ÷ 1.10 ≈ 109% is effective), and regression analysis (R² ≥ 0.80, slope between −0.80 and −1.25, statistically significant). Effective-hedge fair value changes go to deferred outflows/inflows; ineffective portions and investment derivatives go to current investment revenue; on termination, deferrals are released under the stated rules. California Government Code section 5922(a)(2) requires the local governing body to first determine the swap reduces risk or borrowing cost — the statute governs whether it may be signed, Statement 53 how it is accounted for and disclosed.
+
+### Español（初译待校）
+
+Resumen: según la Declaración GASB 53, un derivado gubernamental debe reunir las tres características — factores de liquidación, apalancamiento y liquidación neta — y se presenta a valor razonable (salvo en estados de fondos gubernamentales), con vigencia para períodos iniciados después del 15 de junio de 2009. La cobertura pasa primero la puerta de asociación y luego se evalúa cada cierre con uno de cuatro métodos: términos críticos coherentes, instrumento sintético, compensación en dólares (razón 80%–125% eficaz; ejemplo 1,20 ÷ 1,10 ≈ 109%, eficaz) y regresión (R² ≥ 0,80, pendiente entre −0,80 y −1,25, significación estadística). Los cambios eficaces van a salidas/entradas diferidas; lo ineficaz y los derivados de inversión, al ingreso de inversión del período. El §5922(a)(2) del Código de Gobierno de California exige la determinación previa de que el swap reduce el riesgo o el costo de endeudamiento. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: GASB 제53호에서 정부 파생상품은 결제 요소·레버리지·순액 결제 세 특성을 모두 갖춰야 하며 공정가치로 보고합니다(정부형 기금 보고서 제외). 2009년 6월 15일 이후 시작 기간부터 적용됩니다. 헤지는 연계 관문을 통과한 뒤 매 연도 말 네 방법 중 하나로 유효성을 평가합니다. 핵심조건 일치법, 합성상품법, 금액상계법(비율 80%–125% 유효; 산례 120÷110≈109% 유효), 회귀분석법(R²≥0.80, 기울기 −0.80~−1.25, 통계적 유의성)입니다. 유효 헤지의 공정가치 변동은 이연유출/유입으로, 무효 부분과 투자 파생상품은 당기 투자수익으로 갑니다. 캘리포니아 《정부법전》 제5922(a)(2)조는 스왑이 위험이나 차입비용을 줄인다는 사전 인정을 요구합니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi: theo Chuẩn mực GASB 53, phái sinh của chính quyền phải có đủ ba đặc điểm — yếu tố thanh toán, đòn bẩy và thanh toán ròng — và trình bày theo giá trị hợp lý (trừ báo cáo quỹ chính phủ), hiệu lực cho các kỳ bắt đầu sau ngày 15 tháng 6 năm 2009. Phòng ngừa phải qua cửa ải liên kết, rồi đánh giá hiệu quả mỗi cuối năm tài chính bằng một trong bốn phương pháp: điều khoản trọng yếu nhất quán, công cụ tổng hợp, bù trừ bằng đô la (tỷ lệ 80%–125% là hiệu quả; ví dụ 1,20 ÷ 1,10 ≈ 109%, hiệu quả) và hồi quy (R² ≥ 0,80, hệ số góc từ −0,80 đến −1,25, có ý nghĩa thống kê). Biến động của phòng ngừa hiệu quả vào dòng ra/vào hoãn lại; phần không hiệu quả và phái sinh đầu tư vào doanh thu đầu tư kỳ hiện tại. Điều 5922(a)(2) Bộ luật Chính quyền California đòi hỏi xác định trước rằng hoán đổi làm giảm rủi ro hoặc chi phí vay. (初译待校)
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश: GASB कथन 53 के तहत सरकारी व्युत्पन्न में तीनों लक्षण — निपटान कारक, उत्तोलन और शुद्ध निपटान — होने चाहिए और वह उचित मूल्य पर बताया जाता है (सरकारी निधि विवरणों को छोड़कर), जो 15 जून 2009 के बाद शुरू अवधियों के लिए प्रभावी है। हेज पहले संबंधन द्वार पार करता है, फिर हर वर्षांत चार विधियों में से एक से प्रभावशीलता जाँची जाती है: सुसंगत महत्वपूर्ण शर्तें, सिंथेटिक उपकरण, डॉलर-ऑफ़सेट (80%–125% अनुपात प्रभावी; उदाहरण 1.20 ÷ 1.10 ≈ 109%, प्रभावी) और प्रतिगमन (R² ≥ 0.80, ढलान −0.80 से −1.25, सांख्यिकीय सार्थकता)। प्रभावी हेज के उचित मूल्य परिवर्तन आस्थगित बहिर्वाह/अंतर्वाह में जाते हैं; अप्रभावी भाग व निवेश व्युत्पन्न चालू निवेश राजस्व में। California Government Code धारा 5922(a)(2) के तहत पहले यह तय करना होता है कि स्वैप जोखिम या उधार लागत घटाता है। (प्रारंभिक अनुवाद)

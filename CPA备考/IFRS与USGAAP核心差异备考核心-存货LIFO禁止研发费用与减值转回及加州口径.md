@@ -65,3 +65,32 @@ Thuê tài sản: IFRS 16 áp dụng mô hình đơn nhất cho bên thuê — t
 
 *声明：个人学习笔记，不构成税务建议。*
 *Disclaimer: Personal study notes only; not tax advice.*
+
+
+---
+
+## 补译增量（2026-12-10 22:55轮）六语核心摘要
+
+### 中文
+
+本篇核心三组硬差异：存货——IAS 2 禁 LIFO、只许 FIFO 与加权平均，ASC 330 许 LIFO（受 IRC §472 一致性约束），涨价期 LIFO 销售成本更高、期末存货更低；研发——IAS 38 研究阶段费用化、开发阶段满足技术可行性等条件应资本化，ASC 730 一般发生时费用化（唯一例外：ASC 350-40 内部使用软件应用开发阶段可资本化）；减值转回——IAS 36 许非商誉资产转回（封顶于未减值时应有账面价值），US GAAP 禁持有使用长期资产转回，商誉两边都不转回。另两处要说准：租赁 IFRS 16 单一模型对 ASC 842 双模型，差在利润表费用形态而非上不上表；收入 IFRS 15 与 ASC 606 已趋同、五步法基本一致，是考题里的「伪差异」；IAS 16 许重估价模式、US GAAP 只许成本模式。加州申报不直接跟随 IFRS，以联邦口径与州税法为准，差异靠调节表衔接。
+
+### English
+
+Core summary — three hard differences: inventory: IAS 2 prohibits LIFO and allows only FIFO and weighted average, while ASC 330 permits LIFO (subject to the IRC section 472 conformity rule), so in rising prices LIFO gives higher cost of sales and lower ending inventory; R&D: IAS 38 expenses the research phase but requires capitalization of the development phase when criteria such as technical feasibility are met, while ASC 730 generally expenses R&D as incurred (sole exception: ASC 350-40 application-development-stage internal-use software); impairment reversal: IAS 36 permits reversal for non-goodwill assets (capped at the carrying amount absent impairment), US GAAP prohibits reversal for held-and-used long-lived assets, and goodwill is never reversed under either. Two precision points: leases differ as IFRS 16's single model versus ASC 842's dual model — an income-statement expense-pattern difference, not on/off balance sheet; revenue under IFRS 15 and ASC 606 has converged on the same five-step framework, an exam "false difference"; and IAS 16 permits revaluation while US GAAP allows only the cost model. California filings do not follow IFRS directly; they rest on the federal basis and state tax law, bridged by reconciliations.
+
+### Español（初译待校）
+
+Resumen: tres diferencias duras — inventarios: la NIC 2 prohíbe el UEPS (LIFO) y solo permite PEPS y promedio ponderado, mientras la ASC 330 permite el LIFO (sujeto a la conformidad del §472 del IRC), con mayor costo de ventas y menor inventario final en épocas de precios crecientes; I+D: la NIC 38 lleva a gasto la investigación y exige capitalizar el desarrollo si se cumplen criterios como la viabilidad técnica, mientras la ASC 730 generalmente lleva I+D a gasto al incurrirse (única excepción: software interno en desarrollo de aplicaciones, ASC 350-40); reversión del deterioro: la NIC 36 la permite en activos distintos del fondo de comercio (con tope), los US GAAP la prohíben en activos de larga duración mantenidos para uso, y el fondo de comercio no se revierte en ninguno. Además: arrendamientos NIIF 16 (modelo único) frente a ASC 842 (dual) difieren en el patrón del gasto, no en el balance; ingresos NIIF 15 y ASC 606 han convergido en cinco pasos; la NIC 16 permite revaluación y los US GAAP solo el costo. California no sigue directamente las NIIF. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 요약: 세 가지 경성 차이——재고: IAS 2는 LIFO를 금지하고 FIFO·가중평균만 허용하지만 ASC 330은 LIFO를 허용하며(IRC §472 일치 요건 적용), 물가 상승기에 LIFO는 매출원가가 높고 기말 재고가 낮습니다. 연구개발: IAS 38은 연구 단계는 비용 처리, 개발 단계는 기술적 실현 가능성 등 요건 충족 시 자본화를 요구하고, ASC 730은 일반적으로 발생 시 비용 처리합니다(유일 예외: ASC 350-40 내부 사용 소프트웨어 응용 개발 단계). 손상 환입: IAS 36은 영업권 이외 자산의 환입을 허용하지만(상한 있음), US GAAP은 사용 목적 장기 자산의 환입을 금지하고 영업권은 양쪽 모두 환입 불가입니다. 리스는 IFRS 16 단일 모델 대 ASC 842 이중 모델로 비용 형태의 차이이고, 수익은 IFRS 15와 ASC 606이 5단계로 수렴했으며, IAS 16은 재평가를 허용하고 US GAAP은 원가 모델만 허용합니다. 캘리포니아 신고는 IFRS를 직접 따르지 않습니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Tóm tắt cốt lõi — ba khác biệt cứng: hàng tồn kho: IAS 2 cấm LIFO, chỉ cho FIFO và bình quân gia quyền, còn ASC 330 cho phép LIFO (chịu quy tắc nhất quán tại IRC §472), nên khi giá tăng LIFO cho giá vốn cao hơn và tồn kho cuối kỳ thấp hơn; R&D: IAS 38 ghi giai đoạn nghiên cứu vào chi phí nhưng yêu cầu vốn hóa giai đoạn phát triển khi đáp ứng các tiêu chí như tính khả thi kỹ thuật, còn ASC 730 thường ghi R&D vào chi phí khi phát sinh (ngoại lệ duy nhất: phần mềm dùng nội bộ ở giai đoạn phát triển ứng dụng theo ASC 350-40); hoàn nhập giảm giá trị: IAS 36 cho phép với tài sản không phải lợi thế thương mại (có mức trần), US GAAP cấm với tài sản dài hạn nắm giữ để sử dụng, và lợi thế thương mại không bao giờ được hoàn nhập ở cả hai. Thêm: thuê tài sản IFRS 16 mô hình đơn nhất so với ASC 842 mô hình kép khác nhau ở hình thái chi phí, không phải lên bảng cân đối hay không; doanh thu IFRS 15 và ASC 606 đã hội tụ ở khung năm bước; IAS 16 cho phép đánh giá lại, US GAAP chỉ cho mô hình giá gốc. Tờ khai California không trực tiếp theo IFRS. (初译待校)
+
+### हिन्दी（初译待校）
+
+मुख्य सारांश — तीन कठोर अंतर: माल-सूची: IAS 2 LIFO को प्रतिबंधित करता है और केवल FIFO व भारित औसत देता है, जबकि ASC 330 LIFO देता है (IRC धारा 472 अनुरूपता नियम के अधीन), इसलिए बढ़ती कीमतों में LIFO से विक्रय लागत अधिक और अंतिम माल-सूची कम रहती है; अनुसंधान व विकास: IAS 38 शोध चरण को व्यय करता है परंतु तकनीकी व्यवहार्यता जैसे मानदंड पूरे होने पर विकास चरण का पूँजीकरण अनिवार्य करता है, जबकि ASC 730 सामान्यतः R&D को होते ही व्यय करता है (एकमात्र अपवाद: ASC 350-40 का आंतरिक-उपयोग सॉफ़्टवेयर अनुप्रयोग-विकास चरण); हानि उत्क्रमण: IAS 36 ग़ैर-साख संपत्तियों के लिए उत्क्रमण देता है (सीमा सहित), US GAAP धारित-उपयोग दीर्घकालिक संपत्तियों के लिए इसे रोकता है, और साख का उत्क्रमण दोनों में कभी नहीं। साथ ही: पट्टों में IFRS 16 एकल मॉडल बनाम ASC 842 द्वैध मॉडल का अंतर व्यय-स्वरूप का है; राजस्व में IFRS 15 व ASC 606 पाँच चरणों पर अभिसरित हैं; IAS 16 पुनर्मूल्यांकन देता है, US GAAP केवल लागत मॉडल। California दाखिले सीधे IFRS का पालन नहीं करते। (प्रारंभिक अनुवाद)
