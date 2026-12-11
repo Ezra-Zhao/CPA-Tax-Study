@@ -42,3 +42,31 @@ Sau Sullivan, Quốc hội đã luật hóa một phần việc bác bỏ vì ch
 Sullivan के बाद, कांग्रेस ने लोक-नीति अस्वीकृति के कुछ भागों को संहिताबद्ध किया: § 162(c) (अवैध रिश्वत, कमीशन व अन्य अवैध भुगतान), § 162(f) (सरकारी जुर्माने व दंड, (f)(2) में प्रतिपूर्ति/अनुपालन अपवाद व रिपोर्टिंग नियम सहित), § 162(m) (सार्वजनिक कंपनी कार्यपालक वेतन पर 10 लाख डॉलर की सीमा) और § 162(q) (गोपनीय यौन उत्पीड़न समझौते), आदि एक गणनात्मक अस्वीकृति सूची बनाते हैं; सूची से बाहर की सामान्य परिचालन लागतें अब भी Sullivan के तर्क से परखी जाती हैं। § 280E एक अलग, अधिक व्यापक वैधानिक अस्वीकृति है: नियंत्रित पदार्थों की अवैध तस्करी का व्यवसाय बिक्री वस्तुओं की लागत के अलावा कुछ नहीं काट सकता, जो Sullivan के मामले-विशिष्ट निष्कर्ष से कहीं व्यापक है; परीक्षा में दोनों को अलग रखना चाहिए — Sullivan सामान्य-विधि व्यय लक्षण-निर्धारण है, § 280E कांग्रेस की स्पष्ट उद्योग-व्यापी अस्वीकृति है। कैलिफ़ोर्निया नोट: RTC § 24471 आदि ने ऐतिहासिक रूप से § 280E के प्रति अनुरूपता को करदाता प्रकार से बाँटा है (व्यक्तिगत आयकर में अनुरूपता नहीं, निगम कर में अनुरूपता); वर्तमान पाठ व करदाता प्रकार की जाँच करें।
 
 > 声明：个人学习笔记，不构成法律/税务/医疗建议。/ Disclaimer: Personal study notes; not legal, tax, or medical advice.
+
+
+
+## 补译增量（2026-12-11 14:55轮）
+
+### 中文主文
+
+核心摘要两项：Commissioner v. Sullivan（356 U.S. 27 (1958)）认定非法簿记业务的租金与工资仍属通常且必要经营费用可扣；其边界由后来成文的 §162(c)/(f) 等否认清单与 §280E 分工限定。
+
+### English
+
+Core points: Commissioner v. Sullivan, 356 U.S. 27 (1958), allowed rent and wages of an illegal bookmaking business as ordinary and necessary expenses; later statutory denial lists in § 162(c)/(f) and the separate § 280E regime mark its boundaries.
+
+### Español（初译待校）
+
+Puntos clave: Commissioner v. Sullivan, 356 U.S. 27 (1958), permitió deducir alquiler y salarios de un negocio ilegal de apuestas como gastos ordinarios y necesarios; las listas legales posteriores de denegación en § 162(c)/(f) y el régimen separado de § 280E marcan sus límites.
+
+### 한국어（初译待校）
+
+핵심 두 가지: Commissioner v. Sullivan, 356 U.S. 27 (1958)은 불법 도박사업의 임차료와 임금을 통상·필요 경비로 공제할 수 있다고 했고, 이후 §162(c)/(f)의 법정 부인 목록과 별도인 §280E 체제가 그 경계를 정한다.
+
+### Tiếng Việt（初译待校）
+
+Hai điểm chính: Commissioner v. Sullivan, 356 U.S. 27 (1958), cho phép khấu trừ tiền thuê và lương của doanh nghiệp cá độ bất hợp pháp như chi phí thông thường và cần thiết; các danh sách phủ nhận sau này tại § 162(c)/(f) và chế độ riêng § 280E xác định ranh giới của nó.
+
+### हिन्दी（初译待校）
+
+मुख्य दो बिंदु: Commissioner v. Sullivan, 356 U.S. 27 (1958) में अवैध bookmaking व्यवसाय का किराया व वेतन ordinary and necessary expenses के रूप में कटौती-योग्य माना गया; बाद के § 162(c)/(f) denial lists और अलग § 280E व्यवस्था इसकी सीमाएँ तय करते हैं।
