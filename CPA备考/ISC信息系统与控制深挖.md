@@ -267,3 +267,32 @@ This article is a personal study note and does not constitute professional advic
 Bài viết này là ghi chú học tập cá nhân, không phải lời khuyên chuyên môn. Bản dịch tiếng Việt là bản dịch học tập, chờ người bản ngữ hiệu đính.
 
 यह लेख एक व्यक्तिगत अध्ययन नोट है और पेशेवर सलाह नहीं है। हिन्दी अनुवाद एक अध्ययन अनुवाद है, मूल-भाषी समीक्षा लंबित है।
+
+
+---
+
+## 补译增量（2026-12-12 04:55轮）
+
+### 中文核心摘要
+
+ISC（信息系统与控制）是 CPA Evolution 框架下三门学科选修（Discipline）之一，与 BAR、TCP 并列，考生任选一门。内容三块：信息系统与数据（系统开发生命周期、数据库与数据治理）、IT 治理与风险（COBIT 框架、安全原则与保密性）、SOC 报告（SOC 1/2/3 的类型与 Type 1/Type 2 期间之分）。考试结构与其他学科门相同：选择题与任务型模拟题组合。备考抓手：ISC 与 AUD 的 IT 控制、SOC 报告考点高度重叠，AUD 基础好的人选 ISC 复习成本最低；与 BAR 的数据分析部分也有交集，但 ISC 更偏控制与鉴证视角。来源：AICPA CPA Evolution 蓝图（ISC 部分）。
+
+### English
+
+ISC (Information Systems and Controls) is one of the three Discipline sections under the CPA Evolution framework, alongside BAR and TCP; candidates choose one. Its three content areas are: information systems and data (systems development life cycle, databases and data governance), IT governance and risk (the COBIT framework, security principles and confidentiality), and SOC engagements (SOC 1/2/3 types and the Type 1 versus Type 2 period distinction). The exam format matches the other Discipline sections, combining multiple-choice questions with task-based simulations. Study leverage: ISC overlaps heavily with AUD's IT-controls and SOC-reporting topics, so a candidate strong in AUD faces the lowest marginal study cost with ISC; it also touches BAR's data-analytics material, but from a controls-and-attestation angle. Source: AICPA CPA Evolution blueprint (ISC).
+
+### Español
+
+ISC (Sistemas de Información y Controles) es una de las tres secciones de disciplina del marco CPA Evolution, junto con BAR y TCP; el candidato elige una. Sus tres áreas son: sistemas de información y datos (ciclo de vida de desarrollo, bases de datos y gobierno de datos), gobernanza de TI y riesgo (marco COBIT, principios de seguridad y confidencialidad) e informes SOC (tipos SOC 1/2/3 y la distinción de período Type 1 frente a Type 2). El formato es el mismo que en las demás disciplinas: preguntas de opción múltiple y simulaciones basadas en tareas. Palanca de estudio: ISC se solapa mucho con los temas de controles de TI e informes SOC de AUD, así que quien domina AUD tiene el menor costo marginal de preparación con ISC; también roza el análisis de datos de BAR, pero desde el ángulo de control y atestiguamiento. Fuente: plan de contenidos CPA Evolution de la AICPA (ISC).
+
+### 한국어（初译待校）
+
+ISC(정보시스템과 통제)는 CPA Evolution 체제에서 BAR, TCP와 나란히 있는 세 가지 학과(Discipline) 선택 과목 중 하나로, 수험생이 하나를 고릅니다. 내용은 세 영역입니다. 정보시스템과 데이터(시스템 개발 생명주기, 데이터베이스와 데이터 거버넌스), IT 거버넌스와 리스크(COBIT 프레임워크, 보안 원칙과 기밀성), SOC 보고(SOC 1/2/3 유형과 Type 1/Type 2 기간 구분). 시험 형식은 다른 학과 과목과 같아 객관식과 과제 기반 시뮬레이션을 조합합니다. 학습 지렛대: ISC는 AUD의 IT 통제와 SOC 보고 주제와 크게 겹쳐 AUD가 강한 수험생에게 추가 학습 비용이 가장 낮고, BAR의 데이터 분석과도 닿지만 통제와 인증의 관점이 더 강합니다. 출처: AICPA CPA Evolution 블루프린트(ISC).
+
+### Tiếng Việt（初译待校）
+
+ISC (Hệ thống Thông tin và Kiểm soát) là một trong ba môn Discipline thuộc khung CPA Evolution, cùng BAR và TCP; thí sinh chọn một môn. Ba mảng nội dung: hệ thống thông tin và dữ liệu (vòng đời phát triển hệ thống, cơ sở dữ liệu và quản trị dữ liệu), quản trị CNTT và rủi ro (khung COBIT, nguyên tắc bảo mật và tính bảo mật thông tin), và báo cáo SOC (các loại SOC 1/2/3 và phân biệt giai đoạn Type 1 với Type 2). Cấu trúc đề giống các môn Discipline khác: trắc nghiệm kết hợp mô phỏng theo nhiệm vụ. Đòn bẩy ôn tập: ISC trùng lặp nhiều với chủ đề kiểm soát CNTT và báo cáo SOC của AUD, nên người giỏi AUD có chi phí ôn thêm thấp nhất khi chọn ISC; nó cũng chạm tới phần phân tích dữ liệu của BAR nhưng từ góc độ kiểm soát và chứng thực. Nguồn: AICPA CPA Evolution blueprint (ISC).
+
+### हिन्दी（初译待校）
+
+ISC (सूचना प्रणाली और नियंत्रण) CPA Evolution ढाँचे की तीन Discipline धाराओं में से एक है, BAR और TCP के साथ; अभ्यर्थी एक चुनता है। इसकी तीन सामग्री-श्रेणियाँ हैं: सूचना प्रणाली और डेटा (प्रणाली विकास जीवनचक्र, डेटाबेस और डेटा शासन), IT शासन और जोखिम (COBIT ढाँचा, सुरक्षा सिद्धांत और गोपनीयता), और SOC रिपोर्टें (SOC 1/2/3 प्रकार और Type 1 बनाम Type 2 अवधि भेद)। परीक्षा प्रारूप अन्य Discipline धाराओं जैसा है: बहुविकल्पीय प्रश्न और कार्य-आधारित सिमुलेशन का संयोजन। अध्ययन-लीवरेज: ISC, AUD के IT-नियंत्रण और SOC-रिपोर्टिंग विषयों से बहुत अधिक ओवरलैप करता है, इसलिए AUD में मज़बूत अभ्यर्थी के लिए ISC की अतिरिक्त तैयारी-लागत सबसे कम है; यह BAR के डेटा-विश्लेषण को भी छूता है, परंतु नियंत्रण और सत्यापन के दृष्टिकोण से। स्रोत: AICPA CPA Evolution blueprint (ISC)।
