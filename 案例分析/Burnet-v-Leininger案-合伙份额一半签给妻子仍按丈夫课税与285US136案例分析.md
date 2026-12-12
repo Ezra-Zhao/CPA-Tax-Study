@@ -73,3 +73,31 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn thuế. (�
 मुख्य न्यायाधीश Hughes का मत तीन परतों में चलता है। पहली: साझेदार का दर्जा निजी सौदे से नहीं दिया जा सकता; पत्नी को साझेदार बनाने के लिए अन्य साझेदारों की सहमति चाहिए थी, यहाँ केवल सूचना थी, साझेदारी संपत्तियों के स्वामित्व या उद्यम के नियंत्रण में कोई बदलाव नहीं हुआ; अतः करार अधिक से अधिक उस राशि के आधे का साम्यिक समनुदेशन (equitable assignment) था जो पति को साझेदारी से मिलनी थी, और पत्नी ने बदले में पति को साझेदार होने के कारण होने वाली हानि का आधा भरने का वचन दिया। दूसरी: कर वितरण-हिस्से के पीछे चलता है; पति ही एकमात्र संबंधित साझेदार रहा, इसलिए धारा 218(a) के तहत उसका पूरा वितरण-हिस्सा उसी पर करयोग्य था — न्यायालय ने Lucas v. Earl, 281 U.S. 111 (1930) का स्पष्ट हवाला दिया कि भविष्य की आय का अग्रिम समनुदेशन कर नहीं खिसकाता — और पूरा कर पति पर लगाना असंवैधानिक भी नहीं था, क्योंकि पत्नी का हित पति के हिस्से से उत्पन्न और उसी पर निर्भर था (Hoeper v. Tax Commission, 284 U.S. 206 से भेद किया गया)। तीसरी, आधुनिक प्रतिध्वनि: Culbertson के वास्तविक साझेदारी आशय के समग्र-परीक्षण के साथ, Leininger पारिवारिक साझेदारियों के दो द्वार तय करता है — पहले, क्या हस्तांतरिती सचमुच साझेदार है (यहाँ: नहीं), फिर, हिस्से की आय किसकी है (यहाँ: मूल साझेदार की)। आज की धारा 704(e) पारिवारिक साझेदारियों के लिए पूंजी व मान्यता नियम जोड़ती है, पर आधार-रेखा वही है: बही-प्रविष्टियाँ और पार्श्व करार न साझेदार दर्जा बदलते हैं न आय का स्वामित्व। कैलिफ़ोर्निया भी साझेदारी आय पर साझेदार स्तर पर ही कर लगाता है (फ़ॉर्म 565 सूचना व इकाई-स्तरीय रिटर्न है)। स्रोत: Burnet v. Leininger, 285 U.S. 136, 139–142 (1932); Lucas v. Earl, 281 U.S. 111 (1930); IRC §§702, 704(e)। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, कर सलाह नहीं हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-12 05:55轮）：六语核心摘要
+
+### 中文
+
+本案的核心一句话：合伙所得跟着真正的合伙人走，不跟着夫妻私下协议走。Burnet v. Leininger, 285 U.S. 136 (1932)：丈夫把合伙权益一半「签给」妻子主张各报一半，最高法院按 1918/1921 年《收入法》第 218(a) 条与 Lucas v. Earl 的果实归属逻辑判全额归丈夫——其他合伙人从未同意妻子入伙、账面与经营都无妻子的位置，私下协议改不了合伙的税务身份。
+
+### English
+
+Core line: partnership income follows the real partner, not a private spousal agreement. In Burnet v. Leininger, 285 U.S. 136 (1932), the husband assigned half his partnership interest to his wife and claimed a fifty-fifty split; the Supreme Court, applying section 218(a) of the 1918 and 1921 Revenue Acts and the fruit-and-tree logic of Lucas v. Earl, taxed the whole share to the husband — the other partners never consented to the wife as a partner, and she had no place in the books or the business, so the private agreement could not change the partnership's tax identity.
+
+### Español
+
+Línea central: la renta de la sociedad sigue al socio real, no al acuerdo privado entre esposos. En Burnet v. Leininger, 285 U.S. 136 (1932), el marido cedió la mitad de su participación a su esposa y pretendió declarar mitad y mitad; la Corte Suprema, aplicando el §218(a) de las Leyes de Ingresos de 1918 y 1921 y la lógica del fruto y el árbol de Lucas v. Earl, gravó la totalidad al marido: los demás socios nunca consintieron a la esposa como socia, y ella no tenía lugar en los libros ni en el negocio, así que el acuerdo privado no podía cambiar la identidad fiscal de la sociedad. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 한 줄: 파트너십 소득은 부부 사이의 사적 합의를 따르지 않고 실제 파트너를 따릅니다. Burnet v. Leininger, 285 U.S. 136 (1932)에서 남편이 파트너십 지분 절반을 아내에게 「양도」하고 반반 신고를 주장했지만, 연방대법원은 1918/1921년 세입법 제218(a)조와 Lucas v. Earl의 과실 귀속 논리에 따라 전액을 남편에게 과세했습니다. 다른 파트너들이 아내의 입사에 동의한 적이 없고 장부와 경영 어디에도 아내의 자리가 없었으므로, 사적 합의가 파트너십의 세무상 지위를 바꿀 수 없었습니다.
+
+### Tiếng Việt（初译待校）
+
+Câu cốt lõi: thu nhập hợp danh đi theo đối tác thật, không theo thỏa thuận riêng giữa vợ chồng. Trong Burnet v. Leininger, 285 U.S. 136 (1932), người chồng chuyển nửa phần vốn hợp danh cho vợ và đòi khai chia đôi; Tòa Tối cao, áp dụng §218(a) của các Đạo luật Doanh thu 1918 và 1921 cùng logic quả và cây của Lucas v. Earl, đánh thuế toàn bộ phần vào người chồng — các đối tác khác chưa bao giờ đồng ý cho người vợ làm đối tác, và bà không có vị trí nào trong sổ sách hay việc kinh doanh, nên thỏa thuận riêng không thể thay đổi danh tính thuế của hợp danh.
+
+### हिन्दी（初译待校）
+
+मूल पंक्ति: साझेदारी आय वास्तविक साझेदार के पीछे चलती है, पत्नि-पति के निजी समझौते के पीछे नहीं। Burnet v. Leininger, 285 U.S. 136 (1932) में पति ने अपने साझेदारी हित का आधा पत्नी को «सौंपकर» आधा-आधा घोषणा का दावा किया; सर्वोच्च न्यायालय ने 1918 और 1921 राजस्व अधिनियमों की धारा 218(a) और Lucas v. Earl के फल-वृक्ष तर्क को लागू करके पूरी राशि पर पति को कर लगाया — अन्य साझेदारों ने पत्नी को साझेदार के रूप में कभी सहमति नहीं दी थी, और खातों या व्यवसाय में उसका कोई स्थान नहीं था, इसलिए निजी समझौता साझेदारी की कर-पहचान नहीं बदल सकता था।

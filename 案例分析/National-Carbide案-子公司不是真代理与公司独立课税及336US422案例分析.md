@@ -73,3 +73,31 @@ Tuyên bố: ghi chú học tập cá nhân, không phải tư vấn. (初译待
 न्यायालय ने द्वार पूरी तरह बंद नहीं किया: जो कंपनी अपने स्वामी-प्रधान के लिए एजेंट के सामान्य कार्य करती है, वह प्रधान की संपत्ति व आय संभालते हुए स्वयं करयोग्य नहीं होती — किंतु ये सहायक कंपनियाँ सच्ची एजेंट नहीं थीं। 336 U.S. 437 के छह कारक पूछते हैं: (1) क्या कंपनी प्रधान के नाम और उसके खाते के लिए कार्य करती है; (2) क्या प्रधान कंपनी के कार्यों से बाध्य होता है; (3) क्या कंपनी प्राप्त धन प्रधान को भेजती है; (4) क्या आय की प्राप्ति प्रधान के कर्मचारियों की सेवाओं और प्रधान की संपत्तियों के कारण है; (5) क्या कंपनी का प्रधान से संबंध इस तथ्य पर निर्भर है कि प्रधान उसका स्वामी है; (6) क्या उसका व्यावसायिक उद्देश्य एजेंट के सामान्य कर्तव्यों का निर्वहन है। स्वामित्व, बहियों और संचालन से ये कंपनियाँ स्वतंत्र संचालक लगती थीं और परीक्षण में असफल रहीं। चार दशक बाद Commissioner v. Bollinger, 485 U.S. 340 (1988) ने साक्ष्य-मानक ठोस किया: संपत्ति अर्जन के समय लिखित एजेंसी समझौता, उस संपत्ति के संबंध में हर प्रयोजन में केवल एजेंट के रूप में कार्य, और तृतीय पक्षों के साथ हर व्यवहार में एजेंट के रूप में प्रस्तुति — बाज़ार-दर व्यवहार या एजेंसी शुल्क आवश्यक नहीं। कैलिफ़ोर्निया भी अपने franchise tax ढाँचे में कंपनी को अलग रिपोर्टिंग व कर-इकाई मानता है (देखें Cal. Rev. & Tax. Code §23151 आदि)। (初译待校)
 
 अस्वीकरण: ये व्यक्तिगत अध्ययन नोट्स हैं, सलाह नहीं हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-12 05:55轮）：六语核心摘要
+
+### 中文
+
+本案的核心一句话：合同写「代理」救不了税。National Carbide Corp. v. Commissioner, 336 U.S. 422 (1949)：三家全资子公司只申报留下的名义金额，最高法院按 Moline Properties (1943) 的独立纳税主体线判子公司就全部利润课税——所有权与控制披上代理外衣，税法后果不变；只留 6% 利润的合同不构成税法意义的代理。本案同时是后世「公司代理六因素」的出处。
+
+### English
+
+Core line: calling the contract "agency" does not move the tax. In National Carbide Corp. v. Commissioner, 336 U.S. 422 (1949), three wholly owned subsidiaries reported only the nominal sums they kept; the Supreme Court, following the separate-taxable-entity line of Moline Properties (1943), taxed the subsidiaries on the whole of the profits — ownership and its incident control have no different tax consequences when clothed in the garb of agency, and a contract leaving the subsidiaries six percent of profits is not a tax agency. The case is also the source of the later six-factor corporate-agency test.
+
+### Español
+
+Línea central: llamar «agencia» al contrato no mueve el impuesto. En National Carbide Corp. v. Commissioner, 336 U.S. 422 (1949), tres filiales al 100 % declararon solo las sumas nominales que retenían; la Corte Suprema, siguiendo la línea de sujeto fiscal separado de Moline Properties (1943), las gravó por la totalidad de los beneficios: la propiedad y el control que la acompaña no tienen consecuencias fiscales distintas cuando se visten con el ropaje de la agencia, y un contrato que deja el 6 % de los beneficios no es agencia a efectos fiscales. El caso es además la fuente de la posterior prueba de agencia corporativa de seis factores. (初译待校)
+
+### 한국어（初译待校）
+
+핵심 한 줄: 계약에 「대리」라고 써도 세금은 움직이지 않습니다. National Carbide Corp. v. Commissioner, 336 U.S. 422 (1949)에서 전액 출자 자회사 셋이 손에 남긴 명목 금액만 신고했지만, 연방대법원은 Moline Properties (1943)의 독립 납세 주체 노선을 따라 이익 전액이 자회사에 과세된다고 했습니다. 소유와 그에 따르는 지배는 대리의 옷을 입어도 세법상 결과가 달라지지 않고, 이익의 6%만 남기는 계약은 세법상 대리가 아닙니다. 본 판결은 후대 「회사 대리 여섯 요소」 검사의 출처이기도 합니다.
+
+### Tiếng Việt（初译待校）
+
+Câu cốt lõi: gọi hợp đồng là «đại lý» không dời được thuế. Trong National Carbide Corp. v. Commissioner, 336 U.S. 422 (1949), ba công ty con sở hữu toàn phần chỉ khai khoản danh nghĩa giữ lại; Tòa Tối cao, theo đường lối chủ thể chịu thuế riêng của Moline Properties (1943), đánh thuế các công ty con trên toàn bộ lợi nhuận — quyền sở hữu và sự kiểm soát đi kèm không có hậu quả thuế khác đi khi khoác áo đại lý, và một hợp đồng chỉ để lại 6% lợi nhuận không phải là đại lý theo luật thuế. Vụ án cũng là nguồn gốc của bài kiểm tra đại lý doanh nghiệp sáu yếu tố về sau.
+
+### हिन्दी（初译待校）
+
+मूल पंक्ति: संविदा को «एजेंसी» कहना कर को नहीं हटाता। National Carbide Corp. v. Commissioner, 336 U.S. 422 (1949) में तीन पूर्ण-स्वामित्व वाली सहायक कंपनियों ने केवल रखी गई नाममात्र राशियाँ घोषित कीं; सर्वोच्च न्यायालय ने Moline Properties (1943) की पृथक कर-योग्य इकाई वाली रेखा का अनुसरण करते हुए सहायकों पर समस्त लाभ पर कर लगाया — स्वामित्व और उसके साथ का नियंत्रण एजेंसी के वेश में भी भिन्न कर-परिणाम नहीं लाते, और लाभ का 6 प्रतिशत छोड़ने वाली संविदा कर-दृष्टि से एजेंसी नहीं है। यह मामला बाद के छह-कारक निगम-एजेंसी परीक्षण का स्रोत भी है।
