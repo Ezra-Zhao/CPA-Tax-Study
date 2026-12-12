@@ -139,3 +139,32 @@ Bổ sung thêm nữa, trong thực tiễn hiện đại cánh cửa Logan hầu
 - 한국어 (초역·待校): 개인 학습 노트이며 법률·세무·의료 자문이 아닙니다. 구체적인 사안은 현행 공식 문언과 전문가 의견을 기준으로 합니다.
 - Tiếng Việt (bản dịch sơ bộ·待校): Ghi chú học tập cá nhân; không phải tư vấn pháp lý, thuế hay y tế. Với trường hợp cụ thể, căn cứ vào văn bản chính thức hiện hành và ý kiến chuyên môn.
 - हिन्दी (प्रारंभिक अनुवाद·待校): व्यक्तिगत अध्ययन नोट; यह कानूनी, कर या चिकित्सा सलाह नहीं है। विशिष्ट मामलों में वर्तमान आधिकारिक पाठ और पेशेवर सलाह ही मान्य है।
+
+
+---
+
+## 补译增量（2026-12-12 14:55轮）
+
+### 中文核心摘要
+
+本篇核心：Burnet v. Logan, 283 U.S. 404 (1931)——Logan 出售矿业公司股份，对价除现金外还有按将来实际开采矿石每吨付 60 美分的承诺；该权利在出售当年无法合理估值，最高法院遂按开放交易（open transaction）处理：交易先不关账，收款先回收基数，收回基数之后的部分才算所得。这不是免税，而是估值不能时实现原则的出口。后世把这条路收得很窄：临时法规只留给罕见且特殊的情形，现代默认路径是 §453 分期付款法；考试里开放交易是例外、不是常规，见到「对价估不出价值」先想本案，再想它为什么今天几乎用不上。
+
+### English Core Summary
+
+Core of this article: Burnet v. Logan, 283 U.S. 404 (1931) — Logan sold shares in a mining company for cash plus a promise to pay her 60 cents for each ton of ore actually extracted in the future. That right had no reasonably ascertainable value in the year of sale, so the Supreme Court applied open transaction treatment: the deal stays open, receipts first recover basis, and only amounts received after basis is fully recovered count as income. This is not an exemption; it is the realization principle's exit when valuation is impossible. Later law narrowed the path sharply: the temporary regulations reserve it for rare and extraordinary situations, and the modern default route is the section 453 installment method. For exam purposes the open transaction is the exception, not the norm.
+
+### Español (初译待校)
+
+Núcleo de este artículo: Burnet v. Logan, 283 U.S. 404 (1931) — Logan vendió acciones de una sociedad minera por efectivo más la promesa de pagarle 60 centavos por cada tonelada de mineral efectivamente extraída en el futuro. Ese derecho no tenía un valor razonablemente determinable en el año de la venta, así que el Tribunal Supremo aplicó el tratamiento de transacción abierta (open transaction): la operación queda abierta, lo cobrado primero recupera la base, y solo lo recibido tras recuperar toda la base cuenta como renta. No es una exención, sino la salida del principio de realización cuando la valoración es imposible. El derecho posterior estrechó mucho el camino: los reglamentos temporales lo reservan para situaciones raras y extraordinarias, y la ruta moderna por defecto es el método de pagos a plazos de la sección 453. En el examen, la transacción abierta es la excepción, no la norma. (初译待校)
+
+### 한국어 (初译待校)
+
+이 글의 핵심: Burnet v. Logan, 283 U.S. 404 (1931) — Logan은 광업 회사 주식을 현금과 장래 실제 채굴되는 광석 1톤당 60센트를 지급하겠다는 약속을 대가로 팔았습니다. 그 권리는 매각 연도에 합리적으로 확정할 수 있는 가치가 없었고, 대법원은 개방 거래(open transaction) 처리를 적용했습니다. 거래를 열어 둔 채 수령액으로 먼저 기준가액을 회수하고, 기준가액을 전부 회수한 뒤에 받는 금액만 소득으로 셉니다. 면세가 아니라, 평가가 불가능할 때 실현 원칙이 마련한 출구입니다. 후대 법은 이 길을 크게 좁혔습니다. 임시 규정은 희귀하고 예외적인 상황에만 남겨 두었고, 현대의 기본 경로는 §453 분할납부법입니다. 시험에서 개방 거래는 원칙이 아니라 예외입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Cốt lõi của bài này: Burnet v. Logan, 283 U.S. 404 (1931) — Logan bán cổ phần trong một công ty khai khoáng lấy tiền mặt cộng một cam kết trả cho bà 60 xu cho mỗi tấn quặng thực tế khai thác trong tương lai. Quyền đó không có giá trị có thể xác định hợp lý trong năm bán, nên Tòa án Tối cao áp dụng cách xử lý giao dịch mở (open transaction): giao dịch cứ để mở, tiền nhận về trước hết thu hồi basis, và chỉ phần nhận được sau khi basis đã thu hồi hết mới tính là thu nhập. Đây không phải miễn thuế, mà là lối thoát của nguyên tắc thực hiện khi không thể định giá. Luật về sau thu hẹp con đường này rất nhiều: các quy định tạm thời chỉ dành nó cho tình huống hiếm và đặc biệt, và lộ trình mặc định hiện đại là phương pháp trả góp theo điều 453. Trong phòng thi, giao dịch mở là ngoại lệ, không phải quy tắc. (初译待校)
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन लंबित)
+
+इस लेख का सार: Burnet v. Logan, 283 U.S. 404 (1931) — Logan ने एक खनन कंपनी के शेयर नकद और भविष्य में वास्तव में निकाले गए प्रत्येक टन अयस्क पर 60 सेंट देने के वादे के बदले बेचे। उस अधिकार का बिक्री-वर्ष में युक्तिसंगत रूप से निर्धारणीय मूल्य नहीं था, इसलिए सर्वोच्च न्यायालय ने खुला लेनदेन (open transaction) उपचार लगाया: सौदा खुला रहता है, प्राप्तियाँ पहले आधार वसूलती हैं, और आधार पूरी तरह वसूल होने के बाद मिली राशि ही आय गिनी जाती है। यह छूट नहीं है; यह मूल्यांकन असंभव होने पर वसूली-सिद्धांत का निकास है। बाद के कानून ने यह रास्ता बहुत संकरा कर दिया: अस्थायी विनियम इसे दुर्लभ व असाधारण स्थितियों के लिए रखते हैं, और आधुनिक डिफ़ॉल्ट मार्ग धारा 453 की किस्त पद्धति है। परीक्षा में खुला लेनदेन अपवाद है, नियम नहीं। (प्रारंभिक अनुवाद, संशोधन लंबित)
