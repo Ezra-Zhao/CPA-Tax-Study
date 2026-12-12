@@ -82,3 +82,17 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 면책: 개인 학습 노트이며 법률·세무·의료 조언이 아닙니다. (초역, 교정 대기)
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (Bản dịch sơ bộ, chờ hiệu đính)
 अस्वीकरण: यह व्यक्तिगत अध्ययन नोट है; कानूनी, कर या चिकित्सा सलाह नहीं है। (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-11 15:55轮）六语核心摘要
+
+**中文核心摘要**：South Dakota v. Wayfair 后，物理存在不再是征收销售税的唯一联结：达到销售州经济联结门槛的远程卖家须在该州登记、代收并解缴销售税；加州门槛为向加州买家销售有形动产超过 500,000 美元，通过大型平台销售的通常由平台代收，卖家仍须分渠道对账。
+
+**English**: After South Dakota v. Wayfair, physical presence is no longer the only sales-tax nexus: remote sellers crossing a state's economic-nexus threshold must register, collect, and remit. California's threshold is $500,000 of tangible-goods sales to California buyers; sales through large marketplaces are generally collected by the facilitator, but sellers must still reconcile by channel.
+
+**Español（初译待校）**: Tras Wayfair, la presencia física ya no es el único nexo: el vendedor remoto que supera el umbral económico de un estado debe registrarse, recaudar y remitir. En California el umbral es 500.000 dólares en ventas a compradores del estado; las plataformas suelen recaudar por el vendedor.
+
+**한국어（初译待校）**: Wayfair 이후 물리적 존재만이 판매세 넥서스의 기준이 아니다: 주의 경제적 넥서스 기준을 넘은 원격 판매자는 등록·징수·납부를 해야 한다. 캘리포니아 기준은 주내 구매자에 대한 유형 동산 판매 500,000달러이며, 대형 플랫폼 경유 판매는 통상 플랫폼이 대신 징수한다.
+
+**Tiếng Việt（初译待校）**: Sau Wayfair, hiện diện vật chất không còn là mối liên hệ duy nhất về thuế bán hàng: người bán từ xa vượt ngưỡng liên hệ kinh tế của một bang phải đăng ký, thu và nộp thuế. Ngưỡng của California là 500.000 đô doanh số hàng hóa hữu hình cho người mua trong bang; bán qua sàn lớn thường do sàn thu thay.
+
+**हिन्दी（初译待校）**: Wayfair के बाद भौतिक उपस्थिति ही sales tax nexus नहीं है: किसी राज्य की आर्थिक सीमा पार करने वाले remote seller को पंजीकरण, वसूली और जमा करना होगा। California की सीमा राज्य के खरीदारों को $500,000 की मूर्त वस्तु बिक्री है; बड़े marketplace से बिक्री पर आमतौर पर platform ही वसूलता है।
