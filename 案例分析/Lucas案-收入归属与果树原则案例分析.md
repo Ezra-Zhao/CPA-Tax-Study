@@ -91,3 +91,28 @@ Este artículo es una nota personal de estudio y no constituye asesoría fiscal.
 Bài viết này là ghi chép học tập cá nhân, không phải tư vấn thuế. Với việc cụ thể, hãy tham vấn CPA hoặc chuyên gia thuế có giấy phép. (bản dịch sơ bộ·待校)
 
 *六语对照：中文主文，English 次之，Español 为学习译稿，한국어·Tiếng Việt·हिन्दी 为初译待校。*
+
+
+---
+
+## 补译增量（2026-12-13 04:55轮）
+
+### 中文核心摘要
+Lucas v. Earl, 281 U.S. 111 (1930)，美国联邦最高法院，Holmes 法官执笔。加州律师 Guy C. Earl 与妻子于 1901 年签约，约定此后他赚取的一切薪金与费用两人各半共有；1920、1921 两个纳税年度他只就一半申报。税务机关主张全部收入归他，第九巡回一度支持合同安排，最高法院推翻：所得税法按「谁赚的」课税，预期性收入转让（anticipatory assignment of income）不能把税负挪给别人——Holmes 的比喻从此定型：果不能归于与结出它的树不同的另一棵树（the fruit is not to be attributed to a different tree from that on which it grew）。本案是收入归属原则的源头，后续谱系包括家庭合伙、赠与财产所得与第 704 条 (e) 款等成文接口。
+
+### English Core Summary
+Lucas v. Earl, 281 U.S. 111 (1930), U.S. Supreme Court, Holmes, J. California lawyer Guy C. Earl had contracted with his wife in 1901 that all salary and fees he thereafter earned would be owned by them in equal shares; for the 1920 and 1921 tax years he reported only half. The tax authorities assessed the whole to him; the Ninth Circuit at one point sustained the contract arrangement, and the Supreme Court reversed: the income tax falls on the one who earns it, and an anticipatory assignment of income cannot shift the burden to another — in Holmes's enduring metaphor, the fruit is not to be attributed to a different tree from that on which it grew. The case is the source of the assignment-of-income doctrine, whose later lineage includes family partnerships, income from gifted property, and statutory interfaces such as § 704(e).
+
+### Español (初译待校)
+Lucas v. Earl, 281 U.S. 111 (1930), Tribunal Supremo de EE. UU., opinión de Holmes. El abogado californiano Guy C. Earl había pactado con su esposa en 1901 que todo salario y honorario que ganara en adelante sería de ambos por mitades; en los años fiscales 1920 y 1921 declaró solo la mitad. La autoridad fiscal le imputó la totalidad; el Noveno Circuito llegó a sostener el arreglo contractual, y el Tribunal Supremo revocó: el impuesto sobre la renta grava a quien lo gana, y una cesión anticipada de ingresos (anticipatory assignment of income) no puede trasladar la carga a otro —en la metáfora perdurable de Holmes, el fruto no puede atribuirse a un árbol distinto de aquel en que creció—. El caso es la fuente de la doctrina de atribución de ingresos, cuyo linaje posterior incluye las sociedades familiares, la renta de bienes donados e interfaces legales como el § 704(e). (初译待校)
+
+### 한국어 (初译待校)
+Lucas v. Earl, 281 U.S. 111 (1930), 미국 연방대법원, Holmes 대법관 집필. 캘리포니아 변호사 Guy C. Earl은 1901년 아내와 계약해 이후 버는 모든 급여와 수수료를 두 사람이 절반씩 공유하기로 했고, 1920년과 1921년 과세연도에는 절반만 신고했습니다. 과세 당국은 전부 그에게 귀속시켰고, 제9순회법원은 한때 계약 약정을 지지했으나 대법원은 뒤집었습니다. 소득세는 '버는 사람'에게 부과되며, 예상 소득의 사전 양도(anticipatory assignment of income)로는 세 부담을 남에게 옮길 수 없습니다. Holmes의 비유가 여기서 정형화됐습니다 — 열매는 그것이 자란 나무와 다른 나무의 것으로 돌릴 수 없다. 이 사건은 소득 귀속 원칙의 원천이며, 이후 계보에는 가족 파트너십, 증여 재산 소득, 제704조 (e)항 같은 성문 인터페이스가 이어집니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Lucas v. Earl, 281 U.S. 111 (1930), Tòa Tối cao Hoa Kỳ, Thẩm phán Holmes viết. Luật sư California Guy C. Earl đã ký hợp đồng với vợ năm 1901 rằng mọi lương và phí ông kiếm được sau đó sẽ thuộc về hai người mỗi người một nửa; trong hai năm thuế 1920 và 1921 ông chỉ khai một nửa. Cơ quan thuế đánh toàn bộ vào ông; Tòa Phúc thẩm Khu vực 9 từng ủng hộ thỏa thuận hợp đồng, và Tòa Tối cao đã đảo ngược: thuế thu nhập đánh vào người kiếm ra nó, và việc chuyển nhượng thu nhập trước khi nó phát sinh (anticipatory assignment of income) không thể đẩy gánh nặng thuế sang người khác — theo ẩn dụ bền vững của Holmes, quả không thể được gán cho một cây khác với cây đã sinh ra nó. Vụ án là nguồn của học thuyết quy thuộc thu nhập, với dòng dõi sau này gồm partnership gia đình, thu nhập từ tài sản được tặng, và các giao diện thành văn như Điều 704(e). (初译待校)
+
+### हिन्दी (初译待校)
+Lucas v. Earl, 281 U.S. 111 (1930), अमेरिकी सुप्रीम कोर्ट, न्यायमूर्ति Holmes। कैलिफ़ोर्निया के वकील Guy C. Earl ने 1901 में अपनी पत्नी से अनुबंध किया था कि आगे वह जो भी वेतन व फ़ीस कमाएगा वह दोनों के बीच आधा-आधा साझा होगा; 1920 और 1921 कर-वर्षों में उन्होंने केवल आधा ही घोषित किया। कर-प्राधिकरण ने पूरी राशि उन्हीं पर लगाई; नौवें सर्किट ने एक समय अनुबंध-व्यवस्था का समर्थन किया, और सुप्रीम कोर्ट ने पलट दिया: आयकर उसी पर लगता है जो कमाता है, और आय का पूर्वानुमानित समनुदेशन (anticipatory assignment of income) कर-बोझ दूसरे पर नहीं डाल सकता — Holmes के स्थायी रूपक में, फल को उस पेड़ से अलग किसी और पेड़ का नहीं माना जा सकता जिस पर वह उगा। यह मामला आय-अभ्यारोपण सिद्धांत का स्रोत है, जिसकी बाद की वंशावली में पारिवारिक साझेदारियाँ, उपहार-संपत्ति से आय और § 704(e) जैसे वैधानिक इंटरफ़ेस शामिल हैं। (初译待校)
+
+声明：个人学习笔记，不构成税务建议。 Personal study notes, not tax advice.

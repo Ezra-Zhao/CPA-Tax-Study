@@ -105,3 +105,28 @@ Duberstein को वर्तमान क़ानून में रखक�
 - हिन्दी (प्रारंभिक अनुवाद·待校): यह संग्रह केवल व्यक्तिगत अध्ययन नोट है और कर, कानूनी या वित्तीय सलाह नहीं है। विशिष्ट मामलों में लाइसेंसधारी CPA, कर-वकील या संबंधित पेशेवर से परामर्श करें।
 
 *六语对照：中文主文，English 次之，Español 为学习译稿，한국어·Tiếng Việt·हिन्दी 为初译待校。*
+
+
+---
+
+## 补译增量（2026-12-13 04:55轮）
+
+### 中文核心摘要
+Commissioner v. Duberstein, 363 U.S. 278 (1960)，美国联邦最高法院，Brennan 法官执笔，与 Stanton 案合并审理。金属回收商 Duberstein 长期给 Berman 公司介绍客户，Berman 送他一辆凯迪拉克并把车款作经营费用扣除；税务法院认定这是对过去服务的报酬、不是赠与，最高法院维持：判断第 102 条「赠与」看转让人（赠与人）的主导意图，须出于「脱离利害的慷慨」（detached and disinterested generosity）——出于感激、敬意、喜爱、同情或慈善冲动；雇主／交易对手基于过往服务与预期回报的给付不是赠与。对照的 Stanton 案中，教会给三十年老雇员的 20,000 美元酬谢金被认定为可排除的赠与，最高法院维持该认定。分界不在形式与名目，只在动机，由事实审按全部情境判断。
+
+### English Core Summary
+Commissioner v. Duberstein, 363 U.S. 278 (1960), U.S. Supreme Court, Brennan, J., decided together with the Stanton case. Duberstein, a metal-recycling executive, had long referred customers to the Berman company, which gave him a Cadillac and deducted the car as a business expense; the Tax Court held it was compensation for past services, not a gift, and the Supreme Court affirmed: whether a transfer is a 'gift' under § 102 turns on the transferor's dominant intention — it must proceed from 'detached and disinterested generosity,' out of affection, respect, admiration, charity, or like impulses; a payment by a business counterparty grounded in past services and expected returns is not a gift. In the companion Stanton case, a church's $20,000 gratuity to a thirty-year employee was held an excludable gift, and the Court affirmed that treatment. The line is not form or label but motive, judged by the fact-finder on the whole context.
+
+### Español (初译待校)
+Commissioner v. Duberstein, 363 U.S. 278 (1960), Tribunal Supremo de EE. UU., opinión de Brennan, resuelto junto con el caso Stanton. Duberstein, ejecutivo del reciclaje de metales, había referido clientes durante años a la empresa Berman, que le regaló un Cadillac y dedujo el coche como gasto empresarial; el Tribunal Fiscal sostuvo que era remuneración por servicios pasados, no una donación, y el Tribunal Supremo confirmó: si una transferencia es «donación» bajo el § 102 depende de la intención dominante del transmitente —debe proceder de una «generosidad desprendida y desinteresada» (detached and disinterested generosity), nacida del afecto, el respeto, la admiración, la caridad o impulsos semejantes; un pago de una contraparte comercial fundado en servicios pasados y retornos esperados no es donación—. En el caso compañero Stanton, la gratificación de 20.000 dólares de una iglesia a un empleado de treinta años fue declarada donación excluible, y el Tribunal confirmó ese trato. La línea no es la forma ni el nombre, sino el motivo, juzgado por el órgano de hecho sobre todo el contexto. (初译待校)
+
+### 한국어 (初译待校)
+Commissioner v. Duberstein, 363 U.S. 278 (1960), 미국 연방대법원, Brennan 대법관 집필, Stanton 사건과 병합 심리. 금속 재활용 경영자 Duberstein은 오랫동안 Berman 회사에 고객을 소개했고, 그 회사는 그에게 캐딜락을 주고 차량 대금을 영업비용으로 공제했습니다. 조세법원은 과거 용역에 대한 보수이지 증여가 아니라고 했고, 대법원은 유지했습니다. 제102조의 '증여'인지는 양도인(증여자)의 지배적 의도로 판단하며, '사심 없는 관대함'(detached and disinterested generosity) — 애정, 존경, 감탄, 자선 같은 동기 — 에서 나와야 합니다. 과거 용역과 기대 수익에 기초한 거래 상대방의 지급은 증여가 아닙니다. 병합된 Stanton 사건에서는 교회가 30년 근속 직원에게 준 20,000달러 사례금이 배제 가능한 증여로 인정됐고 대법원은 그 처리를 유지했습니다. 경계는 형식이나 명칭이 아니라 동기이며, 사실심이 전체 정황으로 판단합니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Commissioner v. Duberstein, 363 U.S. 278 (1960), Tòa Tối cao Hoa Kỳ, Thẩm phán Brennan viết, xét chung với vụ Stanton. Duberstein, một giám đốc tái chế kim loại, lâu năm giới thiệu khách hàng cho công ty Berman; công ty tặng ông một chiếc Cadillac và khấu trừ chiếc xe như chi phí kinh doanh. Tòa Thuế phán đó là thù lao cho dịch vụ quá khứ, không phải quà tặng, và Tòa Tối cao giữ nguyên: một khoản chuyển giao có phải là 'quà tặng' theo Điều 102 hay không tùy thuộc vào ý định chủ đạo của người chuyển giao — nó phải xuất phát từ 'sự hào phóng tách rời và vô tư' (detached and disinterested generosity), từ tình cảm, sự kính trọng, ngưỡng mộ, từ thiện hoặc những xung động tương tự; một khoản chi trả của đối tác kinh doanh dựa trên dịch vụ quá khứ và lợi nhuận kỳ vọng không phải là quà tặng. Trong vụ Stanton đi kèm, khoản tiền tri ân 20.000 đô của một nhà thờ cho nhân viên ba mươi năm được phán là quà tặng được loại trừ, và Tòa giữ nguyên cách xử lý đó. Ranh giới không nằm ở hình thức hay tên gọi mà ở động cơ, do cơ quan xét xử sự kiện phán xét trên toàn bộ bối cảnh. (初译待校)
+
+### हिन्दी (初译待校)
+Commissioner v. Duberstein, 363 U.S. 278 (1960), अमेरिकी सुप्रीम कोर्ट, न्यायमूर्ति Brennan, Stanton मामले के साथ निर्णीत। धातु-पुनर्चक्रण कार्यकारी Duberstein ने लंबे समय तक Berman कंपनी को ग्राहक भेजे थे; कंपनी ने उन्हें एक कैडिलैक दी और गाड़ी को व्यावसायिक व्यय के रूप में काट लिया। कर न्यायालय ने कहा कि यह पिछले सेवाओं का पारिश्रमिक था, उपहार नहीं, और सुप्रीम कोर्ट ने बरकरार रखा: § 102 के तहत कोई हस्तांतरण 'उपहार' है या नहीं, यह हस्तांतरणकर्ता के प्रधान आशय पर निर्भर है — वह 'निःस्वार्थ और निष्पक्ष उदारता' (detached and disinterested generosity) से आना चाहिए, स्नेह, सम्मान, प्रशंसा, दान या समान आवेगों से; पिछले सेवाओं और अपेक्षित प्रतिफल पर आधारित व्यावसायिक प्रतिपक्ष का भुगतान उपहार नहीं है। साथ के Stanton मामले में, एक चर्च द्वारा तीस-वर्षीय कर्मचारी को दी गई 20,000 डॉलर की आभार-राशि अपवर्जनीय उपहार मानी गई, और कोर्ट ने वह व्यवहार बरकरार रखा। रेखा रूप या नाम में नहीं, आशय में है, जिसका निर्णय तथ्य-निर्धारक पूरे संदर्भ पर करता है। (初译待校)
+
+声明：个人学习笔记，不构成税务建议。 Personal study notes, not tax advice.
