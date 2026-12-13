@@ -48,3 +48,24 @@ IRS 的打法是实质重于形式：FSC 的股份名义上是 IRA 的，实质�
 - 审稿结果：A1、A4、A5、A7 判 CORRECT。A2、A3、A6 被审方 FLAG，理由均为「需进一步核实」而非指出具体错误，经一手来源裁决全部为稿件为准、不采纳：A2——税务法院摘要原文即「each P directly contributed $2,000, the applicable contribution limit」且 IRA「paid a nominal amount for stock in the FSC」，稿件表述与原文一致；A3——摘要原文「From 1998 to 2002 Ps routed payments totaling $533,057」，金额与年份逐字对上；A6——第九巡回摘要原文即税务法院以实质重于形式重定性、巡回以 FSC 法条属国会授权的形式实质分离为由推翻、并「joined three other circuits」，稿件为准。
 - 稿件修改：仅 X 版按权重硬顶删减铺陈（见上），完整版未做修改（审稿无成立的问题项）。
 - 定稿结论：通过（legacy-openai 跨模型交叉审＋税务法院／第九巡回意见一手来源人工复核与异议裁决，2026-12-01）。
+
+
+## 补译增量（2026-12-12 23:55轮）
+
+### 中文
+核心摘要：Mazzei v. Commissioner, 150 T.C. No. 7 (2018)：家族企业经百慕大外国销售公司（FSC）把 $533,057 利润以分红形式送进每人仅按当年 $2,000 上限新建的 Roth IRA，税务法院按实质重于形式认定分红实质是纳税人收入再供款，构成超额供款、按第 4973 条课每年 6% 消费税（第 6651(a) 条迟报附加税未获支持）；第九巡回 2021 年推翻：FSC 制度本身就是国会明文授权的形式安排，实质原则不能推翻国会亲手设计的通道。
+
+### English
+Core summary: Mazzei v. Commissioner, 150 T.C. No. 7 (2018): a family business routed $533,057 of profits through a Bermuda foreign sales corporation (FSC) into Roth IRAs opened with only the then-$2,000 annual contribution each; the Tax Court applied substance over form, treated the dividends as the taxpayers' own income re-contributed, found excess contributions, and imposed the § 4973 6% annual excise tax (while rejecting the § 6651(a) late-filing addition). The Ninth Circuit reversed in 2021: the FSC regime was itself a form Congress expressly authorized, and the substance-over-form doctrine cannot override a channel Congress designed.
+
+### Español (初译待校)
+Resumen central: Mazzei v. Commissioner, 150 T.C. No. 7 (2018): una empresa familiar canalizó $533,057 de ganancias a través de una sociedad de ventas extranjeras (FSC) de Bermudas hacia cuentas Roth IRA abiertas con solo el aporte anual de $2,000 de entonces; el Tribunal Fiscal aplicó la sustancia sobre la forma, trató los dividendos como ingreso propio reaportado, halló aportes excesivos e impuso el impuesto especial anual del 6% del § 4973 (sin apoyar la adición por presentación tardía del § 6651(a)). El Noveno Circuito revocó en 2021: el régimen FSC era en sí una forma autorizada expresamente por el Congreso, y la doctrina de sustancia no puede anular un canal que el Congreso diseñó. (初译待校)
+
+### 한국어 (初译待校)
+핵심 요약: Mazzei v. Commissioner, 150 T.C. No. 7 (2018): 가족 기업이 버뮤다 외국판매법인(FSC)을 통해 533,057달러의 이익을, 당시 연간 한도인 2,000달러씩만 넣어 만든 Roth IRA로 배당 형태로 보냈습니다. 조세법원은 실질 우선 원칙으로 배당을 납세자 본인의 소득을 다시 납입한 것으로 보아 초과 납입으로 판단하고 제4973조의 연 6% 소비세를 부과했습니다(제6651(a)조 지연 신고 가산세는 인정되지 않음). 제9순회법원은 2021년에 뒤집었습니다: FSC 제도 자체가 의회가 명문으로 승인한 형식이며, 실질 원칙이 의회가 설계한 통로를 무너뜨릴 수는 없다는 것입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: Mazzei v. Commissioner, 150 T.C. No. 7 (2018): một doanh nghiệp gia đình chuyển $533,057 lợi nhuận qua một công ty bán hàng nước ngoài (FSC) ở Bermuda vào các tài khoản Roth IRA chỉ mở bằng mức đóng góp hằng năm $2,000 thời đó; Tòa Thuế áp dụng nguyên tắc thực chất trên hình thức, coi cổ tức là thu nhập của chính người nộp thuế đóng góp lại, kết luận đóng góp vượt mức và áp thuế tiêu thụ 6% hằng năm theo Điều 4973 (không ủng hộ khoản cộng thêm nộp muộn theo Điều 6651(a)). Tòa Phúc thẩm Khu vực 9 đảo ngược năm 2021: chế độ FSC tự nó là một hình thức được Quốc hội cho phép rõ ràng, và học thuyết thực chất không thể lật đổ một kênh do Quốc hội thiết kế. (初译待校)
+
+### हिन्दी (初译待校)
+मुख्य सार: Mazzei v. Commissioner, 150 T.C. No. 7 (2018): एक पारिवारिक व्यवसाय ने बरमूडा की विदेशी बिक्री निगम (FSC) के माध्यम से $533,057 लाभ उन Roth IRA में पहुँचाया जो केवल तत्कालीन $2,000 वार्षिक योगदान से खोले गए थे; कर न्यायालय ने रूप पर सार का सिद्धांत लगाकर लाभांश को करदाताओं की अपनी आय का पुनः योगदान माना, अतिरिक्त योगदान पाया और धारा 4973 का 6% वार्षिक उत्पाद शुल्क लगाया (धारा 6651(a) की विलंब-दाखिला वृद्धि स्वीकार नहीं हुई)। नौवें सर्किट ने 2021 में पलट दिया: FSC व्यवस्था स्वयं कांग्रेस द्वारा स्पष्ट रूप से अधिकृत एक रूप थी, और सार-सिद्धांत कांग्रेस द्वारा डिज़ाइन किए गए मार्ग को नहीं उलट सकता। (初译待校)
