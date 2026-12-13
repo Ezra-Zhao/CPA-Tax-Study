@@ -154,3 +154,26 @@ Quy tắc thực hành rất gọn: tiền và tài sản tìm được được
 *고지 (초역 · 初译待校): 개인 학습 노트이며 세무 조언이 아닙니다.*
 *Tuyên bố (bản dịch sơ bộ · 初译待校): Ghi chú học tập cá nhân, không phải tư vấn thuế.*
 *अस्वीकरण (प्रारंभिक अनुवाद · 初译待校): व्यक्तिगत अध्ययन नोट; यह कर सलाह नहीं है।*
+
+
+---
+
+## 补译增量（2026-12-13 02:55轮）
+
+### 中文核心摘要
+Cesarini v. United States, 296 F. Supp. 3 (N.D. Ohio 1969)，第六巡回以 428 F.2d 812 (6th Cir. 1970) 全体一致维持：1957 年约 15 美元买下的二手钢琴里，1964 年发现 4,467.00 美元旧币。法院认定藏宝依财政条例第 1.61-14(a) 条与 Rev. Rul. 61, 1953-1 C.B. 17，按美元价值计入总收入，计入年度是归于无争议占有的发现年 1964 年而非买琴年；无出售或交换，不享资本利得待遇，836.51 美元退税驳回。赠与抗辩不成立：第 61 条先推定计入，主张排除者须自寻排除条款。
+
+### English Core Summary
+Cesarini v. United States, 296 F. Supp. 3 (N.D. Ohio 1969), affirmed per curiam, 428 F.2d 812 (6th Cir. 1970): $4,467.00 in old currency was found in 1964 inside a used piano bought at auction in 1957 for about $15. Under Treas. Reg. § 1.61-14(a) and Rev. Rul. 61, 1953-1 C.B. 17, treasure trove is gross income at its value in United States currency for the year it is reduced to undisputed possession — the discovery year 1964, not the purchase year. With no sale or exchange there was no capital gain, and the $836.51 refund claim was denied; the gift defense failed because § 61 presumes inclusion and the taxpayer must point to a specific exclusion.
+
+### Español (初译待校)
+Cesarini v. United States, 296 F. Supp. 3 (N.D. Ohio 1969), confirmado per curiam, 428 F.2d 812 (6th Cir. 1970): en 1964 se hallaron 4.467,00 dólares en billetes antiguos dentro de un piano usado comprado en subasta en 1957 por unos 15 dólares. Según el reglamento § 1.61-14(a) y la Rev. Rul. 61, 1953-1 C.B. 17, el tesoro hallado es ingreso bruto por su valor en moneda estadounidense en el año en que pasa a posesión indiscutida: el año del hallazgo, 1964, no el de la compra. Sin venta ni intercambio no hubo ganancia de capital y se denegó la devolución de 836,51 dólares; la defensa de la donación fracasó porque la sección 61 presume la inclusión. (初译待校)
+
+### 한국어 (初译待校)
+Cesarini v. United States, 296 F. Supp. 3 (N.D. Ohio 1969), 제6순회 전원일치 유지 428 F.2d 812 (6th Cir. 1970): 1957년 약 15달러에 경매로 산 중고 피아노 안에서 1964년에 구화폐 4,467.00달러가 발견됐습니다. 재무부 규정 제1.61-14(a)조와 Rev. Rul. 61, 1953-1 C.B. 17에 따라 보물은 분쟁 없는 점유로 귀속된 해 — 구매 연도가 아닌 발견 연도 1964년 — 에 미국 통화 가치로 총소득에 포함됩니다. 매각이나 교환이 없어 자본이득 대우는 없었고 836.51달러 환급 청구는 기각됐으며, 제61조가 포함을 추정하므로 증여 항변도 성립하지 않았습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Cesarini v. United States, 296 F. Supp. 3 (N.D. Ohio 1969), được giữ nguyên per curiam, 428 F.2d 812 (6th Cir. 1970): năm 1964, người ta tìm thấy 4.467,00 đô la tiền cũ bên trong cây đàn piano cũ mua đấu giá năm 1957 với giá khoảng 15 đô la. Theo Quy định § 1.61-14(a) và Rev. Rul. 61, 1953-1 C.B. 17, của cải chôn giấu tìm thấy là tổng thu nhập theo giá trị quy ra tiền Hoa Kỳ vào năm nó thuộc về quyền chiếm hữu không tranh chấp — năm phát hiện 1964, không phải năm mua đàn. Không có mua bán hay trao đổi nên không có lãi vốn, yêu cầu hoàn thuế 836,51 đô la bị bác, và lập luận quà tặng thất bại vì Điều 61 suy đoán là bao gồm. (初译待校)
+
+### हिन्दी (初译待校)
+Cesarini v. United States, 296 F. Supp. 3 (N.D. Ohio 1969), per curiam पुष्टि, 428 F.2d 812 (6th Cir. 1970): 1957 में लगभग $15 में नीलामी से खरीदे गए पुराने पियानो के अंदर 1964 में $4,467.00 की पुरानी मुद्रा मिली। विनियम § 1.61-14(a) और Rev. Rul. 61, 1953-1 C.B. 17 के अनुसार मिला ख़ज़ाना उस वर्ष अमेरिकी मुद्रा मूल्य पर सकल आय है जिस वर्ष वह निर्विवाद कब्ज़े में आता है — खरीद वर्ष नहीं, खोज वर्ष 1964। बिक्री या विनिमय न होने से पूँजीगत लाभ नहीं मिला और $836.51 की वापसी का दावा खारिज हुआ; उपहार-बचाव भी असफल रहा क्योंकि धारा 61 समावेश की धारणा रखती है। (初译待校)
