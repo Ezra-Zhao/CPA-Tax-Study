@@ -142,3 +142,19 @@ Comprobaciones aritméticas (verificadas en local por centavos enteros y por Dec
 *개인 학습 노트이며 세무 자문이 아닙니다. 구체적인 사안은 자격 있는 세무 전문가에게 상담하십시오. (초역, 원어민 감수 대기)*
 *Ghi chú học tập cá nhân, không cấu thành tư vấn thuế. Với trường hợp cụ thể, hãy tham vấn chuyên gia thuế có giấy phép hành nghề. (bản dịch sơ bộ, chờ hiệu đính)*
 *यह व्यक्तिगत अध्ययन नोट है और कर सलाह नहीं है। किसी विशिष्ट मामले के लिए लाइसेंस-प्राप्त कर पेशेवर से परामर्श करें। (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)*
+
+## 补译增量（2026-12-12 16:55轮）
+
+**中文：** Brown Shoe Co. v. Commissioner, 339 U.S. 583 (1950) 认定：1914–1939 年间十二个镇的社区团体为诱使公司落厂或扩厂而给的现金 885,559.45 美元与厂房 85,471.56 美元（合计 971,031.01 美元），是非股东对公司的资本注资、不是收入对价，后成为 § 118 的源头判例之一。分界不在账务处理（钱进一般账户、贷记盈余），而在给付者的意图——图的是社区就业与繁荣、不是购买服务。
+
+**English:** Brown Shoe Co. v. Commissioner, 339 U.S. 583 (1950) held that cash of $885,559.45 and buildings of $85,471.56 — $971,031.01 in total — given between 1914 and 1939 by community groups in twelve towns to induce the company to locate or expand plants were nonshareholder contributions to capital, not payment for services, a source case for § 118. The line turns not on bookkeeping (the cash went into the general account and was credited to surplus) but on the transferors' intent: they sought community jobs and prosperity, not services in return.
+
+**Español:** Brown Shoe Co. v. Commissioner, 339 U.S. 583 (1950) sostuvo que el efectivo de 885.559,45 dólares y los edificios de 85.471,56 dólares —971.031,01 dólares en total— entregados entre 1914 y 1939 por grupos comunitarios de doce localidades para inducir a la empresa a instalar o ampliar fábricas fueron aportaciones de capital de no accionistas, no un pago por servicios, un precedente fuente del § 118. La frontera no está en la contabilidad (el dinero entró en la cuenta general y se acreditó a excedente), sino en la intención de quien entrega: buscaba empleo y prosperidad para la comunidad, no servicios a cambio.
+
+**한국어（初译待校）:** Brown Shoe Co. v. Commissioner, 339 U.S. 583 (1950)는 1914–1939년 사이 열두 개 마을의 지역사회 단체가 공장 유치·확장을 유도하려고 제공한 현금 885,559.45달러와 건물 85,471.56달러(합계 971,031.01달러)는 서비스의 대가가 아니라 비주주의 자본 출자라고 판결했으며, 이는 § 118의 원천 판례 중 하나가 됐습니다. 경계는 회계 처리(현금은 일반 계좌에 들어가 잉여금으로 계상됨)가 아니라 제공자의 의도, 즉 서비스 구매가 아니라 지역사회의 일자리와 번영을 노렸는지에 있습니다.
+
+**Tiếng Việt（初译待校）:** Brown Shoe Co. v. Commissioner, 339 U.S. 583 (1950) phán quyết rằng tiền mặt 885.559,45 đô la và nhà xưởng 85.471,56 đô la — tổng cộng 971.031,01 đô la — do các nhóm cộng đồng ở mười hai thị trấn trao trong giai đoạn 1914–1939 để khuyến khích công ty đặt hoặc mở rộng nhà máy là khoản góp vốn của người không phải cổ đông, không phải tiền trả cho dịch vụ, một án lệ nguồn của § 118. Ranh giới không nằm ở cách hạch toán (tiền vào tài khoản chung và ghi có vào thặng dư) mà ở ý định của bên trao: họ nhắm tới việc làm và sự thịnh vượng của cộng đồng, không phải mua dịch vụ.
+
+**हिन्दी（初译待校）:** Brown Shoe Co. v. Commissioner, 339 U.S. 583 (1950) ने माना कि 1914–1939 के बीच बारह कस्बों के सामुदायिक समूहों द्वारा कंपनी को संयंत्र लगाने या विस्तार के लिए प्रेरित करने हेतु दिए गए 885,559.45 डॉलर नकद और 85,471.56 डॉलर भवन — कुल 971,031.01 डॉलर — गैर-शेयरधारक पूंजी अंशदान थे, सेवाओं का भुगतान नहीं; यह § 118 का एक स्रोत मामला बना। सीमा लेखांकन में नहीं है (नकदी सामान्य खाते में गई और अधिशेष में जमा हुई), बल्कि देने वाले के आशय में है: उनका लक्ष्य सामुदायिक रोज़गार और समृद्धि था, बदले में सेवाएँ खरीदना नहीं।
+
+*声明：个人学习笔记，不构成税务建议。*

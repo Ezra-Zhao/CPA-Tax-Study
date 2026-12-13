@@ -161,3 +161,19 @@ Ví dụ giảng dạy (số liệu tự biên, tính lại bằng số nguyên 
 **来源与依据**：Interstate Transit Lines v. Commissioner, 319 U.S. 590 (1943)，No. 552，1943 年 4 月 19 日辩论、6 月 14 日判决，Reed 法官执笔多数意见（维持 44 B.T.A. 957 与第八巡回 130 F.2d 136），Jackson 法官异议（首席大法官与 Murphy 法官加入），再审申请 1943 年 10 月 11 日被驳回；判词原文（含提要三点、28,100.66 美元亏损额、每英里 5 美分互租安排、每月按客运与交通里程分摊、1932–1933 年按 1932 年收入法第 141 条合并申报、Stages 其后解散）经 govinfo 官方 U.S. Reports 文本逐项回核；所引 New Colonial Ice Co. v. Helvering, 292 U.S. 435, 440、Deputy v. Du Pont, 308 U.S. 488, 493–494、Edwards v. Chile Copper Co., 270 U.S. 452、Texas-Empire Pipe Line Co. v. Commissioner, 127 F.2d 220、Moline Properties, Inc. v. Commissioner, 319 U.S. 436 (1943) 与异议所引 Texas and Pacific Railway v. Commissioner, No. 105730 (T.C. Mar. 25, 1943) 均以判词原文为准。加州合并报告与联邦合并申报部分为现行制度通例口径。
 
 *声明：个人学习笔记，不构成税务建议。具体集团内资金安排的定性以合同条款、分配记录与现行合并申报规则逐案核对为准。*
+
+## 补译增量（2026-12-12 16:55轮）
+
+**中文：** Interstate Transit Lines v. Commissioner, 319 U.S. 590 (1943) 维持驳回扣除：母公司按合同替全资子公司 Stages 补 1936 年度经营亏损 28,100.66 美元，不是母公司在 1936 年收入法 § 23(a) 下的普通且必要经营费用。扣除是立法恩惠、举证在纳税人；无证据把亏损在子公司州内与州际业务间分配时，全部亏损归于州内业务，且仅有合同义务本身撑不起扣除。
+
+**English:** Interstate Transit Lines v. Commissioner, 319 U.S. 590 (1943) affirmed the disallowance: a parent's contract payment covering its wholly owned subsidiary Stages' 1936 operating deficit of $28,100.66 was not the parent's ordinary and necessary business expense under § 23(a) of the Revenue Act of 1936. A deduction is a matter of legislative grace and the taxpayer bears the burden of proof; with no proof allocating the deficit between the subsidiary's intrastate and interstate business, the entire deficit is attributed to the intrastate business, and a contractual obligation alone does not sustain the deduction.
+
+**Español:** Interstate Transit Lines v. Commissioner, 319 U.S. 590 (1943) confirmó el rechazo: el pago contractual de la matriz que cubrió el déficit operativo de 1936 de su filial íntegramente participada Stages, de 28.100,66 dólares, no era un gasto comercial ordinario y necesario de la matriz bajo el § 23(a) de la Revenue Act de 1936. La deducción es una gracia legislativa y la carga de la prueba recae en el contribuyente; sin prueba que asigne el déficit entre el negocio intraestatal e interestatal de la filial, todo el déficit se atribuye al negocio intraestatal, y la mera obligación contractual no sostiene la deducción.
+
+**한국어（初译待校）:** Interstate Transit Lines v. Commissioner, 319 U.S. 590 (1943)는 공제 부인을 유지했습니다. 모회사가 완전 자회사 Stages의 1936년도 영업적자 28,100.66달러를 계약에 따라 보전한 금액은 1936년 세입법 § 23(a)상 모회사 자신의 통상적이고 필요한 사업비용이 아닙니다. 공제는 입법적 은혜이며 입증책임은 납세자에게 있고, 자회사의 주내 사업과 주간 사업 사이에 적자를 배분할 증거가 없으면 적자 전액이 주내 사업에 귀속되며, 계약상 의무만으로는 공제가 성립하지 않습니다.
+
+**Tiếng Việt（初译待校）:** Interstate Transit Lines v. Commissioner, 319 U.S. 590 (1943) giữ nguyên việc bác khấu trừ: khoản thanh toán theo hợp đồng của công ty mẹ bù khoản thâm hụt hoạt động năm 1936 trị giá 28.100,66 đô la của công ty con sở hữu toàn bộ Stages không phải là chi phí kinh doanh thông thường và cần thiết của công ty mẹ theo § 23(a) của Revenue Act 1936. Khấu trừ là ân huệ lập pháp và người nộp thuế chịu gánh nặng chứng minh; khi không có chứng cứ phân bổ khoản thâm hụt giữa hoạt động nội bang và liên bang của công ty con, toàn bộ thâm hụt được quy cho hoạt động nội bang, và chỉ nghĩa vụ hợp đồng thôi thì không đủ để duy trì khoản khấu trừ.
+
+**हिन्दी（初译待校）:** Interstate Transit Lines v. Commissioner, 319 U.S. 590 (1943) ने कटौती की अस्वीकृति को बरकरार रखा: मूल कंपनी द्वारा अपनी पूर्ण-स्वामित्व वाली सहायक Stages के 1936 के परिचालन घाटे 28,100.66 डॉलर को अनुबंध के तहत भरना, Revenue Act 1936 की § 23(a) के तहत मूल कंपनी का अपना साधारण और आवश्यक व्यावसायिक व्यय नहीं था। कटौती विधायी अनुग्रह है और प्रमाण का भार करदाता पर है; सहायक के अंतःराज्यीय और अंतर्राज्यीय कारोबार के बीच घाटे के आवंटन का प्रमाण न होने पर पूरा घाटा अंतःराज्यीय कारोबार को ही सौंपा जाता है, और केवल अनुबंधीय दायित्व कटौती को बनाए नहीं रखता।
+
+*声明：个人学习笔记，不构成税务建议。*
