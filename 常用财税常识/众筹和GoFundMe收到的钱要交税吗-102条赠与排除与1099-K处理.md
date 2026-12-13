@@ -87,3 +87,26 @@ Thêm nữa, phần quà tặng vượt mức loại trừ hằng năm phải kh
 - हिन्दी: नियोक्ता द्वारा शुरू या सहभागिता वाले क्राउडफंडिंग को पहले पारिश्रमिक के रूप में देखना चाहिए: कर्मचारी सहकर्मी के लिए धन जुटाए और नियोक्ता धन दे या रोज़गार-संबंध के आधार पर भुगतान करे, तो वह राशि उपहार न होकर कर्मचारी की करयोग्य पारिश्रमिक हो सकती है.
 
 （本节韩／越／印三语译文均为初译待校。）
+
+
+## 补译增量（2026-12-13 13:55轮）
+
+> 本节为存量补译增量：把本篇核心结论以六语对照补齐于文末，只加不改原文。
+
+### 中文
+核心总结：GoFundMe 等个人求助众筹收到的钱是否课税，先看性质不看平台。为个人困难收到的、捐赠人出于无私赠与意愿（detached and disinterested generosity）给付的款项，按 IRC § 102 属于赠与，受赠人不计入总收入；以经营、预售或提供回报为目的收到的款项，则按 § 61 计入收入。收到 Form 1099-K 只说明平台履行了信息申报，它本身不决定这笔钱是否应税——应税与否回到赠与与收入的实质判断，并留存捐赠背景与用途记录备查。
+
+### English
+Core summary: whether money received through a personal crowdfunding appeal such as GoFundMe is taxed turns on its character, not on the platform. Amounts received for personal hardship that donors gave out of detached and disinterested generosity are gifts excluded from the recipient's gross income under IRC § 102; amounts received for a business purpose, a presale, or in return for consideration are income under § 61. Receiving a Form 1099-K only shows that the platform performed information reporting; the form itself does not decide taxability — that question returns to the substance of gift versus income, and the recipient should keep records of the appeal's background and the use of the funds.
+
+### Español（初译待校）
+Resumen central: si el dinero recibido mediante una colecta personal como GoFundMe tributa depende de su naturaleza, no de la plataforma. Las sumas recibidas por una dificultad personal que los donantes entregaron con generosidad desinteresada (detached and disinterested generosity) son donaciones excluidas del ingreso bruto del receptor según el § 102 del IRC; las sumas recibidas con fines empresariales, en preventa o a cambio de una contraprestación son ingreso según el § 61. Recibir un Formulario 1099-K solo muestra que la plataforma cumplió su declaración informativa; el formulario en sí no decide la tributación — esa cuestión vuelve a la sustancia de donación frente a ingreso, y conviene conservar registros del contexto de la colecta y del uso de los fondos.
+
+### 한국어（初译待校）
+핵심 요약: GoFundMe 같은 개인 모금으로 받은 돈이 과세되는지는 플랫폼이 아니라 그 성격으로 판단합니다. 개인적 어려움을 위해 기부자가 사심 없는 관대함(detached and disinterested generosity)으로 준 금액은 IRC § 102에 따라 증여로서 수령인의 총소득에서 제외됩니다. 사업 목적, 사전 판매, 대가를 받고 받은 금액은 § 61에 따라 소득입니다. Form 1099-K를 받았다는 것은 플랫폼이 정보 신고를 했다는 뜻일 뿐, 그 양식 자체가 과세 여부를 결정하지 않습니다. 과세 여부는 증여와 소득의 실질 판단으로 돌아가며, 모금의 배경과 자금 사용 기록을 보관해야 합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: tiền nhận được qua một đợt kêu gọi cá nhân như GoFundMe có bị đánh thuế hay không phụ thuộc vào tính chất của nó, không phải vào nền tảng. Số tiền nhận vì khó khăn cá nhân mà người tặng cho với lòng hào phóng vô tư (detached and disinterested generosity) là quà tặng được loại khỏi tổng thu nhập của người nhận theo § 102 IRC; số tiền nhận vì mục đích kinh doanh, bán trước, hoặc đổi lấy đối giá là thu nhập theo § 61. Việc nhận Mẫu 1099-K chỉ cho thấy nền tảng đã thực hiện khai báo thông tin; bản thân mẫu không quyết định việc đánh thuế — câu hỏi đó quay về bản chất quà tặng hay thu nhập, và nên lưu giữ hồ sơ về bối cảnh kêu gọi và việc sử dụng tiền.
+
+### हिन्दी（初译待校）
+मुख्य सारांश: GoFundMe जैसी व्यक्तिगत अपील से प्राप्त धन पर कर लगेगा या नहीं, यह प्लेटफ़ॉर्म पर नहीं, उसके स्वरूप पर निर्भर करता है। व्यक्तिगत कठिनाई के लिए प्राप्त राशियाँ, जो दाताओं ने निःस्वार्थ उदारता (detached and disinterested generosity) से दी हों, IRC § 102 के तहत उपहार हैं और प्राप्तकर्ता की सकल आय से बाहर रहती हैं; व्यावसायिक उद्देश्य, पूर्व-बिक्री या प्रतिफल के बदले प्राप्त राशियाँ § 61 के तहत आय हैं। Form 1099-K मिलना केवल यह दर्शाता है कि प्लेटफ़ॉर्म ने सूचना रिपोर्टिंग की; फ़ॉर्म स्वयं करयोग्यता तय नहीं करता — वह प्रश्न उपहार बनाम आय के सार पर लौटता है, और अपील की पृष्ठभूमि तथा धन के उपयोग के रिकॉर्ड रखने चाहिए।
