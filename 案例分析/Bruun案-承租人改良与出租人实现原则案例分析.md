@@ -173,3 +173,24 @@ Español: Notas personales de estudio; no constituye asesoría fiscal. Consulte 
 Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính): Ghi chép học tập cá nhân, không phải tư vấn thuế. Vui lòng tham vấn CPA có giấy phép hoặc luật sư thuế cho trường hợp của bạn.
 
 हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित): व्यक्तिगत अध्ययन नोट; कर सलाह नहीं। अपने मामले के लिए लाइसेंसधारी CPA या कर वकील से सलाह लें।
+
+
+## 补译增量（2026-12-12 22:55轮）
+
+### 中文核心摘要
+Helvering v. Bruun, 309 U.S. 461 (1940)：承租人违约、出租人收回租约时，承租人在租赁物上所建改良的价值构成出租人的已实现所得——实现不以现金或可分离的实物为必要，改良随租约终止归出租人所有即完成实现；该案确立的「改良归属即实现」后来被第 109 条（出租人收回改良不计所得）与第 1019 条（相应基数不增加）的成文规则改写，读案须连同这一立法回应一起读。本增量只补核心摘要，原文未改。
+
+### English
+Helvering v. Bruun, 309 U.S. 461 (1940): when a lease ended on the tenant's default and the landlord retook possession, the value of improvements the tenant had built on the premises was realised income to the landlord — realisation does not require cash or a severable asset, and the improvements' vesting in the landlord on termination completed the realisation. That "improvements vesting equals realisation" rule was later rewritten by statute: section 109 excludes lessor income on repossession of improvements, and section 1019 denies the corresponding basis increase, so the case must be read together with that legislative response. Summary increment only; original text unchanged.
+
+### Español (初译待校)
+Helvering v. Bruun, 309 U.S. 461 (1940): al terminar el arrendamiento por incumplimiento del inquilino y recuperar el arrendador la posesión, el valor de las mejoras construidas por el inquilino constituyó ingreso realizado para el arrendador — la realización no exige efectivo ni un activo separable, y la atribución de las mejoras al arrendador al terminar el contrato completó la realización. Esa regla fue luego reescrita por ley: la sección 109 excluye el ingreso del arrendador al recuperar mejoras y la sección 1019 niega el aumento de base correspondiente, por lo que el caso debe leerse junto con esa respuesta legislativa. (初译待校)
+
+### 한국어 (初译待校)
+Helvering v. Bruun, 309 U.S. 461 (1940): 임차인 채무불이행으로 임대차가 종료되고 임대인이 점유를 회복했을 때 임차인이 임차물에 지은 개량의 가치는 임대인의 실현된 소득이 됩니다 — 실현에는 현금이나 분리 가능한 자산이 필요하지 않고 종료 시 개량이 임대인에게 귀속되는 것으로 실현이 완성됩니다. 이 「귀속 즉 실현」 규칙은 후에 법률로 다시 쓰였습니다: 제109조는 개량 회복 시 임대인 소득을 제외하고 제1019조는 그에 대응하는 기초가액 증가를 부정하므로, 이 사건은 그 입법적 응답과 함께 읽어야 합니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Helvering v. Bruun, 309 U.S. 461 (1940): khi hợp đồng thuê chấm dứt do người thuê vi phạm và bên cho thuê lấy lại quyền chiếm hữu, giá trị phần cải tạo người thuê đã xây trên bất động sản là thu nhập đã thực hiện của bên cho thuê — thực hiện không đòi hỏi tiền mặt hay tài sản tách rời được, và việc cải tạo thuộc về bên cho thuê khi chấm dứt đã hoàn tất sự thực hiện. Quy tắc «thuộc về tức là thực hiện» đó sau này bị luật viết lại: Điều 109 loại trừ thu nhập của bên cho thuê khi lấy lại cải tạo và Điều 1019 phủ nhận tăng cơ sở giá tương ứng, nên vụ án phải đọc cùng phản ứng lập pháp đó. (初译待校)
+
+### हिन्दी (初译待校)
+Helvering v. Bruun, 309 U.S. 461 (1940): जब किरायेदार के चूक पर पट्टा समाप्त हुआ और मकान मालिक ने कब्ज़ा वापस लिया, तो किरायेदार द्वारा परिसर पर बनाए गए सुधारों का मूल्य मकान मालिक की वसूल आय था — वसूली के लिए नकदी या अलग किया जा सकने वालापरिसंपत्ति आवश्यक नहीं, और समाप्ति पर सुधारों का मकान मालिक में निहित होना ही वसूली पूर्ण करता है। उस «निहित होना ही वसूली» नियम को बाद में कानून ने पुनः लिखा: धारा 109 सुधारों की वापसी पर मकान मालिक की आय को बाहर करती है और धारा 1019 संगत आधार वृद्धि से इनकार करती है, इसलिए मामले को उस विधायी प्रतिक्रिया के साथ पढ़ना चाहिए। (初译待校)
