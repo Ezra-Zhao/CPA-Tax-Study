@@ -68,3 +68,26 @@
 
 ---
 *个人学习笔记，不构成税务建议。*
+
+
+---
+
+## 补译增量（2026-12-13 03:55轮）
+
+### 中文核心摘要
+Cheek v. United States, 498 U.S. 192 (1991)，联邦最高法院 6 比 2 撤销原定罪并发回：税务犯罪的故意（willfulness）是「自愿、故意违反已知法律义务」（承袭 Bishop, 412 U.S. 346 与 Pomponio, 429 U.S. 10），对法律的善意误解即便客观上不合理也否定故意、是否真诚归陪审团判断；但主张税法违宪不是善意误解，因为那等于承认义务存在而拒不服从。被告被控第 7203 条 6 项故意不申报与第 7201 条 3 项故意企图逃税；发回重审后仍被定罪。本摘要只补六语核心，原正文（含原韩语节占位）一字未改。
+
+### English Core Summary
+Cheek v. United States, 498 U.S. 192 (1991): the Supreme Court, 6–2, vacated and remanded. Willfulness in criminal tax cases is the voluntary, intentional violation of a known legal duty (from Bishop, 412 U.S. 346, and Pomponio, 429 U.S. 10); a good-faith misunderstanding of the law negates willfulness even if objectively unreasonable, and sincerity is a jury question. A claim that the tax laws are unconstitutional is not a good-faith misunderstanding, because it concedes the duty and refuses to obey it. The charges were six counts under § 7203 and three under § 7201; on remand Cheek was convicted again. This supplement adds only a six-language core summary; the original text is unchanged.
+
+### Español (初译待校)
+Cheek v. United States, 498 U.S. 192 (1991): la Corte Suprema, por 6 a 2, anuló la condena y devolvió la causa. La voluntariedad (willfulness) en los delitos fiscales es la violación voluntaria e intencional de un deber legal conocido (de Bishop, 412 U.S. 346, y Pomponio, 429 U.S. 10); un malentendido de buena fe de la ley niega la voluntariedad aunque sea objetivamente irrazonable, y la sinceridad la juzga el jurado. Alegar que las leyes fiscales son inconstitucionales no es un malentendido de buena fe, porque equivale a admitir el deber y negarse a cumplirlo. Los cargos fueron seis por el § 7203 y tres por el § 7201; en el nuevo juicio Cheek fue condenado de nuevo. Este suplemento solo añade un resumen central en seis idiomas; el texto original no se modifica. (初译待校)
+
+### 한국어 (初译待校)
+Cheek v. United States, 498 U.S. 192 (1991): 연방대법원이 6 대 2로 원심을 파기하고 환송했습니다. 조세 범죄의 고의(willfulness)는 '알려진 법적 의무를 자발적·의도적으로 위반하는 것'이며(Bishop, 412 U.S. 346과 Pomponio, 429 U.S. 10에서 이어짐), 법률에 대한 선의의 오해는 객관적으로 불합리하더라도 고의를 부정하고, 진정성 여부는 배심원이 판단합니다. 다만 세법이 위헌이라는 주장은 선의의 오해가 아닙니다. 의무가 있음을 인정하면서 따르지 않겠다는 뜻이기 때문입니다. 기소는 제7203조 6건과 제7201조 3건이었고, 환송 후 재심에서도 유죄가 선고되었습니다. 이 보충은 여섯 언어 핵심 요약만 더하며 원문은 바꾸지 않았습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+Cheek v. United States, 498 U.S. 192 (1991): Tòa Tối cao liên bang, với tỷ lệ 6–2, hủy bản án và chuyển hồ sơ về xét xử lại. Tính cố ý (willfulness) trong tội phạm thuế là việc tự nguyện, chủ ý vi phạm một nghĩa vụ pháp lý đã biết (kế thừa từ Bishop, 412 U.S. 346, và Pomponio, 429 U.S. 10); sự hiểu lầm luật một cách thiện chí phủ định tính cố ý ngay cả khi khách quan là vô lý, và việc có chân thành hay không do bồi thẩm đoàn quyết định. Nhưng việc cho rằng luật thuế vi hiến không phải là hiểu lầm thiện chí, vì điều đó đồng nghĩa thừa nhận nghĩa vụ mà từ chối tuân thủ. Cáo trạng gồm sáu tội theo § 7203 và ba tội theo § 7201; khi xét xử lại, Cheek vẫn bị kết tội. Phần bổ sung này chỉ thêm bản tóm tắt cốt lõi sáu ngôn ngữ; văn bản gốc không thay đổi. (初译待校)
+
+### हिन्दी (初译待校)
+Cheek v. United States, 498 U.S. 192 (1991): सर्वोच्च न्यायालय ने 6–2 से दोषसिद्धि रद्द कर मामला वापस भेजा। कर-अपराधों में willfulness का अर्थ है ज्ञात कानूनी कर्तव्य का स्वेच्छापूर्वक, इरादतन उल्लंघन (Bishop, 412 U.S. 346 और Pomponio, 429 U.S. 10 से प्राप्त); कानून की सद्भावपूर्ण ग़लतफ़हमी willfulness को नकार देती है, भले वह वस्तुनिष्ठ रूप से अनुचित हो, और ईमानदारी का प्रश्न जूरी तय करती है। किंतु यह कहना कि कर-कानून असंवैधानिक हैं, सद्भावपूर्ण ग़लतफ़हमी नहीं है, क्योंकि यह कर्तव्य को स्वीकार करके उसका पालन न करने के बराबर है। आरोप §7203 के छह और §7201 के तीन थे; पुनः विचारण में Cheek फिर दोषी ठहरा। यह पूरक केवल छह-भाषा 핵심 सारांश जोड़ता है; मूल पाठ अपरिवर्तित है। (初译待校)
