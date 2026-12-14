@@ -131,3 +131,31 @@ Hai chi tiết bổ sung. Thứ nhất, Tòa án Thuế từng chia cổ phiếu
 
 ### हिन्दी (प्रारंभिक अनुवाद, संशोधन अपेक्षित)
 दो पूरक विवरण। पहला, कर न्यायालय ने शेयरों को ख़रीद के समय से बाँटा था: 1972 से पहले ख़रीदे गए शेयर पूंजीगत संपत्ति, और उसके बाद बैंक को गिरने से बचाने तथा कंपनी की प्रतिष्ठा रखने के लिए ख़रीदे गए शेयर साधारण संपत्ति — आठवें सर्किट ने साधारण-हानि वाला भाग पलट दिया और सर्वोच्च न्यायालय ने उसे बनाए रखा। दूसरा, हेजिंग का उत्तर प्रेरणा में नहीं, लिखित अपवाद में है: धारा 1221(a)(7) का हेज अपवाद तभी खुलता है जब हेज संबंध को लेन-देन वाले दिन की समाप्ति से पहले स्पष्ट रूप से पहचाना गया हो, विवरण Reg. § 1.1221-2 में है, और बाद में की गई पहचान मान्य नहीं होती। (प्रारंभिक अनुवाद)
+
+---
+
+## 补译增量（2026-12-14 14:55轮）
+
+### 中文
+
+Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988) 认定：第 1221 条的资本资产定义按其列举的排除项读，纳税人的持有动机不能把本属资本资产的银行股票变成普通资产；Corn Products 的存货替代法理被限缩为对排除项的解释工具，银行为声誉与监管关系买入的股票亏损只能按资本损失处理。
+
+### English
+
+Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988) held that the section 1221 capital-asset definition is read through its enumerated exclusions, and a taxpayer's motive cannot convert what is a capital asset into an ordinary one; the Corn Products inventory-surrogate rationale was narrowed to a tool for reading the exclusions, so a bank's loss on shares bought for reputation and regulatory goodwill was a capital loss.
+
+### Español (初译待校)
+
+Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988) resolvió que la definición de activo de capital del § 1221 se lee por sus exclusiones enumeradas y que el motivo del contribuyente no convierte un activo de capital en ordinario; la doctrina de Corn Products quedó reducida a herramienta para interpretar las exclusiones, y la pérdida del banco en acciones compradas por reputación y relaciones regulatorias fue pérdida de capital.
+
+### 한국어 (初译待校)
+
+Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988)은 제1221조의 자본자산 정의를 열거된 제외 항목으로 읽어야 하며 납세자의 보유 동기가 자본자산을 일반자산으로 바꿀 수 없다고 했습니다. Corn Products의 재고 대체 논리는 제외 항목 해석 도구로 좁혀졌고, 평판과 규제 관계를 위해 산 은행 주식의 손실은 자본손실로 처리됐습니다.
+
+### Tiếng Việt (初译待校)
+
+Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988) phán rằng định nghĩa tài sản vốn tại Mục 1221 phải đọc qua các ngoại lệ liệt kê, và động cơ của người nộp thuế không biến tài sản vốn thành tài sản thường; lý luận thay thế hàng tồn kho của Corn Products bị thu hẹp thành công cụ đọc các ngoại lệ, nên khoản lỗ của ngân hàng trên cổ phiếu mua vì uy tín và quan hệ quản lý là lỗ vốn.
+
+### हिन्दी (初译待校)
+
+Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988) ने कहा कि § 1221 की capital asset परिभाषा उसके गिनाए गए exclusions से पढ़ी जाएगी, और करदाता का motive capital asset को ordinary नहीं बना सकता; Corn Products का inventory-surrogate तर्क exclusions पढ़ने के उपकरण तक सीमित हुआ, इसलिए प्रतिष्ठा और regulatory संबंधों हेतु खरीदे bank shares का घाटा capital loss ही रहा।

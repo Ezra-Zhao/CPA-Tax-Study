@@ -354,3 +354,30 @@ Crane v. Commissioner, 331 U.S. 1 (1947): người nộp thuế thừa kế mộ
 
 Crane v. Commissioner, 331 U.S. 1 (1947): करदाता को बिना सहारा (nonrecourse) बंधक वाली अपार्टमेंट इमारत विरासत में मिली, और सर्वोच्च न्यायालय ने माना कि बिना सहारा ऋण अधिग्रहण पर आधार (basis) में और निपटान पर प्राप्त राशि (amount realized) में शामिल होता है — यद्यपि उधारकर्ता का व्यक्तिगत दायित्व नहीं है, सममिति आवश्यक है क्योंकि ऋण कर-मुक्त प्राप्त हुआ था और संपत्ति के आर्थिक लाभ में ऋण शामिल था; यह मामला Tufts (ऋण बाज़ार मूल्य से अधिक हो तब भी प्राप्त राशि पूर्ण ऋण के बराबर) का स्रोत पूर्वोदाहरण है।
 
+---
+
+## 补译增量（2026-12-14 14:55轮）
+
+### 中文
+
+Crane v. Commissioner, 331 U.S. 1 (1947) 立下两条至今在用的规则：取得财产时承担的债务计入成本基数，处置财产时被免除承担的债务计入实现额；无追索权债务同样适用——这一格后来由 Tufts 案对「债务超过市值」情形作了确认，构成第 1001 条计算的地基。
+
+### English
+
+Crane v. Commissioner, 331 U.S. 1 (1947) laid down two rules still in use: debt assumed on acquiring property counts in cost basis, and debt relief on disposing of it counts in the amount realized; nonrecourse debt is treated the same way — a point Tufts later confirmed where the debt exceeded fair market value, forming the foundation of section 1001 computations.
+
+### Español (初译待校)
+
+Crane v. Commissioner, 331 U.S. 1 (1947) fijó dos reglas aún vigentes: la deuda asumida al adquirir un bien integra la base de coste, y la liberación de deuda al enajenarlo integra el importe realizado; la deuda sin recurso recibe el mismo trato, punto que Tufts confirmó cuando la deuda superaba el valor de mercado, como base del cálculo del § 1001.
+
+### 한국어 (初译待校)
+
+Crane v. Commissioner, 331 U.S. 1 (1947)은 지금까지 쓰이는 두 규칙을 세웠습니다. 재산 취득 시 인수한 부채는 원가 기준가액에 들어가고, 처분 시 면제되는 부채는 실현금액에 들어갑니다. 무소구 부채도 같으며, 이 점은 부채가 시가를 넘는 경우에 Tufts가 확인해 제1001조 계산의 토대가 됐습니다.
+
+### Tiếng Việt (初译待校)
+
+Crane v. Commissioner, 331 U.S. 1 (1947) đặt hai quy tắc còn dùng đến nay: nợ nhận khi mua tài sản tính vào cơ sở giá vốn, và phần nợ được giải trừ khi chuyển nhượng tính vào số tiền thực hiện; nợ không truy đòi cũng vậy — điểm mà Tufts sau đó xác nhận cho trường hợp nợ vượt giá trị thị trường, làm nền cho cách tính của Mục 1001.
+
+### हिन्दी (初译待校)
+
+Crane v. Commissioner, 331 U.S. 1 (1947) ने दो नियम दिए जो आज भी चलते हैं: संपत्ति लेते समय उठाया ऋण cost basis में गिना जाता है, और बेचते समय उस ऋण से मुक्ति amount realized में; nonrecourse debt पर भी यही नियम — जिसे Tufts ने ऋण के बाज़ार मूल्य से अधिक होने पर पुष्ट किया, और यह § 1001 की गणना की नींव है।
