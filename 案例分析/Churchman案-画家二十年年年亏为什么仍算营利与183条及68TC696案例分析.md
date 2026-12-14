@@ -72,3 +72,32 @@ Tòa án từ chối quyết định chỉ dựa trên hai mươi năm thua lỗ
 ## 声明
 
 个人学习笔记，不构成税务建议。／ Personal study notes; not tax advice. ／ Notas personales de estudio; no constituyen asesoría fiscal. ／ 개인 학습 노트이며 세무 자문이 아닙니다. ／ Ghi chú học tập cá nhân; không phải tư vấn thuế. ／ व्यक्तिगत अध्ययन नोट; यह कर सलाह नहीं है।
+
+
+---
+
+## 补译增量（2026-12-13 17:55轮）
+
+### 中文核心摘要
+
+Churchman v. Commissioner, 68 T.C. 696 (1977)：加州艺术家 Gloria Churchman 从事绘画、雕塑等艺术活动二十年，年年入不敷出（1972 年收入 $250、费用 $1,422、亏损 $1,172），IRS 主张活动非以营利为目的、按 IRC §183 否认亏损。税务法院判纳税人胜诉：证词与客观证据显示其有真实诚恳的营利意图与预期，亏损按双方合意成立。本案的留存价值在方法：§183 判断看 Reg. §1.183-2(b) 九因素与经营式记录，而非只看亏损年数——连亏二十年也能赢，靠的是记录与证据，不是损益表。
+
+### English Core Summary
+
+Churchman v. Commissioner, 68 T.C. 696 (1977): California artist Gloria Churchman pursued painting and sculpture for twenty years without a profitable year (in 1972: income $250, expenses $1,422, loss $1,172), and the IRS denied the losses under IRC §183 as an activity not engaged in for profit. The Tax Court held for the taxpayer: her testimony and the objective evidence showed a bona fide intention and expectation of profit, so the stipulated losses stood. The case endures for its method — §183 turns on the nine factors of Reg. §1.183-2(b) and businesslike records, not on the count of loss years; twenty straight losses can still win on records and evidence, not on the profit-and-loss statement.
+
+### Español（初译待校）
+
+Churchman v. Commissioner, 68 T.C. 696 (1977): la artista californiana Gloria Churchman ejerció la pintura y la escultura durante veinte años sin un solo año de ganancias (en 1972: ingresos $250, gastos $1.422, pérdida $1.172), y el IRS denegó las pérdidas bajo el §183 por actividad sin fines de lucro. El Tribunal Fiscal falló a favor de la contribuyente: su testimonio y la evidencia objetiva mostraron una intención y expectativa de lucro genuinas, y las pérdidas pactadas subsistieron. El caso perdura por su método: el §183 se decide con los nueve factores del Reglamento §1.183-2(b) y con registros llevados como un negocio, no contando años de pérdida.
+
+### 한국어（初译待校）
+
+Churchman v. Commissioner, 68 T.C. 696 (1977): 캘리포니아 예술가 Gloria Churchman은 20년간 회화와 조각을 하며 단 한 해도 흑자를 내지 못했고(1972년 수입 250달러, 비용 1,422달러, 손실 1,172달러), IRS는 IRC §183의 비영리 활동이라며 손실을 부인했다. 조세법원은 납세자 손을 들었다: 증언과 객관적 증거가 진실하고 성실한 영리 의도와 기대를 보여주었고, 합의된 손실이 인정되었다. 이 판결의 가치는 방법에 있다 — §183 판단은 규정 §1.183-2(b) 9요소와 사업 방식의 기록으로 결정되지, 손실 연수를 세는 것으로 결정되지 않는다.
+
+### Tiếng Việt（初译待校）
+
+Churchman v. Commissioner, 68 T.C. 696 (1977): họa sĩ California Gloria Churchman theo đuổi hội họa và điêu khắc suốt hai mươi năm mà không năm nào có lãi (năm 1972: thu nhập 250 đô la, chi phí 1.422, lỗ 1.172), và IRS bác khoản lỗ theo §183 vì cho rằng hoạt động không nhằm mục đích lợi nhuận. Tòa Thuế xử cho người nộp thuế thắng: lời khai và bằng chứng khách quan cho thấy ý định và kỳ vọng lợi nhuận chân thành, nên khoản lỗ đã thỏa thuận được giữ. Vụ án còn giá trị ở phương pháp — §183 quyết định bằng chín yếu tố của Quy định §1.183-2(b) và sổ sách kiểu kinh doanh, không phải bằng số năm thua lỗ.
+
+### हिन्दी（初译待校）
+
+Churchman v. Commissioner, 68 T.C. 696 (1977): कैलिफ़ोर्निया की कलाकार Gloria Churchman ने बीस वर्ष चित्रकला और मूर्तिकला की, बिना किसी लाभ-वर्ष के (1972 में: आय $250, व्यय $1,422, हानि $1,172), और IRS ने §183 के तहत हानियाँ लाभ-उद्देश्य रहित गतिविधि कहकर अस्वीकार कीं। कर न्यायालय ने करदाता के पक्ष में निर्णय दिया: उसकी गवाही और वस्तुनिष्ठ साक्ष्य ने लाभ का वास्तविक इरादा और अपेक्षा दिखाई, इसलिए सहमत हानियाँ बनी रहीं। मामले का स्थायी मूल्य उसकी विधि है — §183 का निर्णय विनियम §1.183-2(b) के नौ कारकों और व्यापार-सदृश अभिलेखों से होता है, हानि-वर्षों की गिनती से नहीं।

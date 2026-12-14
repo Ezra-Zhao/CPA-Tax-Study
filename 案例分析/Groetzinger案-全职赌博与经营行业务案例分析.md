@@ -246,3 +246,32 @@ Bài viết này là ghi chú học tập cá nhân, không cấu thành tư v�
 मुख्य स्रोत: Commissioner v. Groetzinger, 480 U.S. 23 (1987) का मूल निर्णय (तथ्य और आंकड़े: प्रति सप्ताह 60 से 65 घंटे; 1978 में 70,000 डॉलर की जीत और 72,032 डॉलर की हानि); Flint v. Stone Tracy Co., 220 U.S. 107 (1911); IRC धारा 162(a), 165(d) और 183 का वर्तमान पाठ; तथा जुआ आय और हानि, फ़ॉर्म W-2G और अभिलेख रखने पर IRS का वर्तमान मार्गदर्शन। वैधानिक पाठ और सीमाएँ वर्तमान संहिता और IRS प्रकाशनों से जांची जानी चाहिए; किसी विशिष्ट मामले में लागू करने से पहले नवीनतम संशोधन सत्यापित करें।
 
 यह लेख एक व्यक्तिगत अध्ययन नोट है और कर, वित्तीय या कानूनी सलाह नहीं है। विशिष्ट मामलों के लिए लाइसेंस प्राप्त CPA या कर वकील से परामर्श करें।
+
+
+---
+
+## 补译增量（2026-12-13 17:55轮）
+
+### 中文核心摘要
+
+Commissioner v. Groetzinger, 480 U.S. 23 (1987)：Robert Groetzinger 在 1978 年每周 60–65 小时全职从事赛狗同场汇总投注，无其他职业，全年赢得 $70,000、损失 $72,032、净亏 $2,032。最高法院认定：活动只要有持续性与规律性、且纳税人首要目的是取得收入或利润，即可构成 IRC 意义上的经营行或业务（trade or business），推翻了沿用多年的「须向他人提供商品或服务」附加标准。但经营行地位不等于损失可全扣：§165(d) 仍把赌博损失封顶在赌博赢得额之内，本案超出赢得额的 $2,032 净亏依然不能扣——定性与限额是两本账。
+
+### English Core Summary
+
+Commissioner v. Groetzinger, 480 U.S. 23 (1987): in 1978 Robert Groetzinger bet full-time on pari-mutuel dog racing, 60–65 hours a week, with no other job, winning $70,000 and losing $72,032 for a net loss of $2,032. The Supreme Court held that an activity pursued with continuity and regularity, whose primary purpose is income or profit, is a trade or business under the IRC, discarding the long-used extra requirement of offering goods or services to others. Trade-or-business status does not free the losses, however: §165(d) still caps gambling losses at gambling winnings, so the $2,032 net loss above his winnings remained nondeductible — characterization and limitation are two separate ledgers.
+
+### Español（初译待校）
+
+Commissioner v. Groetzinger, 480 U.S. 23 (1987): en 1978 Robert Groetzinger apostó a tiempo completo en carreras de galgos mutuas, de 60 a 65 horas semanales, sin otro empleo, con ganancias de $70.000 y pérdidas de $72.032, una pérdida neta de $2.032. La Corte Suprema sostuvo que una actividad ejercida con continuidad y regularidad, cuyo propósito principal es obtener ingresos o ganancias, constituye un oficio o negocio bajo el IRC, descartando el requisito adicional de ofrecer bienes o servicios a terceros. Pero esa calificación no libera las pérdidas: el §165(d) sigue limitando las pérdidas de juego a las ganancias, de modo que los $2.032 por encima de lo ganado siguieron sin ser deducibles.
+
+### 한국어（初译待校）
+
+Commissioner v. Groetzinger, 480 U.S. 23 (1987): Robert Groetzinger는 1978년에 주 60–65시간 전업으로 경견 패리뮤추얼 베팅에 종사했고 다른 직업이 없었으며, 상금 70,000달러, 손실 72,032달러, 순손실 2,032달러를 기록했다. 연방대법원은 지속성과 규칙성을 갖고 수행되며 주된 목적이 소득이나 이익인 활동은 IRC상 영업(trade or business)에 해당한다고 판시하며, 타인에게 재화나 서비스를 제공해야 한다는 기존의 추가 요건을 폐기했다. 다만 영업 해당성이 손실을 자유롭게 하지는 않는다: §165(d)는 도박 손실을 도박 상금 한도로 묶어두므로, 상금을 초과한 순손실 2,032달러는 여전히 공제되지 않는다.
+
+### Tiếng Việt（初译待校）
+
+Commissioner v. Groetzinger, 480 U.S. 23 (1987): năm 1978 Robert Groetzinger cá cược đua chó pari-mutuel toàn thời gian, 60–65 giờ mỗi tuần, không nghề khác, thắng 70.000 đô la và thua 72.032, lỗ ròng 2.032 đô la. Tòa Tối cao phán quyết rằng hoạt động được tiến hành liên tục, đều đặn, với mục đích chính là thu nhập hoặc lợi nhuận, cấu thành nghề kinh doanh theo IRC, loại bỏ yêu cầu phụ lâu nay về việc cung cấp hàng hóa hay dịch vụ cho người khác. Nhưng tư cách kinh doanh không giải phóng khoản lỗ: §165(d) vẫn giới hạn lỗ cờ bạc ở mức tiền thắng, nên khoản lỗ ròng 2.032 vượt trên tiền thắng vẫn không được khấu trừ.
+
+### हिन्दी（初译待校）
+
+Commissioner v. Groetzinger, 480 U.S. 23 (1987): 1978 में Robert Groetzinger ने सप्ताह में 60–65 घंटे पूर्णकालिक रूप से पैरी-म्यूचुअल कुत्ता-दौड़ सट्टा लगाया, कोई अन्य नौकरी नहीं थी; जीत $70,000, हानि $72,032, शुद्ध हानि $2,032। सर्वोच्च न्यायालय ने कहा कि निरंतरता और नियमितता के साथ की गई गतिविधि, जिसका मुख्य उद्देश्य आय या लाभ हो, IRC के अर्थ में व्यापार (trade or business) है, और दूसरों को वस्तुएँ या सेवाएँ देने की पुरानी अतिरिक्त शर्त हटा दी। फिर भी व्यापार-दर्जा हानियों को मुक्त नहीं करता: §165(d) जुआ हानियों को जीत की राशि तक सीमित रखता है, इसलिए जीत से ऊपर की $2,032 शुद्ध हानि फिर भी अकटौतीयोग्य रही।
