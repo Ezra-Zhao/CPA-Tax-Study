@@ -381,3 +381,31 @@ Crane v. Commissioner, 331 U.S. 1 (1947) đặt hai quy tắc còn dùng đến 
 ### हिन्दी (初译待校)
 
 Crane v. Commissioner, 331 U.S. 1 (1947) ने दो नियम दिए जो आज भी चलते हैं: संपत्ति लेते समय उठाया ऋण cost basis में गिना जाता है, और बेचते समय उस ऋण से मुक्ति amount realized में; nonrecourse debt पर भी यही नियम — जिसे Tufts ने ऋण के बाज़ार मूल्य से अधिक होने पर पुष्ट किया, और यह § 1001 की गणना की नींव है।
+
+---
+
+## 补译增量（2026-12-15 03:55轮）
+
+### 中文
+
+核心复核摘要：Crane v. Commissioner, 331 U.S. 1 (1947)：遗产房产估值 262,042.50 美元（土地 55,000＋建筑 207,042.50），无追索权抵押本金 255,000 美元、欠息 7,042.50 美元；持有期建筑折旧 28,045.10 美元；1938 年以现金 3,000 美元加买方承受抵押出售、出售费用 500 美元、净现金 2,500 美元。规则：取得时债务计入基数、处置时债务解除计入实现额，无追索权债务同样适用，现行接口为第 1001／1012／7701(g) 条与 Tufts 案。原文未改。
+
+### English
+
+Core review summary: Crane v. Commissioner, 331 U.S. 1 (1947): estate property valued at $262,042.50 (land $55,000 + building $207,042.50), encumbered by a $255,000 nonrecourse mortgage plus $7,042.50 of defaulted interest; building depreciation of $28,045.10 was taken during the holding period; the 1938 sale brought $3,000 cash plus the buyer's assumption of the mortgage, with $500 of selling expenses and $2,500 net cash. Rule: debt counts in basis on acquisition and in the amount realized on disposition, for nonrecourse debt as well — now §§ 1001, 1012 and 7701(g), with Tufts. Original text unchanged.
+
+### Español (初译待校)
+
+Resumen de revisión: Crane v. Commissioner, 331 U.S. 1 (1947): inmueble hereditario valorado en 262.042,50 dólares (suelo 55.000 + edificio 207.042,50), gravado con una hipoteca sin recurso de 255.000 de principal y 7.042,50 de intereses impagos; depreciación del edificio de 28.045,10 durante la tenencia; venta en 1938 por 3.000 en efectivo más la asunción de la hipoteca por el comprador, con 500 de gastos y 2.500 netos en efectivo. Regla: la deuda integra la base al adquirir y el importe realizado al enajenar, también la deuda sin recurso; hoy, §§ 1001, 1012 y 7701(g), con Tufts. Original sin cambios. (初译待校)
+
+### 한국어 (初译待校)
+
+핵심 복核 요약: Crane v. Commissioner, 331 U.S. 1 (1947). 상속 부동산 평가액은 262,042.50달러(토지 55,000 + 건물 207,042.50)이고, 무소구 모기지 원금 255,000달러와 연체 이자 7,042.50달러가 붙어 있었습니다. 보유 기간 건물 감가상각은 28,045.10달러였고, 1938년 매각은 현금 3,000달러에 매수인의 모기지 인수를 더한 형태였으며 매각 비용 500달러, 순현금 2,500달러였습니다. 규칙: 취득 시 부채는 기준가액에, 처분 시 부채 면제는 실현금액에 들어가며 무소구 부채도 같습니다. 현행 연결은 제1001·1012·7701(g)조와 Tufts입니다. 원문은 바꾸지 않았습니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Tóm tắt rà soát cốt lõi: Crane v. Commissioner, 331 U.S. 1 (1947): tài sản thừa kế định giá 262.042,50 đô la (đất 55.000 + nhà 207.042,50), chịu khoản thế chấp không truy đòi gốc 255.000 đô la và lãi quá hạn 7.042,50; khấu hao nhà trong thời gian nắm giữ là 28.045,10; vụ bán năm 1938 thu 3.000 tiền mặt cộng việc người mua nhận khoản thế chấp, chi phí bán 500 và tiền mặt ròng 2.500. Quy tắc: nợ tính vào cơ sở khi mua và vào số tiền thực hiện khi bán, kể cả nợ không truy đòi — nay là §§ 1001, 1012 và 7701(g), cùng vụ Tufts. Nguyên văn không đổi. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+मूल समीक्षा सार: Crane v. Commissioner, 331 U.S. 1 (1947): विरासत संपत्ति का मूल्यांकन $262,042.50 (भूमि $55,000 + भवन $207,042.50), उस पर $255,000 मूलधन का nonrecourse बंधक और $7,042.50 बकाया ब्याज; धारण अवधि में भवन मूल्यह्रास $28,045.10; 1938 की बिक्री में $3,000 नकद और क्रेता द्वारा बंधक ग्रहण, बिक्री व्यय $500 और शुद्ध नकद $2,500। नियम: ऋण अधिग्रहण पर आधार में और निपटान पर प्राप्त राशि में गिना जाता है, nonrecourse ऋण पर भी — आज §§ 1001, 1012 और 7701(g), साथ में Tufts। मूल पाठ अपरिवर्तित। (प्रारंभिक अनुवाद, संशोधन लंबित)
