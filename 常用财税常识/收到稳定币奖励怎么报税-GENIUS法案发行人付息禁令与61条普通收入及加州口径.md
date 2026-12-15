@@ -103,3 +103,32 @@ Stablecoin trong luật thuế liên bang là tài sản, không phải tiền t
 
 ### हिन्दी (अनुवाद, 初译待校)
 संघीय कर कानून में stablecoin मुद्रा नहीं, संपत्ति है, और इसका स्रोत IRS Notice 2014-21 है। प्लेटफ़ॉर्म आपके रखने, staking करने या उपयोग करने पर जो पुरस्कार, रिबेट या आय देता है, वह प्राप्ति के समय के डॉलर उचित मूल्य पर धारा 61 की सामान्य आय में शामिल होती है, और वही शामिल राशि उन सिक्कों की लागत-आधार बनती है। एक काल्पनिक शिक्षण उदाहरण: प्राप्ति पर 200 डॉलर मूल्य का पुरस्कार पहले 200 डॉलर सामान्य आय के रूप में रिपोर्ट करें और आधार 200 डॉलर दर्ज करें; बाद में 210 डॉलर में बेचें तो 10 डॉलर पूँजीगत लाभ अलग से रिपोर्ट करें। खाता दो खंडों में रखना होगा, केवल बिक्री के समय एक बार रिपोर्ट करना पर्याप्त नहीं। (प्रारंभिक अनुवाद, 初译待校)
+
+
+---
+
+## 补译增量（2026-12-14 15:55轮）
+
+### 中文
+
+稳定币奖励的税务定性先看来源：GENIUS 法案禁止支付型稳定币发行人向持有人付息，但平台或第三方给的奖励不因此变成免税——收到时按公允市价计入第 61 条普通收入，之后处置再按资本财产规则算利得或损失，两个时点分开记账。
+
+### English
+
+Stablecoin rewards are taxed by source: the GENIUS Act bars payment-stablecoin issuers from paying interest to holders, but rewards paid by a platform or third party are not thereby tax-free — they are ordinary income under section 61 at fair market value when received, and a later disposition is computed under the capital-property rules, two events booked separately.
+
+### Español (初译待校)
+
+Las recompensas en stablecoins se gravan según su fuente: la Ley GENIUS prohíbe que los emisores de stablecoins de pago paguen intereses a los tenedores, pero las recompensas de una plataforma o un tercero no quedan exentas por ello — son ingreso ordinario del § 61 por su valor justo de mercado al recibirlas, y la disposición posterior se calcula con las reglas de bienes de capital, en dos momentos separados.
+
+### 한국어 (初译待校)
+
+스테이블코인 보상은 출처로 과세됩니다. GENIUS법은 결제형 스테이블코인 발행인의 보유자 이자 지급을 금지하지만, 플랫폼이나 제3자가 주는 보상이 면세가 되는 것은 아닙니다. 받을 때 공정시장가치로 제61조 경상소득에 넣고, 이후 처분은 자본재산 규칙으로 따로 계산하는 두 시점 분리 기록이 원칙입니다.
+
+### Tiếng Việt (初译待校)
+
+Phần thưởng stablecoin bị đánh thuế theo nguồn: Đạo luật GENIUS cấm tổ chức phát hành stablecoin thanh toán trả lãi cho người nắm giữ, nhưng phần thưởng do nền tảng hay bên thứ ba trả không vì thế mà miễn thuế — đó là thu nhập thông thường theo § 61 tính theo giá thị trường khi nhận, và việc chuyển nhượng sau đó tính theo quy tắc tài sản vốn, hai thời điểm ghi riêng.
+
+### हिन्दी (初译待校)
+
+Stablecoin rewards पर कर स्रोत अनुसार लगता है: GENIUS Act payment stablecoin जारीकर्ताओं को धारकों को ब्याज देने से रोकता है, परंतु platform या तीसरे पक्ष के rewards इसलिए कर-मुक्त नहीं होते — प्राप्ति पर fair market value पर § 61 ordinary income हैं, और बाद का निपटान capital property नियमों से अलग घटना के रूप में गिना जाता है।

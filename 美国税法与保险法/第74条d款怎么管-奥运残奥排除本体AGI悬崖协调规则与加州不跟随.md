@@ -50,3 +50,32 @@ Thủ tục và điều phối gồm ba điểm. Thứ nhất, phép thử vách
 
 > 声明：本文为个人学习笔记，不构成税务建议；具体事项请咨询持牌 CPA 或税务律师。
 > Note: Personal study notes only; not tax advice.
+
+
+---
+
+## 补译增量（2026-12-14 15:55轮）
+
+### 中文
+
+第 74 条 (d) 款把美国奥林匹克与残奥奖牌及 USOPC 现金奖排除在总收入之外，但有 AGI 悬崖：单身调整后总收入超过 100 万美元（联合申报 150 万美元）者不得排除，且按 (d) 款 (3) 项的协调规则逐项削减；加州不跟随这一排除，州表须加回。
+
+### English
+
+Section 74(d) excludes U.S. Olympic and Paralympic medals and USOPC cash prizes from gross income, subject to an AGI cliff: the exclusion is unavailable above 1 million dollars of adjusted gross income for single filers (1.5 million joint), phased under the coordination rule of section 74(d)(3); California does not conform, so the amount is added back on the state return.
+
+### Español (初译待校)
+
+El § 74(d) excluye del ingreso bruto las medallas olímpicas y paralímpicas de EE. UU. y los premios en efectivo del USOPC, con un precipicio de AGI: la exclusión se pierde por encima de 1 millón de dólares de ingreso bruto ajustado (1,5 millones en declaración conjunta), con la reducción de la regla de coordinación del § 74(d)(3); California no se ajusta a esta exclusión y el importe se readiciona en la declaración estatal.
+
+### 한국어 (初译待校)
+
+제74조 (d)항은 미국 올림픽·패럴림픽 메달과 USOPC 상금을 총소득에서 제외하되 AGI 절벽이 있습니다. 조정총소득이 싱글 100만 달러(합산 150만 달러)를 넘으면 제외를 쓸 수 없고 (d)(3)항 조정 규칙으로 줄어듭니다. 캘리포니아는 이 제외를 따르지 않아 주 신고에서 다시 더합니다.
+
+### Tiếng Việt (初译待校)
+
+Mục 74(d) loại trừ huy chương Olympic và Paralympic Hoa Kỳ cùng tiền thưởng USOPC khỏi tổng thu nhập, nhưng có vách AGI: loại trừ không áp dụng khi thu nhập tổng điều chỉnh vượt 1 triệu đô la với người độc thân (1,5 triệu khai chung), giảm dần theo quy tắc phối hợp § 74(d)(3); California không tuân theo loại trừ này nên phải cộng lại trên tờ khai bang.
+
+### हिन्दी (初译待校)
+
+§ 74(d) U.S. Olympic व Paralympic पदक और USOPC नकद पुरस्कारों को सकल आय से बाहर करता है, परंतु AGI चट्टान सहित: समायोजित सकल आय single हेतु 1 मिलियन डॉलर (joint 1.5 मिलियन) से ऊपर हो तो बहिष्करण उपलब्ध नहीं, § 74(d)(3) के समन्वय नियम से घटता है; California इस बहिष्करण का पालन नहीं करता, राज्य return में राशि वापस जोड़ी जाती है।
