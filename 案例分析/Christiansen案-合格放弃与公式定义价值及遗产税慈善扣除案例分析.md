@@ -105,3 +105,29 @@ Nguồn: Estate of Christiansen v. Commissioner, 586 F.3d 1061 (Vòng 8, 2009); 
 ### हिन्दी (प्रारंभिक अनुवाद·初译待校)
 
 स्रोत: Estate of Christiansen v. Commissioner, 586 F.3d 1061 (8th Cir. 2009); Estate of Christiansen v. Commissioner, 130 T.C. 1 (2008); Commissioner v. Procter, 142 F.2d 824 (4th Cir. 1944); IRC § 2518 व Reg. § 25.2518-3, तथा § 2055; California Probate Code के § 260 से शुरू होने वाले अस्वीकार नियम (साक्ष्य स्तर B)। उदाहरण स्वयं बनाया गया शिक्षण दृष्टांत है, मामले के अंकों से अलग रखा गया है और स्थानीय रूप से पुनर्गणित है। यह व्यक्तिगत अध्ययन नोट है और कर सलाह नहीं है।
+
+## 补译增量（2026-12-14 21:55轮）
+
+### 中文
+
+核心摘要：Estate of Christiansen v. Commissioner, 586 F.3d 1061 (8th Cir. 2009)，维持税务法院 130 T.C. 1 (2008)。独生女按遗嘱备选条款做公式化合格放弃（第 2518 条）：只保留固定美元金额，超出部分自始归慈善基金会；审计把遗产价值查高后，归基金会的金额随公式自动变大，第八巡回区认定这部分仍可按第 2055 条全额作遗产税慈善扣除。关键分界：公式自始界定两份份额的边界，是「定义价值式公式」，不是 Procter 案里以不利税务裁定为触发条件、回滚已完成转移的挽救条款，不违反公共政策；审计只把总价值量准，不改写谁拿哪一份。
+
+### English
+
+Core Summary: Estate of Christiansen v. Commissioner, 586 F.3d 1061 (8th Cir. 2009), affirming the Tax Court at 130 T.C. 1 (2008). The only daughter made a formula qualified disclaimer under section 2518 pursuant to the will's contingent clause: she kept a fixed dollar amount and everything above it passed from the outset to a charitable foundation. When the audit valued the estate higher, the amount passing to the foundation grew automatically under the formula, and the Eighth Circuit held that enlarged portion still fully deductible under section 2055 as an estate tax charitable deduction. The decisive line: the formula defined the boundary between the two shares from the start — a formula defining value — and was not the savings clause condemned in Procter, which rolled back a completed transfer upon an adverse tax determination; the audit merely measured the total value and rewrote no one's share.
+
+### Español (初译待校)
+
+Resumen central: Estate of Christiansen v. Commissioner, 586 F.3d 1061 (8.º Cir. 2009), que confirma al Tribunal Fiscal, 130 T.C. 1 (2008). La única hija hizo una renuncia calificada con fórmula bajo el § 2518, según la cláusula contingente del testamento: se quedó con una cantidad fija en dólares y todo lo que la superara pasó desde el inicio a una fundación benéfica. Cuando la auditoría valoró la herencia más alto, el monto destinado a la fundación creció automáticamente por la fórmula, y el Octavo Circuito sostuvo que esa porción agrandada seguía siendo plenamente deducible bajo el § 2055 como deducción benéfica del impuesto de sucesiones. La línea decisiva: la fórmula definía desde el principio la frontera entre las dos porciones —una fórmula que define el valor— y no era la cláusula de salvaguarda condenada en Procter, que revertía una transferencia consumada ante una determinación fiscal adversa; la auditoría solo midió el valor total y no reescribió la porción de nadie.
+
+### 한국어 (初译待校)
+
+핵심 요약: Estate of Christiansen v. Commissioner, 586 F.3d 1061 (8th Cir. 2009)은 조세법원 판결 130 T.C. 1 (2008)을 유지했습니다. 외동딸은 유언의 예비 조항에 따라 제2518조의 공식 적격 포기를 했습니다. 고정된 달러 금액만 남기고 그 초과분은 처음부터 자선 재단으로 넘어갔습니다. 세무 조사가 유산 가치를 더 높게 잡자 재단으로 넘어가는 금액이 공식에 따라 자동으로 커졌고, 제8순회법원은 그 커진 부분도 제2055조에 따라 상속세 자선 공제로 전액 인정된다고 판시했습니다. 결정적 경계는 이것입니다. 공식은 처음부터 두 몫의 경계를 규정한 「가치를 규정하는 공식」이며, 불리한 세무 판정을 방아쇠로 완성된 이전을 되돌리는, Procter에서 무효가 된 구제 조항이 아닙니다. 조사는 전체 가치를 재기만 했을 뿐 누구의 몫도 다시 쓰지 않았습니다.
+
+### Tiếng Việt (初译待校)
+
+Tóm tắt cốt lõi: Estate of Christiansen v. Commissioner, 586 F.3d 1061 (Vòng 8, 2009), giữ nguyên phán quyết của Tòa án Thuế, 130 T.C. 1 (2008). Người con gái duy nhất thực hiện việc từ chối đạt chuẩn theo công thức theo § 2518, dựa trên điều khoản dự phòng của di chúc: cô chỉ giữ lại một số tiền đô la cố định, và toàn bộ phần vượt trên số đó chuyển ngay từ đầu cho một quỹ từ thiện. Khi kiểm toán định giá di sản cao hơn, số tiền chuyển cho quỹ tự động lớn lên theo công thức, và Vòng phúc thẩm số 8 phán rằng phần lớn lên đó vẫn được khấu trừ toàn bộ theo § 2055 với tư cách khấu trừ từ thiện của thuế di sản. Ranh giới quyết định: công thức xác định ngay từ đầu đường ranh giữa hai phần — một công thức xác định giá trị — chứ không phải điều khoản cứu vãn bị bác trong vụ Procter, vốn hoàn ngược một việc chuyển giao đã hoàn tất khi có xác định thuế bất lợi; kiểm toán chỉ đo cho đúng tổng giá trị và không viết lại phần của bất kỳ ai.
+
+### हिन्दी (初译待校)
+
+मुख्य सारांश: Estate of Christiansen v. Commissioner, 586 F.3d 1061 (8th Cir. 2009) ने Tax Court के निर्णय 130 T.C. 1 (2008) को बरकरार रखा। इकलौती बेटी ने वसीयत के आकस्मिक खंड के अनुसार § 2518 के तहत सूत्र-युक्त योग्य अस्वीकार किया: उसने एक निश्चित डॉलर राशि रखी और उससे ऊपर की हर चीज़ आरंभ से ही एक धर्मार्थ फ़ाउंडेशन को गई। लेखापरीक्षा ने संपदा का मूल्य अधिक रखा, तो सूत्र के तहत फ़ाउंडेशन को जाने वाली राशि अपने आप बढ़ गई, और Eighth Circuit ने कहा कि वह बढ़ा हुआ भाग भी § 2055 के तहत संपदा-कर धर्मार्थ कटौती के रूप में पूरी तरह कटौती योग्य है। निर्णायक रेखा: सूत्र ने आरंभ से ही दो हिस्सों की सीमा तय की थी — यह मूल्य को परिभाषित करने वाला सूत्र था — न कि Procter में नकारी गई बचाव धारा, जो प्रतिकूल कर-निर्धारण पर पूर्ण हस्तांतरण को उलट देती थी; लेखापरीक्षा ने केवल कुल मूल्य मापा और किसी का हिस्सा फिर से नहीं लिखा।

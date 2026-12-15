@@ -135,3 +135,29 @@ Một ví dụ giảng dạy (số liệu giả định, không liên quan tới
 ---
 
 *个人学习笔记，不构成税务建议。*
+
+## 补译增量（2026-12-14 21:55轮）
+
+### 中文
+
+核心摘要：CIC Services, LLC v. IRS, 593 U.S. 209 (2021)，最高法院一致判决：挑战 IRS Notice 2016-66 所设微型自保交易报告义务的诉讼，不被第 7421(a) 条反禁令法拦截。理由是看诉讼的客观目的——原告打掉的是报告义务本身，不是任何一笔税的评定或征收；报告发生在评定与征收的上游，「报告义务不是税」；下游罚则按税对待、且另有刑事制裁，恰说明报告义务是独立的监管负担。本案只开门：Notice 是否违反 APA 的通告与评论程序，留待发回后按 APA 续审，不能误记为 Notice 已无效。
+
+### English
+
+Core Summary: In CIC Services, LLC v. IRS, 593 U.S. 209 (2021), a unanimous Supreme Court held that a suit challenging the reporting obligation imposed by IRS Notice 2016-66 on micro-captive transactions is not barred by the Anti-Injunction Act, section 7421(a). The test is the suit's objective aim: the plaintiff attacked the reporting duty itself, not the assessment or collection of any tax; reporting sits upstream of assessment and collection, and "a reporting requirement is not a tax." That noncompliance also draws criminal sanctions, and that the civil penalty is treated as a tax, does not convert the upstream duty into a tax. The case only opens the courthouse door: whether the Notice violated the APA's notice-and-comment requirement was left for APA review on remand, not decided.
+
+### Español (初译待校)
+
+Resumen central: En CIC Services, LLC v. IRS, 593 U.S. 209 (2021), el Tribunal Supremo, por unanimidad, resolvió que la demanda contra la obligación de informar impuesta por el Notice 2016-66 del IRS sobre operaciones micro-captive no está bloqueada por la Ley Anti-Injunction, § 7421(a). La prueba es el objetivo objetivo de la demanda: se atacaba el deber de informar en sí, no la liquidación ni el cobro de impuesto alguno; informar está aguas arriba de liquidar y cobrar, y «una obligación de informar no es un impuesto». Que el incumplimiento acarree también sanciones penales, y que la multa civil se trate como impuesto, no convierte el deber de aguas arriba en un impuesto. El caso solo abre la puerta: si el Notice infringió el procedimiento de aviso y comentario de la APA quedó para la revisión APA tras la devolución.
+
+### 한국어 (初译待校)
+
+핵심 요약: CIC Services, LLC v. IRS, 593 U.S. 209 (2021)에서 연방대법원은 만장일치로, IRS Notice 2016-66이 마이크로캡티브 거래에 부과한 보고 의무를 다투는 소송은 제7421(a)조 금지명령금지법에 막히지 않는다고 판시했습니다. 기준은 소송의 객관적 목적입니다. 원고가 공격한 것은 어떤 세금의 부과나 징수가 아니라 보고 의무 자체였고, 보고는 부과와 징수의 상류에 있으며 「보고 의무는 세금이 아닙니다」. 불이행에 형사 제재까지 따르고 민사 벌칙이 세금으로 취급된다는 사정도 상류의 의무를 세금으로 바꾸지 못합니다. 이 사건은 문만 열었을 뿐, Notice가 APA의 고지·의견수렴 절차를 위반했는지는 환송 후 APA 심리에 남겨졌습니다.
+
+### Tiếng Việt (初译待校)
+
+Tóm tắt cốt lõi: Trong CIC Services, LLC v. IRS, 593 U.S. 209 (2021), Tòa Tối cao nhất trí phán rằng vụ kiện thách thức nghĩa vụ báo cáo do IRS Notice 2016-66 áp lên các giao dịch micro-captive không bị Đạo luật Chống lệnh cấm, § 7421(a), chặn lại. Phép thử là mục tiêu khách quan của vụ kiện: nguyên đơn tấn công chính nghĩa vụ báo cáo, không phải việc xác định hay thu bất kỳ khoản thuế nào; báo cáo nằm ở thượng nguồn của xác định và thu, và «một yêu cầu báo cáo không phải là một khoản thuế». Việc không tuân thủ còn bị chế tài hình sự, và khoản phạt dân sự được đối xử như thuế, cũng không biến nghĩa vụ ở thượng nguồn thành thuế. Vụ án chỉ mở cửa tòa án: Notice có vi phạm thủ tục thông báo và lấy ý kiến của APA hay không được để lại cho khâu xét theo APA sau khi trả hồ sơ.
+
+### हिन्दी (初译待校)
+
+मुख्य सारांश: CIC Services, LLC v. IRS, 593 U.S. 209 (2021) में सर्वोच्च न्यायालय ने सर्वसम्मति से कहा कि IRS Notice 2016-66 द्वारा micro-captive लेन-देनों पर लगाए गए रिपोर्टिंग दायित्व को चुनौती देने वाला वाद § 7421(a) के Anti-Injunction Act से नहीं रुकता। परीक्षण वाद का वस्तुनिष्ठ लक्ष्य है: वादी ने किसी कर के निर्धारण या संग्रह पर नहीं, स्वयं रिपोर्टिंग कर्तव्य पर निशाना साधा था; रिपोर्टिंग निर्धारण व संग्रह के ऊपर की धारा में है, और «रिपोर्टिंग की अपेक्षा कोई कर नहीं है»। अनुपालन न करने पर आपराधिक प्रतिबंध भी लगना, और नागरिक दंड का कर की तरह माना जाना, ऊपरी धारा के कर्तव्य को कर नहीं बनाता। यह मामला केवल अदालत का दरवाज़ा खोलता है: Notice ने APA की notice-and-comment प्रक्रिया का उल्लंघन किया या नहीं, यह प्रतिप्रेषण के बाद APA समीक्षा पर छोड़ा गया।
