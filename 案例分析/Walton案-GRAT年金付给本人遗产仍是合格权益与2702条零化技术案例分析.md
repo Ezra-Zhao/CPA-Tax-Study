@@ -57,3 +57,29 @@ Vụ án này về định giá, không phải miễn thuế: chỉ phần tăng
 Walton v. Commissioner, 115 T.C. 589 (2000)；IRC §§ 2702, 7520, 2036；Reg. § 25.2702-3(e) Example 5；California Revenue & Taxation Code § 62。
 
 > 声明：本文为个人学习笔记，不构成税务建议。
+
+## 补译增量（2026-12-15 00:55轮）
+
+### 中文核心摘要
+
+Walton v. Commissioner, 115 T.C. 589 (2000)：税务法院认定，GRAT 年金付给授予人本人、或其在信托期内去世时改付其遗产，都属于第 2702 条 (b) 款的「合格权益」——定义只要求按不低于每年一次的频率支付固定金额；财政部条例第 25.2702-3 条 (e) 款例 5 把遗产段排除在外，超出条文授权、在该点无效。结果是保留年金可按合格权益估值，应税赠与可压至接近于零（zeroed-out GRAT）。边界：本案只管估值，不管免税；期满增值超过第 7520 条利率假设的部分才免赠与税下传，年金须为固定金额或固定比例、期内不得追加投入、不得提前折现。
+
+### English Core Summary
+
+Walton v. Commissioner, 115 T.C. 589 (2000): the Tax Court held that a GRAT annuity payable to the grantor, or to her estate if she died during the term, is a 'qualified interest' under section 2702(b), whose definition requires only fixed amounts payable at least annually; Example 5 of Reg. section 25.2702-3(e), which excluded the estate-payable slice, exceeded the statute and was invalid on that point. The retained annuity could therefore be valued as a qualified interest and the taxable gift driven close to zero — the zeroed-out GRAT. Boundary: the case governs valuation, not exemption; only appreciation above the section 7520 hurdle passes gift-tax-free at term end, and the annuity must be a fixed amount or fraction, with no additional contributions and no commutation during the term.
+
+### Español（初译待校）
+
+Walton v. Commissioner, 115 T.C. 589 (2000): la anualidad de un GRAT pagadera a la otorgante o, si muere durante el plazo, a su caudal relicto es un «interés calificado» del § 2702(b), que solo exige importes fijos pagaderos al menos una vez al año; el Ejemplo 5 del Reg. § 25.2702-3(e), que excluía el tramo pagadero al caudal, excedió la ley y es inválido en ese punto. La anualidad retenida se valora así como interés calificado y la donación imponible se acerca a cero (GRAT «zeroed-out»). Límite: el caso regula valoración, no exención; solo el exceso sobre la tasa del § 7520 pasa libre de impuesto al vencimiento, sin aportaciones adicionales ni conmutación anticipada. (初译待校)
+
+### 한국어（初译待校）
+
+Walton v. Commissioner, 115 T.C. 589 (2000): 조세법원은 GRAT 연금이 설정자 본인에게, 또는 기간 중 사망 시 그 상속재산에 지급되어도 제2702조 (b)항의 '적격 권리'에 해당한다고 판시했다. 정의는 연 1회 이상 고정액 지급만을 요구한다. 상속재산 지급분을 제외한 규정 제25.2702-3조 (e)항 예시 5는 법의 권한을 넘어 그 지점에서 무효이다. 따라서 보유 연금을 적격 권리로 평가해 과세 증여를 거의 0으로 만들 수 있다(zeroed-out GRAT). 경계: 본 판례는 면세가 아니라 평가를 다루며, 만기 시 제7520조 기준을 넘는增值만 무증여세로 이전되고, 기간 중 추가 납입과 조기 환가(commutation)는 허용되지 않는다. (初译待校)
+
+### Tiếng Việt（初译待校）
+
+Walton v. Commissioner, 115 T.C. 589 (2000): Tòa Thuế phán quyết niên kim GRAT trả cho người lập, hoặc cho di sản của người đó nếu qua đời trong kỳ hạn, vẫn là «quyền lợi đủ điều kiện» theo mục 2702(b), vốn chỉ yêu cầu số tiền cố định trả ít nhất mỗi năm một lần; Ví dụ 5 của Reg. § 25.2702-3(e), vốn loại trừ phần trả cho di sản, đã vượt quá luật và vô hiệu ở điểm đó. Nhờ vậy niên kim giữ lại được định giá như quyền lợi đủ điều kiện và món quà chịu thuế bị kéo gần về 0 (GRAT «zeroed-out»). Giới hạn: vụ án chỉ về định giá, không phải miễn thuế; chỉ phần tăng giá vượt lãi suất § 7520 mới chuyển giao không thuế quà tặng khi hết hạn, và trong kỳ hạn không được góp thêm hay chiết khấu trước hạn (commutation). (初译待校)
+
+### हिन्दी（初译待校）
+
+Walton v. Commissioner, 115 T.C. 589 (2000): Tax Court ने माना कि GRAT वार्षिकी अनुदानकर्ता को, या अवधि के दौरान मृत्यु पर उनकी संपत्ति को देय होने पर भी धारा 2702(b) की 'योग्य हित' है, जिसकी परिभाषा केवल निश्चित राशियाँ वर्ष में कम-से-कम एक बार देय होना माँगती है; Reg. § 25.2702-3(e) का उदाहरण 5, जो संपत्ति को देय हिस्से को बाहर करता था, क़ानून से आगे गया और उस बिंदु पर अमान्य है। इसलिए रखी गई वार्षिकी योग्य हित के रूप में मूल्यांकित होकर करयोग्य उपहार लगभग शून्य तक लाया जा सकता है (zeroed-out GRAT)। सीमा: मामला मूल्यांकन का है, छूट का नहीं; अवधि-अंत में केवल § 7520 दर से ऊपर की वृद्धि उपहार-कर मुक्त जाती है, और अवधि में अतिरिक्त योगदान या पूर्व-परिवर्तन (commutation) नहीं हो सकता। (初译待校)
