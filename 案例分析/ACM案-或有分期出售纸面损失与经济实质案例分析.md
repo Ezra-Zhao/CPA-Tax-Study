@@ -179,3 +179,18 @@ Español resumen: ACM Partnership v. Commissioner: el Tribunal Fiscal (T.C. Memo
 Tiếng Việt tóm tắt: ACM Partnership v. Commissioner: Tòa Thuế (T.C. Memo. 1997-115) phán quyết giao dịch bán trả góp có điều kiện thiếu thực chất kinh tế và khoản lỗ thuế được tạo ra không được khấu trừ; Tòa Phúc thẩm Khu vực 3 giữ nguyên năm 1998 (157 F.3d 231) — áp dụng tiêu biểu của học thuyết thực chất kinh tế đối với giao dịch tránh thuế qua hợp danh. (初译待校)
 
 हिन्दी सार: ACM Partnership v. Commissioner: कर न्यायालय (T.C. Memo. 1997-115) ने माना कि आकस्मिक किस्त बिक्री लेन-देन में आर्थिक सार नहीं था और बनाया गया कर नुकसान कटौती योग्य नहीं; तीसरे सर्किट ने 1998 में पुष्टि की (157 F.3d 231) — साझेदारी कर-आश्रयों पर आर्थिक सार सिद्धांत का प्रमुख अनुप्रयोग। (初译待校)
+
+## 补译增量（2026-12-14 23:55轮）
+
+**中文核心摘要：** ACM Partnership v. Commissioner, 157 F.3d 231 (3d Cir. 1998)：或有分期出售安排制造的纸面损失缺乏经济实质，合伙层面的损失分配被否认；交易形式不能替代真实的经济风险与商业目的。
+
+**English core summary:** ACM Partnership v. Commissioner, 157 F.3d 231 (3d Cir. 1998): paper losses manufactured through a contingent installment sale lacked economic substance, and the partnership loss allocations were denied; transactional form cannot substitute for real economic risk and business purpose.
+
+**Resumen en español (traducción inicial):** ACM Partnership v. Commissioner, 157 F.3d 231 (3d Cir. 1998): las pérdidas en papel creadas mediante una venta a plazos contingente carecían de sustancia económica y se denegaron las asignaciones de pérdidas de la sociedad; la forma no sustituye al riesgo económico real ni al propósito empresarial.
+
+**한국어 핵심 요약 (초역):** ACM Partnership v. Commissioner, 157 F.3d 231 (3d Cir. 1998): 조건부 할부 판매로 만든 서류상 손실은 경제적 실질이 없어 파트너십 손실 배분이 부인됐습니다. 형식은 실제 경제적 위험과 사업 목적을 대체할 수 없습니다.
+
+**Tóm tắt tiếng Việt (bản dịch sơ bộ):** ACM Partnership v. Commissioner, 157 F.3d 231 (3d Cir. 1998): khoản lỗ trên giấy tạo ra qua bán trả góp có điều kiện thiếu thực chất kinh tế, phân bổ lỗ của hợp danh bị bác bỏ; hình thức không thay được rủi ro kinh tế thật và mục đích kinh doanh.
+
+**हिन्दी मुख्य सारांश (प्रारंभिक अनुवाद):** ACM Partnership v. Commissioner, 157 F.3d 231 (3d Cir. 1998): आकस्मिक किस्त बिक्री से बनाए गए काग़ज़ी घाटे में आर्थिक सार नहीं था, साझेदारी घाटा आवंटन अस्वीकृत हुआ; रूप वास्तविक आर्थिक जोखिम व व्यावसायिक उद्देश्य का विकल्प नहीं।
+
