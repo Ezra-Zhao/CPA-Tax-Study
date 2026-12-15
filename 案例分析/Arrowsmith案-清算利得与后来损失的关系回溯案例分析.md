@@ -177,3 +177,25 @@ Cốt lõi của vụ án: Arrowsmith v. Commissioner, 344 U.S. 6 (1952), Tòa T
 ### हिन्दी（初译待校）
 
 इस मामले का सार: Arrowsmith v. Commissioner, 344 U.S. 6 (1952), अमेरिकी सुप्रीम कोर्ट। दो शेयरधारकों ने पहले की कंपनी-परिसमापन वितरण को पूंजीगत लाभ के रूप में बताया था; वर्षों बाद पुरानी कंपनी का एक निर्णय-ऋण व्यक्तिगत रूप से उन पर आ पड़ा और उन्होंने उसे चुकाया। इस बाद के भुगतान का चरित्र कैसे तय हो? सुप्रीम कोर्ट ने कहा कि बाद का भुगतान और पहले का परिसमापन वितरण एक ही लेन-देन के दो भाग हैं, इसलिए चरित्र पीछे मुड़कर तय होगा: वितरण पूंजीगत था, इसलिए बाद का भुगतान साधारण हानि नहीं, पूंजीगत हानि है। यही relation-back तर्क बाद के tax benefit rule और धारा 1341 के claim-of-right सिद्धांत की चर्चाओं का एक स्रोत बना। परीक्षा बिंदु: चरित्र मूल लेन-देन का अनुसरण करता है, भुगतान वाले वर्ष के अलग-थलग रूप का नहीं। कैलिफ़ोर्निया निर्देशांक: कैलिफ़ोर्निया भी पूंजीगत और साधारण चरित्र में अंतर करता है, और संघीय चरित्र-निर्धारण राज्य रिटर्न समायोजन का प्रारंभ-बिंदु है।
+
+---
+
+## 补译增量（2026-12-14 20:55轮）
+
+### 中文
+Arrowsmith v. Commissioner, 344 U.S. 6 (1952) 核心摘要：股东在公司清算时按资本利得申报分配并纳税；数年后已解散公司的债权人胜诉，股东被迫按份额支付判决款。最高法院认定该付款是资本损失而非普通损失——它不是一笔独立的新损失，而是当年清算交易的后续调整，其性质随被调整的交易走，此即关系回溯（Arrowsmith）原则。现行法落点：清算分配定性见 § 331，个人资本损失抵普通收入的年度上限为 § 1211(b) 的 3,000 美元，结转见 § 1212(b)；它与权利主张原则及 § 1341 分工配合。
+
+### English
+Arrowsmith v. Commissioner, 344 U.S. 6 (1952), core summary: shareholders reported liquidating distributions as capital gain and paid the tax; years later a creditor of the dissolved corporation won a judgment that the former shareholders had to satisfy pro rata. The Supreme Court held the payment was a capital loss, not an ordinary loss — it was not a new, freestanding loss but a later adjustment of the liquidation itself, taking the character of the transaction it adjusted: the relation-back, or Arrowsmith, doctrine. Current-law anchors: liquidating distributions are characterized under section 331, the annual limit on individuals' capital losses against ordinary income is $3,000 under section 1211(b), with carryover under section 1212(b); the doctrine works alongside claim of right and section 1341.
+
+### Español（初译待校）
+Arrowsmith v. Commissioner, 344 U.S. 6 (1952), resumen central: los accionistas declararon los repartos de liquidación como ganancia de capital y pagaron el impuesto; años después un acreedor de la sociedad disuelta ganó un juicio que los antiguos accionistas debieron pagar a prorrata. La Corte Suprema decidió que el pago era una pérdida de capital y no ordinaria: no era una pérdida nueva e independiente, sino un ajuste posterior de la propia liquidación, y adopta la naturaleza de la operación ajustada — la doctrina Arrowsmith de relación retroactiva. Anclas en la ley vigente: los repartos liquidatorios se califican por el § 331, el límite anual para personas físicas de pérdidas de capital contra ingresos ordinarios es de 3.000 dólares según el § 1211(b), con arrastre por el § 1212(b); la doctrina trabaja junto al claim of right y al § 1341.
+
+### 한국어（初译待校）
+Arrowsmith v. Commissioner, 344 U.S. 6 (1952) 핵심 요약: 주주들은 청산 분배를 자본이득으로 신고해 세금을 냈고, 몇 년 뒤 해산한 회사의 채권자가 승소해 옛 주주들이 비율대로 판결금을 물어야 했습니다. 연방대법원은 이 지급이 일반손실이 아니라 자본손실이라고 했습니다. 새롭고 독립된 손실이 아니라 청산 그 자체의 사후 조정이며, 조정 대상 거래의 성격을 따른다는 관계 소급(Arrowsmith) 원칙입니다. 현행법의 자리: 청산 분배의 성격은 제331조, 개인의 자본손실이 일반소득과 상계되는 연 한도는 제1211조 (b)항의 3,000달러, 이월은 제1212조 (b)항이 정하며, 이 원칙은 권리주장 원칙 및 제1341조와 짝을 이룹니다.
+
+### Tiếng Việt（初译待校）
+Arrowsmith v. Commissioner, 344 U.S. 6 (1952), tóm tắt cốt lõi: các cổ đông khai khoản phân chia thanh lý là lãi vốn và đã nộp thuế; nhiều năm sau, một chủ nợ của công ty đã giải thể thắng kiện và các cựu cổ đông phải trả tiền phán quyết theo tỷ lệ. Tòa Tối cao phán rằng khoản trả này là lỗ vốn chứ không phải lỗ thông thường — nó không phải khoản lỗ mới độc lập, mà là sự điều chỉnh sau của chính việc thanh lý, mang tính chất của giao dịch mà nó điều chỉnh: học thuyết quan hệ hồi tố Arrowsmith. Neo theo luật hiện hành: phân chia thanh lý được định tính theo Điều 331, giới hạn hằng năm cho cá nhân trừ lỗ vốn vào thu nhập thông thường là 3.000 đô la theo Điều 1211(b), chuyển lỗ theo Điều 1212(b); học thuyết này phối hợp với nguyên tắc quyền yêu sách và Điều 1341.
+
+### हिन्दी（初译待校）
+Arrowsmith v. Commissioner, 344 U.S. 6 (1952), मूल सारांश: शेयरधारकों ने परिसमापन वितरण को पूँजी लाभ घोषित करके कर चुकाया; वर्षों बाद विलुप्त कंपनी के एक लेनदार ने मुकदमा जीता और पूर्व शेयरधारकों को अनुपात से निर्णय-राशि चुकानी पड़ी। सर्वोच्च न्यायालय ने कहा कि यह भुगतान साधारण हानि नहीं, पूँजी हानि है — यह कोई नई स्वतंत्र हानि नहीं, बल्कि परिसमापन का ही बाद का समायोजन है, और जिस लेनदेन को यह समायोजित करता है उसी की प्रकृति ग्रहण करता है: यही संबंध-पश्चगामी (Arrowsmith) सिद्धांत है। वर्तमान कानून के आधार: परिसमापन वितरण की प्रकृति धारा 331 से तय होती है, व्यक्तियों के लिए पूँजी हानि की साधारण आय से कटौती की वार्षिक सीमा धारा 1211(b) के तहत $3,000 है, आगे ले जाना धारा 1212(b) से होता है; यह सिद्धांत claim of right और धारा 1341 के साथ मिलकर काम करता है।
