@@ -118,3 +118,43 @@ Notas personales de estudio; no constituye asesoramiento fiscal ni legal. Consul
 개인 학습 노트이며 세무·법률 조언이 아닙니다. 구체적인 사안은 자격 있는 CPA나 세무 변호사에게 상담하고, IRS와 법원의 공식 문서를 기준으로 하십시오. (초역 · 初译待校)
 Ghi chú học tập cá nhân, không phải tư vấn thuế hay pháp lý. Vui lòng tham vấn CPA hoặc luật sư thuế có giấy phép cho trường hợp cụ thể của bạn, và căn cứ vào văn bản chính thức của IRS và tòa án. (bản dịch sơ bộ · 初译待校)
 व्यक्तिगत अध्ययन नोट; यह कर या कानूनी सलाह नहीं है। अपने विशिष्ट मामले के लिए किसी लाइसेंसधारी CPA या कर अधिवक्ता से परामर्श करें और IRS व न्यायालय के आधिकारिक पाठों को ही आधार मानें। (प्रारंभिक अनुवाद · 初译待校)
+
+---
+
+## 补译增量（2026-12-15 09:55轮）
+
+### 中文主文
+
+核心摘要：Gitlitz v. Commissioner, 531 U.S. 206 (2001) 的一句话结论是——S 公司按 §108 被排除的债务免除收入，仍属 §1366(a)(1)(A) 的穿透免税收入，先增加股东基数，基数增高后，被 §1366(d)(1) 暂停的亏损得以扣除；最高法院 8 比 1 判纳税人胜诉，Thomas 执笔，Breyer 异议。但这一结果已被修法推翻：2002 年修法改写 §108(d)(7)(A)，此后被排除的债务免除收入不再作为 §1366 穿透项目、不再增加股东基数，改为在公司层级减少税属性——今天答题与实务都按修法后的规则，不按 2001 年判决本身。
+
+声明：个人学习笔记，不构成税务建议。
+
+### English
+
+Core summary: Gitlitz v. Commissioner, 531 U.S. 206 (2001) holds, in one line, that an S corporation's debt-discharge income excluded under § 108 remained a pass-through item of tax-exempt income under § 1366(a)(1)(A), first increasing the shareholders' basis, after which losses suspended under § 1366(d)(1) became deductible; the Supreme Court ruled 8 to 1 for the taxpayers, with Justice Thomas writing and Justice Breyer dissenting. That result has since been overruled by legislation: the 2002 amendment rewrote § 108(d)(7)(A), so excluded discharge-of-indebtedness income is no longer a § 1366 pass-through item and no longer increases shareholder basis, and is instead applied at the corporate level to reduce tax attributes — examinations and practice today follow the amended rule, not the 2001 holding itself.
+
+Disclaimer: personal study notes, not tax advice.
+
+### Español — 初译待校
+
+Resumen central: Gitlitz v. Commissioner, 531 U.S. 206 (2001) sostiene, en una línea, que el ingreso por condonación de deuda de una corporación S, excluido bajo el § 108, seguía siendo una partida trasladable de ingreso exento bajo el § 1366(a)(1)(A), que primero aumentaba la base de los accionistas, tras lo cual las pérdidas suspendidas bajo el § 1366(d)(1) pasaban a ser deducibles; la Corte Suprema falló 8 a 1 a favor de los contribuyentes, con ponencia del juez Thomas y disidencia del juez Breyer. Ese resultado fue después derogado por ley: la reforma de 2002 reescribió el § 108(d)(7)(A), de modo que el ingreso por condonación excluido ya no es una partida trasladable del § 1366 ni aumenta la base del accionista, y en su lugar se aplica a nivel societario para reducir los atributos fiscales — hoy, en exámenes y en la práctica, rige la regla reformada, no el fallo de 2001 en sí. （初译待校）
+
+声明（初译待校）：notas personales de estudio; no constituye asesoramiento fiscal.
+
+### 한국어 — 初译待校
+
+핵심 요약: Gitlitz v. Commissioner, 531 U.S. 206 (2001)의 한 줄 결론은, S 법인이 제108조에 따라 제외받은 채무면제소득도 여전히 제1366조(a)(1)(A)의 통과 비과세 소득 항목이어서 먼저 주주의 기준을 높이고, 기준이 오른 뒤에는 제1366조(d)(1)에 따라 유보됐던 손실을 공제할 수 있다는 것입니다. 대법원은 8대 1로 납세자의 손을 들어줬고, Thomas 대법관이 의견을 쓰고 Breyer 대법관이 반대했습니다. 그러나 이 결과는 이후 입법으로 뒤집혔습니다. 2002년 개정으로 제108조(d)(7)(A)가 바뀌어, 제외된 채무면제소득은 더 이상 제1366조의 통과 항목이 아니며 주주 기준을 높이지 않고, 대신 법인 단계에서 세무 속성을 줄이는 데 쓰입니다. 오늘의 시험과 실무는 2001년 판결 자체가 아니라 개정된 규칙을 따릅니다. （初译待校）
+
+면책（初译待校）：개인 학습 노트이며 세무 조언이 아닙니다.
+
+### Tiếng Việt — 初译待校
+
+Tóm tắt cốt lõi: Gitlitz v. Commissioner, 531 U.S. 206 (2001) phán quyết, trong một câu, rằng thu nhập do xóa nợ của một công ty S bị loại trừ theo § 108 vẫn là khoản thu nhập miễn thuế được chuyển qua theo § 1366(a)(1)(A), trước hết làm tăng basis của cổ đông, và sau khi basis tăng, các khoản lỗ bị treo theo § 1366(d)(1) trở nên được khấu trừ; Tòa Tối cao phán quyết 8–1 nghiêng về người nộp thuế, với Thẩm phán Thomas chấp bút và Thẩm phán Breyer phản đối. Kết quả đó về sau đã bị lập pháp lật ngược: sửa đổi năm 2002 đã viết lại § 108(d)(7)(A), nên thu nhập xóa nợ bị loại trừ không còn là khoản mục chuyển qua theo § 1366 và không còn làm tăng basis của cổ đông, mà thay vào đó được áp dụng ở cấp công ty để giảm các thuộc tính thuế — ngày nay, thi cử và thực hành đều theo quy tắc đã sửa, không theo chính phán quyết năm 2001. （初译待校）
+
+Tuyên bố miễn trừ（初译待校）: ghi chú học tập cá nhân, không phải tư vấn thuế.
+
+### हिन्दी — 初译待校
+
+मुख्य सारांश: Gitlitz v. Commissioner, 531 U.S. 206 (2001) एक पंक्ति में कहता है कि S corporation की § 108 के तहत बाहर रखी गई ऋण-माफ़ी आय फिर भी § 1366(a)(1)(A) की पास-थ्रू कर-मुक्त आय मद रही, उसने पहले शेयरधारकों का basis बढ़ाया, और basis बढ़ने के बाद § 1366(d)(1) के तहत स्थगित घाटे कटौती-योग्य हो गए; सुप्रीम कोर्ट ने 8–1 से करदाताओं के पक्ष में फ़ैसला दिया, न्यायमूर्ति Thomas ने राय लिखी और न्यायमूर्ति Breyer ने असहमति जताई। लेकिन वह परिणाम बाद में कानून द्वारा पलट दिया गया: 2002 के संशोधन ने § 108(d)(7)(A) को फिर से लिखा, इसलिए बाहर रखी गई ऋण-माफ़ी आय अब § 1366 की पास-थ्रू मद नहीं है और शेयरधारक का basis नहीं बढ़ाती, बल्कि इसके बजाय कंपनी स्तर पर कर गुणों को घटाने में लगती है — आज परीक्षा और व्यवहार में संशोधित नियम चलता है, 2001 का फ़ैसला स्वयं नहीं। （初译待校）
+
+अस्वीकरण（初译待校）: व्यक्तिगत अध्ययन नोट; कर सलाह नहीं है।

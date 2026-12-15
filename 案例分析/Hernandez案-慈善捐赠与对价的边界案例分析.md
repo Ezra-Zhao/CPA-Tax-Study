@@ -136,3 +136,43 @@ Kho lưu trữ này chỉ là ghi chép học tập cá nhân, không cấu thà
 
 ### हिन्दी (प्रारंभिक अनुवाद)
 यह भंडार केवल व्यक्तिगत अध्ययन नोट्स है और कर या कानूनी सलाह नहीं है। किसी ठोस मामले में कटौती की पात्रता और प्रमाणन के लिए वर्तमान संहिता, IRS मार्गदर्शन और लाइसेंसधारी कर पेशेवर की राय पर निर्भर रहें।
+
+---
+
+## 补译增量（2026-12-15 09:55轮）
+
+### 中文主文
+
+核心摘要：Hernandez v. Commissioner, 490 U.S. 680 (1989) 的一句话结论是——按固定价目表向教会购买宗教训练与辅导课程的付款，是有对价的交换（quid pro quo），不是《国内收入法典》§170 下的慈善捐赠（contribution or gift），因此不予扣除。判断不看付款人的宗教动机，只看交易的外在特征：价格事先标定、与服务一一对应、未履行可退款、无免费课程。本摘要与原文口径一致：多数意见由 Marshall 执笔，O'Connor 异议。
+
+声明：个人学习笔记，不构成税务建议。
+
+### English
+
+Core summary: Hernandez v. Commissioner, 490 U.S. 680 (1989) holds, in one line, that payments made under a fixed price schedule to purchase religious training and auditing sessions from a church are a quid pro quo exchange, not a charitable contribution or gift under Internal Revenue Code § 170, and are therefore not deductible. The test looks not to the payer's religious motive but to the external features of the transaction: prices set in advance and matched to specific services, refunds if services were not performed, and no free sessions. This summary follows the original article: Justice Marshall wrote the majority opinion and Justice O'Connor dissented.
+
+Disclaimer: personal study notes, not tax advice.
+
+### Español — 初译待校
+
+Resumen central: Hernandez v. Commissioner, 490 U.S. 680 (1989) sostiene, en una línea, que los pagos hechos según una tarifa fija para comprar cursos de formación religiosa y sesiones de auditing a una iglesia son un intercambio con contraprestación (quid pro quo), no una contribución caritativa ni una donación bajo el § 170 del Internal Revenue Code, y por tanto no son deducibles. La prueba no mira el motivo religioso del pagador, sino los rasgos externos de la transacción: precios fijados de antemano y vinculados a servicios concretos, reembolso si el servicio no se prestaba y ausencia de sesiones gratuitas. Este resumen sigue el artículo original: el juez Marshall escribió la opinión mayoritaria y la jueza O'Connor disintió. （初译待校）
+
+声明（初译待校）：notas personales de estudio; no constituye asesoramiento fiscal.
+
+### 한국어 — 初译待校
+
+핵심 요약: Hernandez v. Commissioner, 490 U.S. 680 (1989)의 한 줄 결론은, 고정 가격표에 따라 교회에서 종교 훈련과 오디팅 과정을 사기 위해 낸 돈은 대가가 있는 교환(quid pro quo)이지 내국세법 제170조의 자선 기부(contribution or gift)가 아니므로 공제되지 않는다는 것입니다. 판단은 지급자의 종교적 동기가 아니라 거래의 외형적 특징을 봅니다. 가격이 사전에 정해져 서비스와 일대일로 대응하고, 이행되지 않으면 환불되며, 무료 과정이 없다는 점입니다. 이 요약은 원문의 기준과 같습니다. 다수 의견은 Marshall 대법관이 썼고 O'Connor 대법관이 반대 의견을 냈습니다. （初译待校）
+
+면책（初译待校）：개인 학습 노트이며 세무 조언이 아닙니다.
+
+### Tiếng Việt — 初译待校
+
+Tóm tắt cốt lõi: Hernandez v. Commissioner, 490 U.S. 680 (1989) phán quyết, trong một câu, rằng các khoản tiền trả theo bảng giá cố định để mua các khóa đào tạo tôn giáo và các buổi auditing từ một giáo hội là một sự trao đổi có đối giá (quid pro quo), không phải đóng góp từ thiện hay quà tặng theo § 170 của Bộ luật Thuế Nội địa, và do đó không được khấu trừ. Phép thử không nhìn vào động cơ tôn giáo của người trả, mà vào các đặc điểm bên ngoài của giao dịch: giá được định trước và gắn với từng dịch vụ cụ thể, hoàn tiền nếu dịch vụ không thực hiện, và không có buổi miễn phí. Bản tóm tắt này theo đúng chuẩn của bài gốc: Thẩm phán Marshall viết ý kiến đa số và Thẩm phán O'Connor bất đồng. （初译待校）
+
+Tuyên bố miễn trừ（初译待校）: ghi chú học tập cá nhân, không phải tư vấn thuế.
+
+### हिन्दी — 初译待校
+
+मुख्य सारांश: Hernandez v. Commissioner, 490 U.S. 680 (1989) एक पंक्ति में कहता है कि किसी चर्च से धार्मिक प्रशिक्षण और auditing सत्र खरीदने के लिए निश्चित मूल्य-सूची के तहत किए गए भुगतान प्रतिफल वाला विनिमय (quid pro quo) हैं, आंतरिक राजस्व संहिता § 170 के तहत धर्मार्थ योगदान या उपहार नहीं हैं, और इसलिए कटौती-योग्य नहीं हैं। परीक्षण भुगतानकर्ता के धार्मिक प्रेरक को नहीं, लेन-देन की बाहरी विशेषताओं को देखता है: कीमतें पहले से तय और विशिष्ट सेवाओं से जुड़ी, सेवा न मिले तो धनवापसी, और कोई मुफ़्त सत्र नहीं। यह सारांश मूल लेख के अनुरूप है: बहुमत राय न्यायाधीश Marshall ने लिखी और न्यायाधीश O'Connor ने असहमति जताई। （初译待校）
+
+अस्वीकरण（初译待校）: व्यक्तिगत अध्ययन नोट; कर सलाह नहीं है।
