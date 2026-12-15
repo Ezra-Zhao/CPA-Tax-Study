@@ -137,3 +137,21 @@ Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955) में सु�
 **Tiếng Việt（初译待校）— tóm tắt cốt lõi:** Trong Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955), hợp đồng tương lai ngô mua để khóa chi phí nguyên liệu và bảo đảm nguồn cung cho kết quả thường (ordinary) vì là một phần không tách rời của hệ thống mua hàng tồn kho. Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988), thu hẹp học thuyết này thành một áp dụng của loại trừ hàng tồn kho và tuyên bố động cơ của người nộp thuế là không liên quan theo § 1221. Quy tắc hiện nay nằm trong luật thành văn: § 1221(b)(2) định nghĩa giao dịch phòng ngừa rủi ro, § 1221(a)(7) loại nó khỏi tài sản vốn, và Reg. § 1.1221-2 đòi hỏi ghi nhận là giao dịch phòng ngừa trong sổ sách trước khi kết thúc ngày giao dịch được thực hiện; vị thế không được ghi nhận hoặc mang tính đầu cơ quay về quy tắc vốn và § 1256. (初译待校)
 
 **हिन्दी（初译待校）— मुख्य सारांश:** Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955) में कच्चे माल की लागत तय करने और आपूर्ति सुनिश्चित करने के लिए खरीदे गए मकई वायदों का परिणाम साधारण माना गया, क्योंकि वे इन्वेंटरी-खरीद प्रणाली के अभिन्न अंग थे। Arkansas Best Corp. v. Commissioner, 485 U.S. 212 (1988) ने इस सिद्धांत को इन्वेंटरी-छूट के अनुप्रयोग तक सीमित किया और § 1221 के तहत करदाता की प्रेरणा को अप्रासंगिक ठहराया। आज नियम विधि में है: § 1221(b)(2) हेजिंग लेनदेन को परिभाषित करता है, § 1221(a)(7) उसे पूंजीगत परिसंपत्ति से बाहर करता है, और Reg. § 1.1221-2 लेनदेन के दिन समाप्त होने से पहले बही-खातों में हेज के रूप में पहचान माँगता है; अपहचानी या सट्टा स्थितियाँ पूंजी नियमों और § 1256 में लौट जाती हैं। (初译待校)
+
+---
+
+## 补译增量（2026-12-15 01:55轮）
+
+> 本篇原文已六语齐套；以下为六语核心摘要增量，原文与数字未改。
+
+**中文核心摘要：** Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955)：玉米期货是存货采购系统的组成部分，损益为普通损益；Arkansas Best, 485 U.S. 212 (1988) 将其窄读为 § 1221 存货排除的适用、动机无关；现行落点为 § 1221(a)(7)/(b)(2) 套期定义与 Reg. § 1.1221-2 当日识别要求，未识别或投机仓位回到资本规则与 § 1256。
+
+**English core summary:** Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955): corn futures integral to the inventory-purchase system produced ordinary gain or loss; Arkansas Best, 485 U.S. 212 (1988), narrowed the doctrine to the § 1221 inventory exclusion and made motive irrelevant; the modern rule is § 1221(a)(7)/(b)(2) plus timely identification under Reg. § 1.1221-2, with unidentified or speculative positions returning to the capital rules and § 1256.
+
+**Español（初译待校）— resumen central:** Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955): los futuros de maíz, parte integral del sistema de compra de inventarios, dieron resultados ordinarios; Arkansas Best, 485 U.S. 212 (1988), redujo la doctrina a la exclusión de inventarios del § 1221 e hizo irrelevante el motivo; hoy rigen el § 1221(a)(7)/(b)(2) y la identificación oportuna del Reg. § 1.1221-2, y lo no identificado o especulativo vuelve a las reglas de capital y al § 1256.
+
+**한국어（初译待校）— 핵심 요약:** Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955): 재고 구매 시스템의 일부인 옥수수 선물은 일반 손익을 냈고, Arkansas Best, 485 U.S. 212 (1988)는 이를 §1221 재고 제외로 좁히며 동기를 무관하게 했습니다. 현행 규칙은 §1221(a)(7)/(b)(2)와 Reg. §1.1221-2의 당일 식별이며, 미식별·투기 포지션은 자본 규칙과 §1256으로 돌아갑니다.
+
+**Tiếng Việt（初译待校）— tóm tắt cốt lõi:** Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955): hợp đồng tương lai ngô là một phần của hệ thống mua hàng tồn kho nên cho kết quả thường; Arkansas Best, 485 U.S. 212 (1988), thu hẹp học thuyết thành loại trừ hàng tồn kho của § 1221 và coi động cơ là không liên quan; quy tắc hiện nay là § 1221(a)(7)/(b)(2) cùng việc ghi nhận kịp thời theo Reg. § 1.1221-2, vị thế không ghi nhận hoặc đầu cơ quay về quy tắc vốn và § 1256.
+
+**हिन्दी（初译待校）— मुख्य सारांश:** Corn Products Refining Co. v. Commissioner, 350 U.S. 46 (1955): इन्वेंटरी-खरीद प्रणाली के अंग मकई वायदों का परिणाम साधारण रहा; Arkansas Best, 485 U.S. 212 (1988) ने सिद्धांत को § 1221 की इन्वेंटरी-छूट तक सीमित किया और प्रेरणा को अप्रासंगिक ठहराया; आज का नियम § 1221(a)(7)/(b)(2) और Reg. § 1.1221-2 की समय पर पहचान है, अपहचानी या सट्टा स्थितियाँ पूंजी नियमों और § 1256 में लौटती हैं।
