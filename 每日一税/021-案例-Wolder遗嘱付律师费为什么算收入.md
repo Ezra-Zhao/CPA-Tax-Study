@@ -76,3 +76,38 @@ Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974). Luật sư Victor Wolder th
 ### हिन्दी (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
 
 Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974). वकील Victor Wolder ने 1947 में लिखित समझौते से ग्राहक Marguerite Boyce को जीवनभर बिना बिल किए सेवा देने का वादा किया; बदले में उनकी वसीयत उन्हें शेयर देगी। विलय के बाद यह 750 Schering सामान्य शेयर और 1964 में 15,845 डॉलर में भुनाए गए preferred शेयर बन गए। Boyce का 1965 में निधन हुआ और उन्होंने 15,845 डॉलर नकद तथा 750 शेयर (मृत्यु तिथि मूल्य 46,945.31 डॉलर) छोड़े। Tax Court (58 T.C. 974) और Second Circuit ने कहा कि यह धारा 102(a) के तहत कर-मुक्त वसीयत नहीं, बल्कि धारा 61(a)(1) के तहत सेवाओं का पारिश्रमिक है: वसीयत केवल तय शुल्क का भुगतान-माध्यम थी, और Duberstein के प्रमुख आशय का परीक्षण लागू होता है। Second Circuit ने वर्ष सुधारा: 1965 में constructive receipt नहीं था, आय 1966 की मानी गई। यह केवल जानकारी है, कर सलाह नहीं।
+
+
+---
+
+## 补译增量（2026-12-15 14:55轮）
+
+### 中文
+本篇核心六语对照复核摘要：Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974)——律师依 1947 年书面协议终身免费服务客户，客户遗嘱给付 15,845 美元现金加 750 股 Schering 股票（死亡日市值 46,945.31 美元）。第二巡回法院认定：遗嘱只是付款形式，这笔钱是延迟支付的服务报酬，按第 61(a)(1) 条计入总收入，第 102(a) 条的遗赠排除不适用；判断标准回到 Duberstein 案的转让人主导意图。时点上法院改判收入归属 1966 年（实际取得年）而非 1965 年。原文一字未改，本段为新增复核摘要。
+
+声明：本文为个人学习笔记，不构成税务建议。
+
+### English
+Six-language core-summary recheck of this piece: Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974) — under a written 1947 agreement, a lawyer served his client for life without billing, and her will paid him $15,845 in cash plus 750 shares of Schering stock (worth $46,945.31 at her death). The Second Circuit held the will was merely the payment channel: the transfer was deferred compensation for services, includible under section 61(a)(1), and the section 102(a) bequest exclusion did not apply; the test is the transferor's dominant intent under Duberstein. On timing, the court moved the income to 1966, the year of actual receipt, rather than 1965. The original text is unchanged; this section is a newly added recheck summary.
+
+Disclaimer: personal study notes, not tax advice.
+
+### Español (traducción inicial · 初译待校)
+Resumen de revisión en seis idiomas de esta pieza: Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974) — bajo un acuerdo escrito de 1947, un abogado sirvió a su clienta de por vida sin facturar, y el testamento de ella le pagó 15.845 dólares en efectivo más 750 acciones de Schering (valoradas en 46.945,31 dólares a su muerte). El Segundo Circuito sostuvo que el testamento era solo el canal de pago: la transferencia era remuneración diferida por servicios, incluible según la sección 61(a)(1), y la exclusión de legados de la 102(a) no aplicaba; la vara es la intención dominante del transferente según Duberstein. En cuanto al momento, el tribunal trasladó el ingreso a 1966, el año de recepción efectiva, y no a 1965. El texto original no se modificó; esta sección es un resumen de revisión nuevo. (初译待校)
+
+Descargo: notas personales de estudio, no asesoría fiscal. (初译待校)
+
+### 한국어 (초역, 교정 대기)
+본 글의 6개 언어 핵심 복핵 요약: Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974) — 1947년 서면 합의에 따라 변호사가 청구 없이 평생 고객에게 법률 서비스를 제공했고, 고객의 유언으로 현금 15,845달러와 Schering 주식 750주(사망일 시가 46,945.31달러)를 받았습니다. 제2순회법원은 유언은 지급 통로일 뿐이며 이 이전은 서비스에 대한 이연 보수로서 제61(a)(1)조에 따라 총소득에 포함되고 제102(a)조의 유증 제외는 적용되지 않는다고 판시했습니다. 판단 기준은 Duberstein 판결의 양도인 주도 의도입니다. 시기 면에서는 소득 귀속 연도를 1965년이 아닌 실제 수령 연도인 1966년으로 바꿨습니다. 원문은 한 글자도 바꾸지 않았고, 본 단락은 새로 추가한 복핵 요약입니다. (초역, 교정 대기)
+
+면책: 개인 학습 노트이며 세무 자문이 아닙니다.
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+Tóm tắt đối chiếu sáu ngôn ngữ của bài này: Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974) — theo thỏa thuận bằng văn bản năm 1947, một luật sư phục vụ khách hàng cả đời mà không xuất hóa đơn, và di chúc của bà trả ông 15.845 đô la tiền mặt cộng 750 cổ phiếu Schering (trị giá 46.945,31 đô la khi bà qua đời). Tòa Phúc thẩm Khu vực 2 phán rằng di chúc chỉ là kênh thanh toán: khoản chuyển này là thù lao hoãn lại cho dịch vụ, phải tính vào tổng thu nhập theo Điều 61(a)(1), và loại trừ di tặng Điều 102(a) không áp dụng; thước đo là ý định chủ đạo của người chuyển theo án lệ Duberstein. Về thời điểm, tòa chuyển thu nhập sang năm 1966, năm thực nhận, thay vì 1965. Nguyên văn không đổi một chữ; đoạn này là tóm tắt đối chiếu mới thêm. (Bản dịch sơ bộ, chờ hiệu đính)
+
+Tuyên bố: ghi chép học tập cá nhân, không phải tư vấn thuế.
+
+### हिन्दी (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+इस लेख का छह-भाषा मूल सार पुनरीक्षण: Wolder v. Commissioner, 493 F.2d 608 (2d Cir. 1974) — 1947 के लिखित करार के तहत एक वकील ने बिना बिल किए जीवनभर मुवक्किल की सेवा की, और उसकी वसीयत ने उसे $15,845 नकद और Schering के 750 शेयर (मृत्यु पर मूल्य $46,945.31) दिए। द्वितीय सर्किट ने कहा वसीयत केवल भुगतान का माध्यम थी: यह हस्तांतरण सेवाओं का स्थगित पारिश्रमिक था, धारा 61(a)(1) के तहत कुल आय में शामिल, और धारा 102(a) का वसीयत-बहिष्कार लागू नहीं; कसौटी Duberstein के तहत हस्तांतरणकर्ता का प्रमुख आशय है। समय की दृष्टि से न्यायालय ने आय को 1965 के बजाय वास्तविक प्राप्ति वर्ष 1966 में रखा। मूल पाठ अपरिवर्तित है; यह खंड नया जोड़ा गया पुनरीक्षण सार है। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)
+
+अस्वीकरण: व्यक्तिगत अध्ययन नोट, कर सलाह नहीं।
