@@ -109,3 +109,36 @@ Tại Tòa Thuế, cha mẹ chỉ tấn công định giá của chuyên gia ph�
 **来源与依据**：Cavallaro v. Commissioner, 842 F.3d 16 (1st Cir. 2016)（Howard 首席法官；维持技术归属认定、就估值举证责任撤销并发回）；Cavallaro v. Commissioner, T.C. Memo. 2014-189（原审：赠与 14,538,300 与 15,131,700 美元、合计 29,670,000 美元，税额 7,652,980 与 8,009,020 美元，罚则不成立）；Cavallaro v. Commissioner, T.C. Memo. 2019-144（发回后重审：第 88.3 百分位重算、赠与总额减少 6,879,640 美元至 22,790,360 美元）；Journal of Accountancy 2015 年 2 月与 2020 年 2 月两篇 Tax Matters 梳理；IRS 原核定口径（Camelot 价值为零、每人赠与 23,085,000 美元）见第一巡回判决背景部分。案名、年份、法院与金额以判决原文为准。
 
 *个人学习笔记，不构成税务建议。*
+
+
+---
+
+## 补译增量（2026-12-15 05:55轮）
+
+### 中文
+
+核心摘要：Cavallaro v. Commissioner, 842 F.3d 16 (1st Cir. 2016)。父母的 Knight 公司造机器、儿子们的 Camelot 公司卖机器，两家 1994 年合并时按「核心技术 CAM/ALOT 归儿子公司」的前提估值 70,000,000 至 75,000,000 美元；法院认定技术其实一直归父母公司，前提一塌，合并对价的失衡部分就被定性为父母向儿子的赠与。本案教两件事：家族合并先定资产归属、再谈估值；估值争点上，举证责任的分配往往先于数字本身决定胜负。
+
+### English
+
+Core summary: Cavallaro v. Commissioner, 842 F.3d 16 (1st Cir. 2016). The parents' company, Knight, built the machines and the sons' company, Camelot, sold them; when the two merged in 1994, the merged company was valued at $70,000,000 to $75,000,000 on the premise that the core CAM/ALOT technology belonged to the sons' company. The court found the technology had in fact always belonged to the parents' company; once that premise collapsed, the imbalanced share of the merger consideration was treated as a gift from the parents to the sons. Two lessons: in a family merger, settle asset ownership before valuation; and on valuation disputes, how the burden of proof is allocated often decides the case before the numbers do.
+
+Disclaimer: personal study notes, not tax advice.
+
+### Español (初译待校)
+
+Resumen esencial: Cavallaro v. Commissioner, 842 F.3d 16 (1st Cir. 2016). La empresa de los padres, Knight, fabricaba las máquinas y la de los hijos, Camelot, las vendía; al fusionarse en 1994, la empresa combinada se valoró entre 70.000.000 y 75.000.000 de dólares bajo la premisa de que la tecnología central CAM/ALOT era de la empresa de los hijos. El tribunal concluyó que la tecnología siempre había sido de la empresa de los padres; caida la premisa, la parte desequilibrada de la contraprestación de la fusión se trató como donación de los padres a los hijos. Dos lecciones: en una fusión familiar, primero se fija la titularidad de los activos y luego la valoración; y en las disputas de valoración, la distribución de la carga de la prueba suele decidir el caso antes que las cifras. (初译待校)
+
+### 한국어 (初译待校)
+
+핵심 요약: Cavallaro v. Commissioner, 842 F.3d 16 (1st Cir. 2016). 부모의 회사 Knight가 기계를 만들고 아들들의 회사 Camelot가 기계를 팔았으며, 1994년 두 회사가 합병할 때 핵심 기술 CAM/ALOT가 아들들 회사 소유라는 전제로 합병 회사를 70,000,000~75,000,000달러로 평가했습니다. 법원은 기술이 사실은 줄곧 부모 회사 소유였다고 보았고, 전제가 무너지자 합병 대가의 불균형 부분은 부모가 아들들에게 한 증여로 취급됐습니다. 교훈 두 가지: 가족 합병에서는 자산 귀속을 먼저 정하고 그다음 평가를 논할 것, 평가 분쟁에서는 입증책임의 배분이 숫자보다 먼저 승패를 가르는 경우가 많다는 것입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Tóm tắt cốt lõi: Cavallaro v. Commissioner, 842 F.3d 16 (1st Cir. 2016). Công ty Knight của cha mẹ sản xuất máy và công ty Camelot của các con trai bán máy; khi hai công ty sáp nhập năm 1994, công ty hợp nhất được định giá 70.000.000 đến 75.000.000 đô la trên tiền đề rằng công nghệ cốt lõi CAM/ALOT thuộc công ty của các con trai. Tòa kết luận công nghệ thực ra luôn thuộc công ty của cha mẹ; tiền đề sụp đổ, phần đối giá sáp nhập bị lệch liền bị coi là khoản tặng cho của cha mẹ dành cho các con trai. Hai bài học: trong sáp nhập gia đình, hãy chốt quyền sở hữu tài sản trước khi bàn định giá; và trong tranh chấp định giá, cách phân bổ nghĩa vụ chứng minh thường quyết định vụ việc trước cả các con số. (Bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी (初译待校)
+
+मूल सारांश: Cavallaro v. Commissioner, 842 F.3d 16 (1st Cir. 2016)। माता-पिता की कंपनी Knight मशीनें बनाती थी और पुत्रों की कंपनी Camelot उन्हें बेचती थी; 1994 में विलय के समय संयुक्त कंपनी का मूल्यांकन $70,000,000 से $75,000,000 इस आधार पर हुआ कि मूल प्रौद्योगिकी CAM/ALOT पुत्रों की कंपनी की है। न्यायालय ने पाया कि प्रौद्योगिकी वास्तव में हमेशा माता-पिता की कंपनी की थी; आधार गिरते ही विलय-प्रतिफल का असंतुलित भाग माता-पिता की ओर से पुत्रों को दान माना गया। दो सीख: पारिवारिक विलय में पहले संपत्ति का स्वामित्व तय करें, फिर मूल्यांकन; और मूल्यांकन विवादों में प्रमाण-भार का बँटवारा अक्सर अंकों से पहले ही मामले का फ़ैसला कर देता है। (प्रारंभिक अनुवाद, संशोधन लंबित)
+
+声明：本文为个人学习笔记，不构成税务建议。
