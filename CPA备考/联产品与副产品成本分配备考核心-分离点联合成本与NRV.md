@@ -123,3 +123,24 @@ Chi tiết bổ sung (đối chiếu bản chính tiếng Trung): việc chọn 
 
 ---
 *个人学习笔记，不构成税务建议。*
+
+
+## 补译增量（2026-12-15 20:55轮）
+
+### 中文核心摘要
+第一刀先切时间：分离点之前共同发生、无法追溯到单个产品的成本是联合成本，进池等待分配；分离点之后只为某产品发生的成本是个别成本，直接归属。GAAP 不规定唯一分法（实物量法、市场价值法、NRV 法等），要求只有系统、前后一贯并大致反映受益程度，口径与 ASC 330 的成本累积一致。最大的陷阱：分配是为计量存货与销货成本，不是算单品「真实利润」——停产决策只看个别成本与可避免成本，不得用分摊后的联合成本拍板。
+
+### English
+Cut first on timing: costs incurred jointly before the split-off point, untraceable to any single product, are joint costs pooled for allocation; costs incurred after split-off for one product are separable costs assigned directly. GAAP prescribes no single method (physical units, sales value, NRV, and others) — allocation must be systematic, consistent, and roughly reflect benefits received, in line with ASC 330 cost accumulation. The classic trap: allocation measures inventory and cost of sales, not a product's "true profit" — drop-or-keep decisions turn on separable and avoidable costs, never on allocated joint costs.
+
+### Español（初译待校）
+El primer corte es temporal: los costos conjuntos incurridos antes del punto de separación, no atribuibles a un solo producto, son costos conjuntos que se reparten; los posteriores, dedicados a un producto, son costos separables de asignación directa. GAAP no impone un método único (unidades físicas, valor de venta, NRV): exige sistematicidad, consistencia y reflejo aproximado del beneficio, en línea con ASC 330. La trampa clásica: el reparto mide inventarios y costo de ventas, no la «rentabilidad real» de cada producto; decidir abandonar un producto depende de costos separables y evitables, nunca del costo conjunto repartido.
+
+### 한국어（初译待校）
+첫 번째 칼은 시간입니다. 분리점 이전에 공동으로 발생해 개별 제품으로 추적할 수 없는 비용은 연합원가로 풀에 넣어 배분하고, 분리점 이후 특정 제품만을 위해 발생한 비용은 개별원가로 직접 귀속시킵니다. GAAP는 단일 방법을 정하지 않으며(실물량법, 시장가치법, NRV법 등), 체계성·일관성과 수혜 정도의 대략적 반영을 요구하는데 이는 ASC 330의 원가 누적과 같은 방향입니다. 대표적 함정: 배분은 재고와 매출원가 측정을 위한 것이지 제품별 '진짜 이익'을 재는 것이 아니므로, 생산 중단 결정은 배분된 연합원가가 아니라 개별원가와 회피가능원가로 판단해야 합니다.
+
+### Tiếng Việt（初译待校）
+Nhát cắt đầu tiên là thời gian: chi phí phát sinh chung trước điểm tách, không truy được về một sản phẩm, là chi phí liên hợp đưa vào bể để phân bổ; chi phí sau điểm tách dành riêng cho một sản phẩm là chi phí tách biệt, gán trực tiếp. GAAP không quy định một phương pháp duy nhất (theo sản lượng, giá trị bán, NRV...) — chỉ yêu cầu có hệ thống, nhất quán và phản ánh xấp xỉ mức hưởng lợi, phù hợp với tích lũy chi phí theo ASC 330. Bẫy kinh điển: phân bổ nhằm đo hàng tồn kho và giá vốn, không phải «lãi thật» của từng sản phẩm; quyết định ngừng sản xuất chỉ dựa trên chi phí tách biệt và chi phí tránh được.
+
+### हिन्दी（初译待校）
+पहला विभाजन समय का है: पृथक्करण-बिंदु से पहले संयुक्त रूप से लगी, किसी एक उत्पाद से न जोड़ी जा सकने वाली लागत संयुक्त लागत है जो आवंटन हेतु पूल में जाती है; बिंदु के बाद किसी एक उत्पाद हेतु लगी लागत पृथक्करणीय लागत है, सीधे उसी को दी जाती है। GAAP कोई एकल विधि नहीं थोपता (भौतिक इकाई, विक्रय मूल्य, NRV आदि) — व्यवस्थितता, सुसंगति व लाभ का अनुमानित प्रतिबिंब चाहिए, ASC 330 लागत-संचय के अनुरूप। प्रसिद्ध भ्रम: आवंटन माल-सूची व बिक्री-लागत मापने हेतु है, उत्पाद का «वास्तविक लाभ» नहीं; उत्पादन बंद करने का निर्णय पृथक्करणीय व परिहार्य लागतों से होता है, आवंटित संयुक्त लागत से नहीं।
