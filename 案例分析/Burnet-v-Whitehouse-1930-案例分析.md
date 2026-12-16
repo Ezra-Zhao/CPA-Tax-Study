@@ -63,3 +63,24 @@ Vụ án phải được đọc đối chiếu với Irwin v. Gavit, 268 U.S. 16
 声明：个人学习笔记，不构成税务建议。
 
 来源：Burnet v. Whitehouse, 283 U.S. 148 (1930)（美国最高法院）；Irwin v. Gavit, 268 U.S. 161 (1925)；26 U.S.C. § 102（赠与、遗赠与继承的收入排除）。
+
+
+## 补译增量（2026-12-16 07:55轮）
+
+### 中文
+核心摘要：Burnet v. Whitehouse, 283 U.S. 148 (1930)：遗嘱指示从遗产中按年向受益人支付固定金额，国税局长主张是应税年金，受益人主张是 §102 排除的遗赠。最高法院站在受益人一边：争点不在金额而在定性——遗嘱真实意图若是把遗产本身分期交付，逐年支付仍是遗赠而免税；只有当支付只是分享遗产收益时，才像年金或收益分配。本案是「按年付的遗赠仍免税」这条线的源头坐标，与后来 §102/§1014 一带的分期遗赠分析衔接。
+
+### English
+Core summary: Burnet v. Whitehouse, 283 U.S. 148 (1930): a will directed fixed annual payments to a beneficiary out of the estate; the Commissioner called them a taxable annuity, the beneficiary called them a bequest excluded under section 102. The Supreme Court sided with the beneficiary: the question is character, not amount — where the will's true intent is to hand over the estate itself in installments, yearly payments remain an exempt bequest; only payments that merely share the estate's earnings resemble an annuity or an income distribution. The case is the source coordinate for the rule that an installment-paid bequest is still exempt, connecting to later installment-bequest analysis around sections 102 and 1014.
+
+### Español（初译待校）
+Resumen central: Burnet v. Whitehouse, 283 U.S. 148 (1930): el testamento ordenaba pagos anuales fijos al beneficiario con cargo al caudal hereditario; el Comisionado los calificó de anualidad gravable y el beneficiario, de legado excluido por el § 102. La Corte Suprema dio la razón al beneficiario: la cuestión es de calificación, no de monto —si la verdadera intención del testamento es entregar el propio caudal en cuotas, los pagos anuales siguen siendo un legado exento; solo los pagos que se limitan a repartir los rendimientos del caudal se parecen a una anualidad o a una distribución de rentas. El caso es la coordenada de origen de la regla de que un legado pagado a plazos sigue exento, y enlaza con el análisis posterior de legados a plazos en torno a los §§ 102 y 1014. (初译待校)
+
+### 한국어（初译待校）
+핵심 요약: Burnet v. Whitehouse, 283 U.S. 148 (1930): 유언은 유산에서 수혜자에게 매년 고정액을 지급하라고 지시했고, 국세청장은 이를 과세 대상 연금이라고, 수혜자는 §102에 따라 제외되는 유증이라고 주장했습니다. 연방대법원은 수혜자의 손을 들어 주었습니다. 쟁점은 금액이 아니라 성격입니다. 유언의 진정한 의도가 유산 자체를 분할해 넘기는 것이라면 연 지급액은 여전히 면세 유증이고, 유산의 수익을 나누는 것에 불과할 때만 연금이나 수익 분배와 비슷해집니다. 이 판결은 '분할 지급되는 유증도 여전히 면세'라는 규칙의 출발 좌표이며, 이후 §102와 §1014 주변의 분할 유증 분석과 이어집니다. (초역, 교정 대기)
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Burnet v. Whitehouse, 283 U.S. 148 (1930): di chúc chỉ thị trả một khoản cố định hằng năm cho người thụ hưởng từ di sản; Ủy viên thuế gọi đó là niên kim chịu thuế, người thụ hưởng gọi đó là di tặng được loại trừ theo Điều 102. Tòa án Tối cao đứng về phía người thụ hưởng: vấn đề là tính chất, không phải số tiền — nếu ý định thật của di chúc là trao chính di sản theo từng đợt, các khoản trả hằng năm vẫn là di tặng được miễn thuế; chỉ khi khoản trả chỉ đơn thuần chia sẻ lợi tức của di sản thì mới giống niên kim hay phân phối thu nhập. Vụ án là tọa độ nguồn của quy tắc «di tặng trả theo đợt vẫn được miễn thuế», nối với phân tích di tặng trả góp sau này quanh Điều 102 và 1014. (bản dịch sơ bộ, chờ hiệu đính)
+
+### हिन्दी（初译待校）
+मुख्य सार: Burnet v. Whitehouse, 283 U.S. 148 (1930): वसीयत ने संपदा से लाभार्थी को निश्चित वार्षिक भुगतान का निर्देश दिया; आयुक्त ने उसे करयोग्य वार्षिकी कहा, लाभार्थी ने धारा 102 के तहत अपवर्जित वसीयत-दान कहा। सर्वोच्च न्यायालय ने लाभार्थी का पक्ष लिया: प्रश्न राशि का नहीं, स्वरूप का है — यदि वसीयत का वास्तविक आशय स्वयं संपदा को किस्तों में सौंपना है, तो वार्षिक भुगतान अब भी छूट-प्राप्त वसीयत-दान है; केवल वे भुगतान जो संपदा की आय मात्र बाँटते हैं, वार्षिकी या आय-वितरण जैसे लगते हैं। यह मामला «किस्तों में चुकाया गया वसीयत-दान भी छूट-प्राप्त है» नियम का स्रोत-निर्देशांक है, और धारा 102 व 1014 के आसपास के बाद के किस्त-वसीयत विश्लेषण से जुड़ता है। (प्रारंभिक अनुवाद, समीक्षा प्रतीक्षित)
