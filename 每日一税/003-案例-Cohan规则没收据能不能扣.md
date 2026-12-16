@@ -97,3 +97,28 @@ Vụ án này thường được kể lại thành «không cần biên lai vẫ
 ---
 
 本条只作信息分享，不构成税务建议；具体事务请咨询持牌 CPA 或税务律师。西班牙语为学习译稿、韩语、越南语、印地语为初译待校（pending native review）。
+
+
+---
+
+## 补译增量（2026-12-15 22:55轮）
+
+> 复核标注：本篇原文经复核为内嵌式六语排版、六语已在位（中文主文＋English＋Español＋한국어＋Tiếng Việt＋हिन्दी），本节为六语对照核心摘要的增量复核，不改动原文任何一行。
+
+### 中文
+核心摘要：Cohan v. Commissioner, 39 F.2d 540 (2d Cir. 1930)，Learned Hand 法官执笔。百老汇制作人 Cohan 申报约 55,000 美元差旅招待费却无系统票据，税务上诉委员会全额否认；第二巡回法院认为，既然支出真实发生已被认定，只因金额算不准就全额否认自相矛盾——法院应作尽可能接近的估算，且可对造成不精确的纳税人从重（往少）估算，案件发回重估。边界：估算须先有旁证证明支出真实且属经营用途；1962 年后 IRC 第 274 条对差旅招待等支出设严格凭证要求、排除本规则适用，凭证因不可控原因灭失时才可凭合理重建估算；本可补开凭证而不补的，法院拒绝估算。
+
+### English
+Core summary: Cohan v. Commissioner, 39 F.2d 540 (2d Cir. 1930), opinion by Judge Learned Hand. Broadway producer Cohan claimed roughly $55,000 of travel and entertainment expenses without systematic receipts and the Board of Tax Appeals disallowed everything; the Second Circuit held that once the spending itself was found real, denying all of it merely because the amount could not be proved exactly was self-contradictory — the court should make as close an approximation as it can, bearing heavily against the taxpayer whose poor records created the uncertainty, and the case was remanded for estimation. Limits: corroborating evidence of real, business-purpose spending must come first; since 1962, IRC section 274 imposes strict substantiation on travel and entertainment-type expenses and takes them outside the rule, with reasonable reconstruction allowed only where records were lost beyond the taxpayer's control; where receipts could have been re-obtained and were not, courts refuse to estimate.
+
+### Español（初译待校）
+Resumen central: Cohan v. Commissioner, 39 F.2d 540 (2d Cir. 1930), opinión del juez Learned Hand. El productor de Broadway Cohan declaró unos 55.000 dólares de gastos de viaje y representación sin recibos sistemáticos y la Junta de Apelaciones Fiscales lo denegó todo; el Segundo Circuito sostuvo que, una vez reconocido que el gasto fue real, denegarlo todo solo porque el monto exacto no podía probarse era contradictorio: el tribunal debe aproximar lo máximo posible, cargando la incertidumbre contra el contribuyente cuyos malos registros la crearon, y el caso volvió para su estimación. Límites: primero debe haber evidencia corroborante de gasto real con fin comercial; desde 1962, el artículo 274 impone comprobación estricta a viajes y representación y los saca de la regla, con reconstrucción razonable solo si los registros se perdieron por causas ajenas; si los comprobantes podían reponerse y no se hizo, el tribunal se niega a estimar.
+
+### 한국어（初译待校）
+핵심 요약: Cohan v. Commissioner, 39 F.2d 540 (2d Cir. 1930), Learned Hand 판사 의견. 브로드웨이 제작자 Cohan은 체계적 영수증 없이 약 55,000달러의 출장·접대비 공제를 신청했고 조세불복위원회는 전액 부인했습니다. 제2연방항소법원은 지출 자체가 실제로 있었다고 인정된 이상 금액을 정확히 증명할 수 없다는 이유만으로 전액 부인하는 것은 모순이며, 법원은 가능한 한 가까운 추정을 하되 기록 부실로 불확실성을 만든 납세자에게 불리하게 추정할 수 있다고 보고 추정을 위해 환송했습니다. 경계: 먼저 지출이 실제였고 사업 목적이었다는 방증이 있어야 합니다. 1962년 이후 IRC 제274조는 출장·접대 등 지출에 엄격한 증빙을 요구해 본 규칙의 적용을 배제하며, 기록이 통제 밖의 사유로 멸실된 경우에만 합리적 재구성에 의한 추정이 가능합니다. 보완 발급이 가능한데 하지 않은 경우 법원은 추정을 거부합니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi: Cohan v. Commissioner, 39 F.2d 540 (2d Cir. 1930), do thẩm phán Learned Hand chấp bút. Nhà sản xuất Broadway Cohan khai khoảng 55.000 đô la chi phí đi lại và chiêu đãi mà không có chứng từ hệ thống, Hội đồng Phúc thẩm Thuế bác bỏ toàn bộ; Tòa Phúc thẩm Khu vực 2 cho rằng một khi việc chi tiêu đã được xác nhận là có thật, việc bác bỏ tất cả chỉ vì không chứng minh được số tiền chính xác là tự mâu thuẫn — tòa phải ước tính gần nhất có thể, và có thể ước tính theo hướng bất lợi cho người nộp thuế mà hồ sơ cẩu thả của họ đã tạo ra sự không chắc chắn; vụ án được gửi lại để ước tính. Giới hạn: phải có bằng chứng phụ chứng minh chi tiêu có thật và vì mục đích kinh doanh trước; từ năm 1962, §274 IRC áp yêu cầu chứng từ nghiêm ngặt cho chi phí đi lại, chiêu đãi và loại chúng khỏi quy tắc này, chỉ cho ước tính bằng tái dựng hợp lý khi hồ sơ bị mất vì lý do ngoài tầm kiểm soát; nếu chứng từ có thể xin cấp lại mà không xin, tòa từ chối ước tính.
+
+### हिन्दी（初译待校）
+मुख्य सारांश: Cohan v. Commissioner, 39 F.2d 540 (2d Cir. 1930), न्यायाधीश Learned Hand की राय। ब्रॉडवे निर्माता Cohan ने बिना व्यवस्थित रसीदों के लगभग $55,000 यात्रा व मनोरंजन ख़र्चों की कटौती माँगी और Board of Tax Appeals ने सब अस्वीकार कर दिया; द्वितीय सर्किट ने कहा कि जब ख़र्च का होना ही माना जा चुका हो, तो केवल सटीक राशि सिद्ध न होने पर सब अस्वीकार करना आत्म-विरोधी है — न्यायालय यथासंभव निकटतम अनुमान लगाए, और अनिश्चितता का भार उसी करदाता पर डाले जिसके ख़राब रिकॉर्ड ने वह अनिश्चितता बनाई; मामला अनुमान हेतु वापस भेजा गया। सीमाएँ: पहले सहायक प्रमाण चाहिए कि ख़र्च वास्तविक व व्यावसायिक उद्देश्य का था; 1962 के बाद IRC §274 यात्रा व मनोरंजन-जैसे ख़र्चों पर कड़ा प्रमाणीकरण लगाकर उन्हें इस नियम से बाहर करता है, और उचित पुनर्निर्माण द्वारा अनुमान केवल तब मिलता है जब रिकॉर्ड नियंत्रण से बाहर के कारण नष्ट हुए हों; जहाँ रसीदें दोबारा मिल सकती थीं और नहीं ली गईं, वहाँ न्यायालय अनुमान से इनकार करता है।
