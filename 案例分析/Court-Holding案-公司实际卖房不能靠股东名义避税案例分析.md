@@ -81,3 +81,31 @@ Chi tiết bổ sung (đối chiếu bản chính tiếng Trung): cơ cấu cổ
 पूरक विवरण (चीनी मूल पाठ से मिलान): शेयर संरचना थी Minnie Miller के 48 शेयर और पति Louis Miller के 2 शेयर, कुल 50 शेयर, और एकमात्र संपत्ति का नाम Mayfield Court Apartments था। कंपनी को पहले दी गई बयाना राशि बाद में दंपति के नाम वाले अनुबंध के मूल्य में ही समायोजित कर दी गई। प्रक्रिया का क्रम भी नहीं छोड़ना चाहिए — कर न्यायालय (2 T.C. 531) ने आयुक्त का साथ दिया, पर यह कहकर धोखाधड़ी जुर्माना ख़ारिज कर दिया कि करदाता ने तथ्य नहीं छिपाए थे; पाँचवें सर्किट (143 F.2d 823) ने इसे उलटकर विक्रेता शेयरधारकों को माना; सर्वोच्च न्यायालय ने पाँचवें सर्किट को फिर उलटकर कर न्यायालय का निष्कर्ष बहाल किया। कंपनी के इस तर्क पर कि 'लिखित अनुबंध कभी हुआ ही नहीं, इसलिए मौखिक बिक्री समझौता राज्य कानून में लागू नहीं हो सकता', न्यायालय ने उत्तर दिया कि रूप की एक कड़ी की कमी इस निष्कर्ष को नहीं बदलती कि बिक्री सारतः कंपनी द्वारा की गई थी। Cumberland से तुलना की तालिका में शेयरधारक की स्थिति वाली पंक्ति निर्णायक है — Court Holding के शेयरधारक पहले से तय शर्तों पर हस्ताक्षर करने वाले मात्र माध्यम (conduit) थे, जबकि Cumberland के शेयरधारक परिसमापन के बाद स्वयं संपत्ति का निपटान करने वाले स्वतंत्र स्वामी थे। दोनों मामलों में निचली अदालत के तथ्य-निष्कर्षों का सम्मान हुआ, इसलिए इस प्रकार के प्रश्नों का फ़ैसला अमूर्त सिद्धांत से नहीं, तथ्य-कथा से होता है — किसने बातचीत की, कब की, और शर्तें कब पक्की हुईं।
 
 *व्यक्तिगत अध्ययन नोट्स; कर, वित्तीय या कानूनी सलाह नहीं। प्रारंभिक अनुवाद, समीक्षा लंबित।*
+
+## 补译增量（2026-12-16 14:55轮）
+
+> 选取理由与实查标注：本轮在案例分析与 CPA备考两板块以 `grep -L` 实查，正文缺 हिन्दी 的旧文为 0 篇（两板块原文均已含 हिन्दी 小节）；本篇与《Complete Auto 案》篇同为早期判例篇、且均无往轮「补译增量」标记，故按仓内先例选此 2 篇作复核摘要补记。本段只作六语核心摘要复核，原文一字未改。
+
+### 中文核心摘要
+
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945)：公司已与买方谈妥出售其唯一资产公寓楼的主要条款，签约前夜却先清算、把楼分配给两名股东夫妇，再由股东出面完成同一笔交易。最高法院认定卖方是公司：课税看交易的实质（substance），不能靠在最后一步把产权过给股东这层导管（conduit）把公司层面的利得洗成股东利得。对照 Cumberland Public Service（1950）：那里清算与股东出售是真实的、条款未在清算前锁定，卖方认定为股东——分界就在谁谈判、条款何时锁定。
+
+### English
+
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): the corporation had negotiated the main terms for selling its sole asset, an apartment building, then — on the eve of signing — liquidated, distributed the building to its two shareholders (a married couple), and had them complete the same sale. The Supreme Court held the corporation was the seller: the incidence of taxation depends on the substance of the transaction, and routing title through shareholders as a conduit at the last step does not convert corporate gain into shareholder gain. Contrast United States v. Cumberland Public Service Co. (1950), where the liquidation and the shareholders' sale were genuine and the terms had not been locked before liquidation, so the shareholders were the sellers — the line is who negotiated, and when the terms were fixed.
+
+### Español (初译待校)
+
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): la sociedad ya había negociado las condiciones principales de venta de su único activo, un edificio de apartamentos, y en vísperas de la firma se liquidó, distribuyó el edificio a sus dos accionistas (un matrimonio) y dejó que ellos cerraran la misma operación. El Tribunal Supremo declaró vendedora a la sociedad: la incidencia del impuesto depende de la sustancia (substance) de la transacción, y pasar el título por los accionistas como conducto (conduit) en el último paso no convierte la ganancia social en ganancia de los accionistas. Contraste con Cumberland Public Service (1950), donde la liquidación y la venta de los accionistas fueron genuinas y las condiciones no se habían cerrado antes de liquidar, por lo que los vendedores fueron los accionistas: la línea está en quién negoció y cuándo se fijaron las condiciones. (初译待校)
+
+### 한국어 (初译待校)
+
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): 회사는 유일한 자산인 아파트 건물의 매각 주요 조건을 이미 협상해 둔 상태에서, 서명 직전 청산하고 건물을 주주 부부에게 분배한 뒤 그들이 같은 거래를 완성하게 했습니다. 연방대법원은 매도자를 회사로 보았습니다. 과세는 거래의 실질(substance)에 따르며, 마지막 단계에서 소유권을 주주라는 도관(conduit)으로 통과시키는 것만으로 회사의 이익을 주주의 이익으로 바꿀 수 없습니다. 대조 사례는 Cumberland Public Service(1950)로, 그곳에서는 청산과 주주의 매각이 진실했고 조건이 청산 전에 확정되지 않아 매도자가 주주로 인정되었습니다. 경계는 누가 협상했고 조건이 언제 확정되었는가입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): công ty đã đàm phán xong các điều khoản chính để bán tài sản duy nhất của mình là một tòa chung cư, rồi ngay trước ngày ký lại thanh lý, phân phối tòa nhà cho hai cổ đông là vợ chồng, và để họ hoàn tất cùng giao dịch đó. Tòa Tối cao xác định người bán là công ty: việc đánh thuế dựa trên bản chất (substance) của giao dịch, và việc đưa quyền sở hữu qua cổ đông như một ống dẫn (conduit) ở bước cuối không biến lãi của công ty thành lãi của cổ đông. Đối chiếu Cumberland Public Service (1950), nơi thanh lý và việc cổ đông bán là thật và điều khoản chưa bị khóa trước thanh lý, nên người bán là cổ đông — ranh giới nằm ở ai đàm phán và điều khoản bị khóa khi nào. (初译待校)
+
+### हिन्दी (初译待校)
+
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): कंपनी अपनी एकमात्र संपत्ति, एक अपार्टमेंट इमारत, की बिक्री की मुख्य शर्तें पहले ही तय कर चुकी थी, फिर हस्ताक्षर की पूर्व संध्या पर उसने परिसमापन किया, इमारत अपने दो शेयरधारकों (पति-पत्नी) को बाँट दी और उन्हीं से वही सौदा पूरा कराया। सर्वोच्च न्यायालय ने विक्रेता कंपनी को माना: कर का भार लेन-देन के सार (substance) पर निर्भर करता है, और अंतिम चरण में स्वामित्व को शेयरधारकों रूपी नली (conduit) से गुजार देने से कंपनी का लाभ शेयरधारकों का लाभ नहीं बन जाता। तुलना Cumberland Public Service (1950) से कीजिए, जहाँ परिसमापन और शेयरधारकों की बिक्री वास्तविक थी और शर्तें परिसमापन से पहले पक्की नहीं हुई थीं, इसलिए विक्रेता शेयरधारक माने गए — सीमा-रेखा यही है कि बातचीत किसने की और शर्तें कब पक्की हुईं। (初译待校)

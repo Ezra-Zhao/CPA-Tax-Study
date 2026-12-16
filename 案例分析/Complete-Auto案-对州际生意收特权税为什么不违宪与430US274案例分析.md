@@ -111,3 +111,31 @@ Cách bốn tiêu chí sống đến hôm nay cần một phân biệt: South Da
 ### हिन्दी (初译待校)
 
 चारों मानदंड आज किस रूप में जीवित हैं, इसमें एक भेद ज़रूरी है: South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018) ने भौतिक उपस्थिति (physical presence) की वह सख़्त व्याख्या हटा दी जो Quill ने पहले मानदंड (संबंध) से जोड़ी थी, लेकिन Complete Auto ढाँचे को स्वयं बरक़रार रखा और लागू किया — इसलिए आज के विवाद आम तौर पर हर मानदंड के पैमाने पर होते हैं (कितना संबंध वास्तविक है, विभाजन सूत्र आंतरिक व बाह्य रूप से संगत है या नहीं, दरें व छूट राज्य-भीतर के कर्ताओं का पक्ष लेती हैं या नहीं), न कि इस पर कि ढाँचा खड़ा है या नहीं। कार्य-क्रम इसलिए तय है: पहले ढाँचा, फिर चारों मानदंड एक-एक करके, अंत में विशिष्ट राज्य विधि। California भी उसी ढाँचे पर चलता है: उसका franchise tax राज्य में व्यवसाय करने (doing business, Revenue and Taxation Code धारा 23101, जिसमें बिक्री जैसे कारकों से जुड़ी सक्रिय-व्यवसाय परीक्षा शामिल है और सीमाएँ FTB हर वर्ष प्रकाशित व समायोजित करता है) पर लगता है, अधिकांश निगमों के लिए विभाजन एकल बिक्री कारक (single sales factor, धारा 25128 की पंक्ति) से होता है, और सेवा-आय का स्रोत बाज़ार-आधारित (market-based sourcing, धारा 25136) है; राज्य के भीतर और बाहर एक ही विभाजन व एक ही दरें लागू होती हैं, जो ठीक दूसरे व तीसरे मानदंड की माँग है। विवरण वर्तमान FTB मार्गदर्शन के अनुसार (राज्य परत स्तर B; निर्णय स्तर A)। *व्यक्तिगत अध्ययन नोट है, कर सलाह नहीं। (प्रारंभिक अनुवाद, समीक्षा लंबित)*
+
+## 补译增量（2026-12-16 14:55轮）
+
+> 选取理由与实查标注：本轮在案例分析与 CPA备考两板块以 `grep -L` 实查，正文缺 हिन्दी 的旧文为 0 篇（两板块原文均已含 हिन्दी 小节）；本篇与《Court Holding 案》篇同为早期判例篇、且均无往轮「补译增量」标记，故按仓内先例选此 2 篇作复核摘要补记。本段只作六语核心摘要复核，原文一字未改。
+
+### 中文核心摘要
+
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977)：密西西比州对州际运输活动征收特权税（privilege tax），最高法院维持征税并立下州税合宪四要件——(1) 与本州有实质联结（substantial nexus）；(2) 公平分摊（fairly apportioned）；(3) 不歧视州际商业；(4) 与州提供的服务公平相关。四要件沿用至今，Wayfair（2018）只是去掉第一要件上 Quill 附加的实体存在硬尺，框架本身未动。
+
+### English
+
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): the Supreme Court upheld Mississippi's privilege tax on interstate transportation and laid down the four-part test for state taxes — (1) substantial nexus with the taxing state, (2) fair apportionment, (3) no discrimination against interstate commerce, and (4) fairly related to services the state provides. The framework still governs; Wayfair (2018) only removed the physical-presence gloss Quill had added to the first prong.
+
+### Español (初译待校)
+
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): el Tribunal Supremo mantuvo el impuesto de privilegio de Misisipi sobre el transporte interestatal y fijó la prueba de cuatro criterios para los impuestos estatales — (1) nexo sustancial con el estado, (2) prorrateo justo, (3) no discriminación contra el comercio interestatal y (4) relación justa con los servicios que presta el estado. El marco sigue vigente; Wayfair (2018) solo eliminó la exigencia de presencia física que Quill había añadido al primer criterio. (初译待校)
+
+### 한국어 (初译待校)
+
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): 연방대법원은 주간 운송 활동에 대한 미시시피주의 특권세(privilege tax)를 유지하며 주세 합헌성의 네 요건을 세웠습니다 — (1) 주와의 실질적 연결(substantial nexus), (2) 공정한 배분(fair apportionment), (3) 주간 통상에 대한 차별 금지, (4) 주가 제공하는 서비스와의 공정한 관련성. 이 틀은 오늘도 유효하며, Wayfair(2018)는 첫 요건에 Quill이 붙였던 물리적 존재 요건만 제거했을 뿐입니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): Tòa Tối cao giữ nguyên thuế đặc quyền (privilege tax) của Mississippi đánh vào hoạt động vận tải liên bang và đặt ra phép thử bốn tiêu chí cho thuế tiểu bang — (1) mối liên hệ thực chất (substantial nexus) với bang, (2) phân bổ công bằng, (3) không phân biệt đối xử với thương mại liên bang, và (4) liên quan công bằng tới dịch vụ bang cung cấp. Khung này vẫn còn hiệu lực; Wayfair (2018) chỉ bỏ lớp yêu cầu hiện diện vật lý mà Quill đã gắn vào tiêu chí thứ nhất. (初译待校)
+
+### हिन्दी (初译待校)
+
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): सर्वोच्च न्यायालय ने अंतर्राज्यीय परिवहन गतिविधि पर Mississippi के विशेषाधिकार कर (privilege tax) को बरकरार रखा और राज्य करों के लिए चार मानदंडों की परीक्षा स्थापित की — (1) राज्य से वास्तविक संबंध (substantial nexus), (2) न्यायोचित विभाजन (fair apportionment), (3) अंतर्राज्यीय वाणिज्य के विरुद्ध कोई भेदभाव नहीं, और (4) राज्य द्वारा दी जाने वाली सेवाओं से न्यायोचित संबंध। यह ढाँचा आज भी लागू है; Wayfair (2018) ने केवल पहले मानदंड पर Quill द्वारा जोड़ी गई भौतिक उपस्थिति की शर्त हटाई थी। (初译待校)
