@@ -287,3 +287,19 @@ Este artículo es solo una nota personal de estudio y no constituye asesoría fi
 Bài viết này chỉ là ghi chú học tập cá nhân, không phải tư vấn thuế, tài chính hay pháp lý. Với thông báo IRS liên quan đến hoàn cảnh của mình, hãy tham vấn CPA có giấy phép, luật sư thuế hoặc Phòng hỗ trợ người nộp thuế thu nhập thấp của IRS (LITC).
 
 यह लेख केवल एक व्यक्तिगत अध्ययन नोट है और कर, वित्तीय या कानूनी सलाह नहीं है। अपनी स्थिति से संबंधित IRS नोटिस के लिए लाइसेंसधारी CPA, कर वकील या IRS निम्न-आय करदाता क्लिनिक (LITC) से परामर्श करें।
+
+---
+
+## 补译增量（2026-12-17 00:55轮）
+
+**中文核心摘要：** 收到 IRS 来信先核对通知编号与所涉年份、按信上地址与期限回应：CP2000 是收入比对的拟调整通知而非正式账单，可同意、部分同意或附证据不同意；欠税类通知（如 CP14）则进入付款、分期或异议路径。核心纪律是不要无视任何一封——多数通知的回应期一过，拟调整即转为正式评定，回信地址以信面所载为准，不用自查的通用地址。
+
+**English core summary:** On receiving an IRS notice, first match the notice number and tax year and respond to the address and by the deadline printed on the letter: a CP2000 is a proposed income-matching adjustment, not a final bill, and can be agreed, partly agreed, or disputed with evidence, while balance-due notices such as the CP14 lead into payment, installment, or dispute paths. The core discipline is never to ignore a notice—once the response window closes, a proposal hardens into an assessment; always use the reply address printed on the notice itself.
+
+**Español (resumen, 初译待校):** Véase el resumen en inglés: la regla central es la misma — identificar el documento, respetar el plazo y conservar la evidencia. 
+
+**한국어 (요약, 初译待校):** 핵심 규칙은 영어 요약과 같습니다. 문서 종류를 확인하고, 기한을 지키고, 증거를 보관하십시오.
+
+**Tiếng Việt (tóm tắt, 初译待校):** Xem tóm tắt tiếng Anh: quy tắc cốt lõi là xác định đúng loại tài liệu, tuân thủ thời hạn và lưu giữ chứng cứ.
+
+**हिन्दी (सारांश, 初译待校):** अंग्रेज़ी सारांश देखें: मूल नियम यही है — दस्तावेज़ की पहचान करें, समय-सीमा का पालन करें और साक्ष्य सुरक्षित रखें।
