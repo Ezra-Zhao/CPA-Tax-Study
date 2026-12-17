@@ -57,3 +57,7 @@ Loại trừ linh kiện từ thực thể nước ngoài đáng lo ngại áp d
 IRC §30D, §25E, §45W；IRS Rev. Proc. 与 Energy Credits Online 指引；Form 8936 说明。
 
 > 声明：本文为个人学习笔记，不构成税务建议。
+
+## 补译增量（2026-12-17 06:55轮）
+
+本篇为本轮存量补译对象（实查口径：CPA 仓无既有「补译增量」标记篇目中天城文字数最薄弱者，361 字）。六语核心摘要——中文：第 30D 条清洁车辆抵免的骨架是双门加双轨：买方收入门与车辆 MSRP 门先过，抵免额再由关键矿产与电池组件两轨各半拼成最高 7,500 美元，成交时可依 (g) 款转让给经销商换即时折价、年终用 Form 8936 对账。English: Section 30D pairs two gates (buyer income and vehicle MSRP) with two halves—critical minerals and battery components—building up to $7,500, transferable to the dealer at the point of sale under §30D(g) and reconciled on Form 8936. Español (初译待校): La §30D combina dos puertas (ingresos del comprador y MSRP) con dos mitades (minerales críticos y componentes de batería) hasta 7.500 dólares, transferible al concesionario según la §30D(g). 한국어 (초역, 교정 대기): §30D는 구매자 소득 문턱과 차량 MSRP 문턱의 이중 문, 핵심 광물과 배터리 부품의 이중 트랙으로 최대 7,500달러를 구성하며, (g)항에 따라 판매 시점에 딜러에게 양도할 수 있습니다. Tiếng Việt (bản dịch sơ bộ): §30D gồm hai cổng (thu nhập người mua và MSRP) với hai nửa (khoáng sản quan trọng và linh kiện pin) tạo thành tối đa 7.500 đô la, có thể chuyển cho đại lý theo §30D(g). हिन्दी (प्रारंभिक अनुवाद): धारा 30D में दो द्वार (क्रेता आय और MSRP) और दो अर्ध-भाग (महत्वपूर्ण खनिज व बैटरी घटक) मिलकर अधिकतम 7,500 डॉलर बनते हैं, जो §30D(g) के तहत बिक्री के समय डीलर को हस्तांतरित हो सकता है।
