@@ -59,3 +59,35 @@ Công thức (c) chỉ có một: số nhỏ hơn giữa tổng lợi ích thu�
 声明：本文为个人学习笔记，不构成法律、税务或医疗建议；具体事项请咨询持牌专业人士。
 
 Disclaimer: personal study notes only; not legal, tax, or medical advice.
+
+
+## 补译增量（2026-12-17 08:55轮）
+
+> 选取理由：脚本统计全仓无既有「补译增量」标记篇目正文天城文字符数，本篇 369 字为最薄弱者，故选为本轮补译目标。以下为六语核心摘要（韩/越/印标初译待校），原文未改、只增不删。
+
+### 中文核心摘要
+
+第 507 条是私人基金会身份的收尾条款：(a) 款两轨终止——组织自愿通知终止，或 IRS 因故意屡犯第 4941–4945 条应税行为而非自愿终止；(c) 款终止税＝min（累计税收利益总额，终止时净资产）；(d) 款定义税收利益总额（基金会自身免税利益＋实质捐助人的扣除利益，含利息因素），故老基金会常被净资产封顶；(b) 款两条免税出口——(b)(1)(A) 全部净资产转给存续满 60 个月的 §170(b)(1)(A) 公募组织，或 (b)(1)(B) 通知后按公募规则实际运营满 60 个月转型。加州层另有总检察长慈善监督（《政府法典》第 12598 条），与联邦轨道不可互相替代。
+
+### English Core Summary
+
+Section 507 closes out private foundation status: subsection (a) gives two termination tracks — voluntary notice by the organization, or involuntary termination by the IRS for willful and repeated (or flagrant) section 4941–4945 violations; subsection (c) sets the termination tax at the lesser of the aggregate tax benefit or net asset value at termination; subsection (d) defines aggregate tax benefit (the foundation's own exemption benefits plus substantial contributors' deduction benefits, with an interest factor), which is why older foundations are usually capped by net assets. Subsection (b) gives two tax-free exits: (b)(1)(A) distributing all net assets to section 170(b)(1)(A) public charities in existence for 60 months, or (b)(1)(B) actually operating as a public charity for 60 months after notice. California adds Attorney General charitable supervision (Government Code section 12598) on a separate track.
+
+### Español（初译待校）
+
+El artículo 507 cierra el estatus de fundación privada: el apartado (a) da dos vías de terminación — aviso voluntario de la organización, o terminación involuntaria por el IRS ante violaciones intencionales y reiteradas (o flagrantes) de los artículos 4941–4945; el (c) fija el impuesto de terminación en el menor entre el beneficio fiscal agregado y el valor neto de activos al terminar; el (d) define el beneficio fiscal agregado (beneficios propios de exención más los de deducción de los contribuyentes sustanciales, con factor de interés), por lo que las fundaciones antiguas suelen topar con los activos netos. El (b) da dos salidas sin impuesto: (b)(1)(A) distribuir todos los activos netos a organizaciones públicas del 170(b)(1)(A) con 60 meses de existencia, o (b)(1)(B) operar efectivamente como organización pública durante 60 meses tras el aviso. California añade la supervisión caritativa del Fiscal General (Código de Gobierno, art. 12598) en vía separada.
+
+### 한국어（初译待校）
+
+제507조는 민간재단 지위의 마무리 조항이다. (a)항은 두 갈래 종료를 둔다. 조직의 자발적 통지 종료와, IRS가 제4941–4945조 과세 행위의 고의·반복(또는 중대한) 위반을 이유로 하는 비자발적 종료이다. (c)항의 종료세는 누적 세제 혜택 총액과 종료 시 순자산 중 적은 금액이다. (d)항은 세제 혜택 총액(재단 자체의 면세 혜택과 실질 기부자의 공제 혜택, 이자 요소 포함)을 정의하므로 오래된 재단은 대개 순자산에서 상한이 걸린다. (b)항의 무세 출구는 둘이다. (b)(1)(A) 순자산 전액을 60개월 존속한 §170(b)(1)(A) 공익단체에 분배하거나, (b)(1)(B) 통지 후 공익단체 규칙대로 실제 60개월 운영해 전환하는 것이다. 캘리포니아는 법무장관의 자선 감독(《정부법전》 제12598조)이 별도 궤도로 얹힌다.
+
+### Tiếng Việt（初译待校）
+
+Điều 507 là điều khoản kết thúc tư cách quỹ tư nhân: khoản (a) cho hai đường chấm dứt — tổ chức tự nguyện thông báo, hoặc IRS chấm dứt bắt buộc vì vi phạm cố ý lặp lại (hoặc nghiêm trọng) các Điều 4941–4945; khoản (c) ấn định thuế chấm dứt bằng số nhỏ hơn giữa tổng lợi ích thuế lũy kế và giá trị tài sản ròng khi chấm dứt; khoản (d) định nghĩa tổng lợi ích thuế (lợi ích miễn thuế của chính quỹ cộng lợi ích khấu trừ của người đóng góp đáng kể, kèm yếu tố lãi), nên quỹ lâu năm thường bị chặn ở tài sản ròng. Khoản (b) cho hai lối ra không thuế: (b)(1)(A) phân phối toàn bộ tài sản ròng cho tổ chức công thuộc §170(b)(1)(A) đã tồn tại 60 tháng, hoặc (b)(1)(B) sau thông báo vận hành thực tế như tổ chức công trong 60 tháng. California cộng thêm giám sát từ thiện của Tổng chưởng lý (Điều 12598 Bộ luật Chính phủ) trên một tuyến riêng.
+
+### हिन्दी（初译待校）
+
+धारा 507 निजी फ़ाउंडेशन दर्जे का समापन प्रावधान है: उपधारा (a) दो समापन पथ देती है — संगठन की स्वैच्छिक सूचना, या धारा 4941–4945 के जानबूझकर बार-बार (या गंभीर) उल्लंघनों पर IRS द्वारा अनैच्छिक समापन; उपधारा (c) समापन कर को संचित कर-लाभ कुल व समापन-समय की शुद्ध संपत्ति में से कम राशि पर रखती है; उपधारा (d) कर-लाभ कुल को परिभाषित करती है (फ़ाउंडेशन के अपने छूट-लाभ व पर्याप्त योगदानकर्ताओं के कटौती-लाभ, ब्याज-कारक सहित), इसलिए पुराने फ़ाउंडेशन प्रायः शुद्ध संपत्ति पर रुक जाते हैं। उपधारा (b) दो कर-मुक्त निकास देती है: (b)(1)(A) समस्त शुद्ध संपत्ति 60 माह से विद्यमान §170(b)(1)(A) सार्वजनिक संस्थाओं को वितरित करना, या (b)(1)(B) सूचना के बाद 60 माह वास्तव में सार्वजनिक संस्था के रूप में संचालन। कैलिफ़ोर्निया में Attorney General की धर्मार्थ निगरानी (Government Code धारा 12598) अलग पथ पर जुड़ती है।
+
+
+> 验证注记（2026-12-17 08:55轮）：本增量初稿曾把六十个月转型误标为 (b)(2)，经 Gemini 异模型 FLAG 后以 Cornell LII 公布的 26 U.S.C. § 507 条文原文裁定——全额分配出口为 (b)(1)(A)、六十个月转型为 (b)(1)(B)、(b)(2) 实为受让基金会规则——已按原文改正本增量；往轮原文未动。
