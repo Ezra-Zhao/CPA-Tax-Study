@@ -63,3 +63,27 @@ IRS का प्रशासनिक समन अधिकार § 7602 म�
 ---
 
 *个人学习笔记，不构成税务或法律建议。/ Personal study notes; not tax or legal advice.*
+
+---
+
+## 补译增量（2026-12-17 13:55轮）
+
+> 本增量为六语核心摘要补译，每段只复述原文已有事实 2 项，原文未改。/ This increment adds a six-language core summary restating only facts already in the original; the original text is unchanged.
+
+### 中文
+核心摘要（复述原文 2 项事实）：其一，IRS 行政传票的签发权在第 7602 条，但传票本身不是法院命令、IRS 没有自己的强制执行权，不理会时 IRS 向联邦地区法院申请强制执行的法源是第 7604 条，顺序是传票（行政）→ 7604 条强制执行令（司法）→ 藐视三级台阶。其二，法院审理强制执行用 United States v. Powell, 379 U.S. 48 (1964) 的四要件：调查出于合法目的、所索资料与该目的相关、资料尚不在 IRS 手中、已履行法定的行政步骤，四要件表面成立后举证压力转到被传唤人。
+
+### English
+Core summary (restating two facts from the original): First, the IRS summons power sits in § 7602, but the summons itself is not a court order and the IRS has no enforcement power of its own; if it is ignored, the IRS applies to the U.S. district court for enforcement under § 7604, on a three-rung ladder of administrative summons, § 7604 enforcement order, and contempt. Second, enforcement follows the four showings of United States v. Powell, 379 U.S. 48 (1964) — a legitimate investigative purpose, relevance of the material sought, that the material is not already in the IRS's possession, and compliance with the required administrative steps — after which the burden shifts to the summoned party.
+
+### Español（初译待校）
+Resumen (dos hechos del texto original): primero, el poder de citación del IRS está en el § 7602, pero la citación no es una orden judicial y el IRS no puede ejecutarla por sí mismo; si se ignora, pide la ejecución al tribunal federal de distrito bajo el § 7604, en una escalera de tres peldaños: citación, orden de ejecución § 7604 y desacato. Segundo, la ejecución sigue los cuatro requisitos de United States v. Powell, 379 U.S. 48 (1964): fin legítimo de investigación, relevancia del material, que el IRS no lo posee ya y cumplimiento de los pasos administrativos; cumplidos estos, la carga pasa al citado.
+
+### 한국어（初译待校）
+핵심 요약(원문의 사실 2가지 복술): 첫째, IRS 행정 소환권은 § 7602에 있지만 소환장 자체는 법원 명령이 아니고 IRS에 자체 강제력은 없으며, 무시하면 연방지방법원에 § 7604 강제집행을 신청하는 3단계 사다리(소환 → § 7604 집행 명령 → 법정모욕)로 올라갑니다. 둘째, 집행 기준은 United States v. Powell, 379 U.S. 48 (1964)의 네 요건 — 적법한 조사 목적, 자료의 관련성, 자료를 아직 보유하지 않음, 행정 절차 준수 — 이며, 네 요건이 표면적으로 성립하면 입증 부담은 소환받은 자에게 넘어갑니다.
+
+### Tiếng Việt（初译待校）
+Tóm tắt cốt lõi (thuật lại hai sự kiện trong nguyên văn): thứ nhất, quyền trát đòi của IRS nằm ở § 7602, nhưng trát đòi không phải lệnh tòa và IRS không tự cưỡng chế được; nếu bị phớt lờ, IRS xin tòa liên bang khu vực cưỡng chế theo § 7604, theo ba bậc thang: trát đòi, lệnh cưỡng chế § 7604, rồi chế tài khinh tòa. Thứ hai, việc cưỡng chế theo bốn điều kiện của United States v. Powell, 379 U.S. 48 (1964) — mục đích điều tra hợp pháp, tính liên quan của tài liệu, IRS chưa nắm giữ tài liệu, và đã tuân thủ các bước hành chính — sau khi bốn điều kiện được chứng minh bề mặt, gánh nặng chuyển sang người bị triệu tập.
+
+### हिन्दी（初译待校）
+मुख्य सार (मूल पाठ के दो तथ्यों की पुनरावृत्ति): पहला, IRS का प्रशासनिक समन अधिकार § 7602 में है, परंतु समन स्वयं न्यायालय आदेश नहीं है और IRS उसे स्वयं लागू नहीं कर सकता; अनदेखी पर वह § 7604 के तहत संघीय ज़िला न्यायालय से प्रवर्तन माँगता है — समन, § 7604 प्रवर्तन आदेश और अवमानना की तीन सीढ़ियाँ। दूसरा, प्रवर्तन United States v. Powell, 379 U.S. 48 (1964) के चार तत्वों से चलता है — वैध जाँच उद्देश्य, सामग्री की प्रासंगिकता, सामग्री पहले से IRS के पास न होना, और प्रशासनिक चरणों का पालन — और ये सतही रूप से सिद्ध होने पर भार समन पाने वाले पर आ जाता है।
