@@ -109,3 +109,24 @@ Commissioner v. Court Holding Co., 324 U.S. 331 (1945): công ty đã đàm phá
 ### हिन्दी (初译待校)
 
 Commissioner v. Court Holding Co., 324 U.S. 331 (1945): कंपनी अपनी एकमात्र संपत्ति, एक अपार्टमेंट इमारत, की बिक्री की मुख्य शर्तें पहले ही तय कर चुकी थी, फिर हस्ताक्षर की पूर्व संध्या पर उसने परिसमापन किया, इमारत अपने दो शेयरधारकों (पति-पत्नी) को बाँट दी और उन्हीं से वही सौदा पूरा कराया। सर्वोच्च न्यायालय ने विक्रेता कंपनी को माना: कर का भार लेन-देन के सार (substance) पर निर्भर करता है, और अंतिम चरण में स्वामित्व को शेयरधारकों रूपी नली (conduit) से गुजार देने से कंपनी का लाभ शेयरधारकों का लाभ नहीं बन जाता। तुलना Cumberland Public Service (1950) से कीजिए, जहाँ परिसमापन और शेयरधारकों की बिक्री वास्तविक थी और शर्तें परिसमापन से पहले पक्की नहीं हुई थीं, इसलिए विक्रेता शेयरधारक माने गए — सीमा-रेखा यही है कि बातचीत किसने की और शर्तें कब पक्की हुईं। (初译待校)
+
+
+## 补译增量（2026-12-17 15:55轮）
+
+### 中文核心摘要
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945)：公司谈妥房地产出售后，为避公司层面的税，先把房产分配给股东再由股东完成交易。最高法院支持税务局长：从谈判到成交是一笔完整的出售，实质卖方是公司，形式上的分配加股东过户不能改变所得归属。本案与 Gregory v. Helvering 一道构成实质重于形式（substance over form）原则的支柱，后世 §336/§311 的成文规则与清算分配安排都要在这条判例坐标下读。
+
+### English（Core Summary）
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): after negotiating a sale of its real estate, a corporation distributed the property to its shareholders, who closed the sale, to avoid corporate-level tax. The Supreme Court sided with the Commissioner: negotiation through closing was one complete sale and the corporation was the true seller, so the formal distribution could not shift the income. Together with Gregory v. Helvering it anchors the substance-over-form doctrine, and later statutory rules on liquidating distributions (§§ 336/311) are read against it.
+
+### Español（初译待校）
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): tras negociar la venta de un inmueble, la sociedad lo distribuyó a sus accionistas, que cerraron la venta, para evitar el impuesto corporativo. La Corte Suprema dio la razón al Comisionado: de la negociación al cierre hubo una sola venta y la verdadera vendedora fue la sociedad; la distribución formal no podía desplazar el ingreso. Junto con Gregory v. Helvering sostiene la doctrina de sustancia sobre forma, frente a la cual se leen las reglas legales posteriores sobre distribuciones liquidativas (§§ 336/311). (初译待校)
+
+### 한국어（初译待校）
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): 부동산 매각 협상을 마친 회사가 법인세 회피를 위해 먼저 주주에게 부동산을 분배하고 주주가 거래를 종결했습니다. 연방대법원은 국세청장의 손을 들어, 협상부터 종결까지 하나의 완성된 매각이며 실질 매도인은 회사이므로 형식적 분배로 소득 귀속을 바꿀 수 없다고 했습니다. Gregory v. Helvering과 함께 실질 우선(substance over form) 원칙의 기둥이며, 청산 분배에 관한 후일의 성문 규정(§§336/311)도 이 판례 좌표에서 읽힙니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): sau khi đàm phán bán bất động sản, một công ty phân phối tài sản cho cổ đông để cổ đông chốt giao dịch nhằm tránh thuế cấp công ty. Tòa Tối cao đứng về phía Ủy viên Thuế: từ đàm phán tới chốt là một thương vụ hoàn chỉnh và công ty là người bán thực sự, nên việc phân phối hình thức không chuyển được thu nhập. Cùng Gregory v. Helvering, án này neo nguyên tắc thực chất hơn hình thức (substance over form), và các quy tắc luật định sau này về phân phối thanh lý (§§ 336/311) được đọc theo tọa độ này. (初译待校)
+
+### हिन्दी（初译待校）
+Commissioner v. Court Holding Co., 324 U.S. 331 (1945): अचल संपत्ति की बिक्री पर बातचीत के बाद कंपनी ने कॉर्पोरेट कर से बचने के लिए संपत्ति पहले शेयरधारकों को वितरित की और उन्होंने बिक्री पूरी की। सुप्रीम कोर्ट ने आयुक्त का पक्ष लिया: बातचीत से समापन तक एक ही पूर्ण बिक्री थी और वास्तविक विक्रेता कंपनी थी, इसलिए औपचारिक वितरण आय का स्थानांतरण नहीं कर सकता। Gregory v. Helvering के साथ यह सार-पर-रूप (substance over form) सिद्धांत का स्तंभ है, और परिसमापन वितरण के बाद के वैधानिक नियम (§§ 336/311) इसी निर्देशांक में पढ़े जाते हैं। (初译待校)

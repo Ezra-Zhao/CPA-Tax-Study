@@ -139,3 +139,24 @@ Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): Tòa Tối cao giữ 
 ### हिन्दी (初译待校)
 
 Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): सर्वोच्च न्यायालय ने अंतर्राज्यीय परिवहन गतिविधि पर Mississippi के विशेषाधिकार कर (privilege tax) को बरकरार रखा और राज्य करों के लिए चार मानदंडों की परीक्षा स्थापित की — (1) राज्य से वास्तविक संबंध (substantial nexus), (2) न्यायोचित विभाजन (fair apportionment), (3) अंतर्राज्यीय वाणिज्य के विरुद्ध कोई भेदभाव नहीं, और (4) राज्य द्वारा दी जाने वाली सेवाओं से न्यायोचित संबंध। यह ढाँचा आज भी लागू है; Wayfair (2018) ने केवल पहले मानदंड पर Quill द्वारा जोड़ी गई भौतिक उपस्थिति की शर्त हटाई थी। (初译待校)
+
+
+## 补译增量（2026-12-17 15:55轮）
+
+### 中文核心摘要
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977)：密西西比州对州际运输经营特权征税被挑战，最高法院一致裁定合宪，并立下州税审查州际商业的四要件检验——税负与州内活动有充分联系（nexus）、公平分摊（fairly apportioned）、不歧视州际商业、与州提供的服务合理相关（fairly related）。本案同时推翻了以「特权税」标签直接豁免州际商业的形式主义旧规则（Spector Motor Service v. O'Connor 谱系），成为后来 Wayfair 等案的分析起点。
+
+### English（Core Summary）
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): the Supreme Court unanimously upheld Mississippi's privilege tax on interstate transportation and announced the four-prong test for state taxes on interstate commerce — substantial nexus, fair apportionment, nondiscrimination against interstate commerce, and fair relation to state services. The decision discarded the formalistic rule that a tax labeled a 'privilege tax' could never fall on interstate commerce (the Spector Motor Service line) and remains the starting framework later cases such as Wayfair build on.
+
+### Español（初译待校）
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): la Corte Suprema confirmó por unanimidad el impuesto de privilegio de Misisipi sobre el transporte interestatal y fijó la prueba de cuatro elementos para impuestos estatales al comercio interestatal: nexo sustancial, prorrateo justo, no discriminación y relación justa con los servicios estatales. La decisión abandonó la regla formalista de que un 'impuesto de privilegio' nunca podía gravar el comercio interestatal (línea Spector Motor Service) y sigue siendo el marco del que parten casos posteriores como Wayfair. (初译待校)
+
+### 한국어（初译待校）
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): 연방대법원은 미시시피주의 주간 운송 영업 특권세를 만장일치로 합헌이라 하며 주세의 주간 통상 심사 4요건 — 충분한 연결점(nexus), 공정한 안분, 주간 통상에 대한 차별 금지, 주가 제공하는 서비스와의 공정한 관련성 — 을 세웠습니다. '특권세'라는 명칭만으로 주간 통상을 면세하던 형식주의(Spector Motor Service 계보)를 폐기했고, Wayfair 등 후속 판례의 출발점이 됩니다. (初译待校)
+
+### Tiếng Việt（初译待校）
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): Tòa Tối cao nhất trí giữ nguyên thuế đặc quyền của Mississippi đối với vận tải liên bang và đặt ra phép thử bốn yếu tố cho thuế tiểu bang đánh vào thương mại liên bang — mối liên hệ đáng kể (nexus), phân bổ công bằng, không phân biệt đối xử, và liên quan công bằng tới dịch vụ của bang. Phán quyết bỏ quy tắc hình thức rằng thuế mang tên 'thuế đặc quyền' không bao giờ đánh được thương mại liên bang (dòng Spector Motor Service) và vẫn là khung khởi điểm cho các án sau như Wayfair. (初译待校)
+
+### हिन्दी（初译待校）
+Complete Auto Transit, Inc. v. Brady, 430 U.S. 274 (1977): सुप्रीम कोर्ट ने मिसिसिपी के अंतरराज्यीय परिवहन विशेषाधिकार कर को सर्वसम्मति से बरकरार रखा और अंतरराज्यीय वाणिज्य पर राज्य करों के लिए चार-भाग परीक्षण स्थापित किया — पर्याप्त संबंध (nexus), उचित विभाजन, कोई भेदभाव नहीं, और राज्य सेवाओं से उचित संबंध। निर्णय ने उस औपचारिक नियम को त्यागा कि 'विशेषाधिकार कर' नामक कर अंतरराज्यीय वाणिज्य पर कभी नहीं लग सकता (Spector Motor Service परंपरा), और यह Wayfair जैसे बाद के मामलों का प्रारंभिक ढाँचा बना रहा। (初译待校)
