@@ -73,3 +73,34 @@ El puente más examinado es el del SSI: solo se ignoran los primeros 100.000 dó
 सबसे अधिक गलत होने वाला बिंदु SSI है: केवल पहले $100,000 छोड़े जाते हैं; अतिरिक्त राशि $2,000 संसाधन सीमा में गिनी जाती है और SSI नकद भुगतान रुक सकता है (Medicaid सामान्यतः बना रहता है)। 529 योजना वार्षिक सीमा के भीतर उसी लाभार्थी या परिजन के ABLE में जा सकती है (धारा 529(c)(3)(C)) — केवल 529→ABLE दिशा में। कैलिफ़ोर्निया में योग्य CalABLE निकासी संघीय कर-व्यवहार का अनुसरण करती है।
 
 *व्यक्तिगत अध्ययन नोट, कर सलाह नहीं। स्रोत: IRC § 529A; § 529(c)(3)(C); SECURE 2.0; IRS मार्गदर्शन। (प्रारंभिक अनुवाद, संशोधन प्रतीक्षित)*
+
+
+---
+
+## 补译增量（2026-12-19 10:55轮）
+
+> 本节只复述上文已有事实，作六语核心摘要，不新增事实。
+
+### 中文核心摘要
+
+第 529A 条四根柱子：州办合格计划（加州 CalABLE）；受益人残疾或失明须在法定年龄前发生（2026 年起 46 岁）、每人一个 ABLE 账户；只收现金、年度总供款以赠与税年度免除为限（2026 年 19,000 美元），在职者另有 ABLE-to-Work 加额；合格残疾支出取款的收益免税，非合格取款的收益计税并加 10% 附加税，去世后州 Medicaid 可依 (f) 款追偿余款。SSI 只豁免前 100,000 美元余额，超出部分计入 2,000 美元资源限额并可能暂停 SSI 现金给付；529 计划只能按年度限额单向滚入 ABLE（第 529 条(c)(3)(C)）。
+
+### English Core Summary
+
+Section 529A has four pillars: a state-run qualified program (CalABLE in California); an eligible beneficiary whose disability or blindness began before the statutory age (46 from 2026), with one ABLE account per person; cash-only contributions capped annually at the gift-tax annual exclusion ($19,000 for 2026), plus an ABLE-to-Work add-on for working beneficiaries; and tax-free earnings on withdrawals for qualified disability expenses, while the earnings part of a non-qualified withdrawal is taxed plus a 10% additional tax, and after death the state Medicaid program may claim the remainder under subsection (f). SSI disregards only the first $100,000; the excess counts toward the $2,000 resource limit and can suspend SSI cash payments; a 529 plan may roll into an ABLE account only one way, within the annual limit (§529(c)(3)(C)).
+
+### Español（初译待校）
+
+El §529A tiene cuatro pilares: programa estatal calificado (CalABLE en California); beneficiario cuya discapacidad o ceguera comenzó antes de la edad legal (46 desde 2026), con una sola cuenta ABLE por persona; aportes solo en efectivo con tope anual igual a la exclusión anual de donaciones (19.000 dólares en 2026), más el extra ABLE-to-Work para quien trabaja; y rendimientos libres de impuestos en retiros para gastos calificados de discapacidad, mientras la parte de rendimiento de un retiro no calificado tributa con un 10% adicional, y al fallecer Medicaid estatal puede reclamar el remanente según el apartado (f). El SSI solo ignora los primeros 100.000 dólares; el exceso cuenta para el límite de recursos de 2.000 dólares y puede suspender el pago en efectivo del SSI; un plan 529 solo puede pasar a un ABLE en una dirección, dentro del límite anual (§529(c)(3)(C)).
+
+### 한국어（初译待校）
+
+제529A조는 네 기둥입니다. 주가 운영하는 적격 프로그램(캘리포니아 CalABLE), 법정 연령(2026년부터 46세) 전에 장애·실명이 발생한 적격 수혜자와 1인 1계좌, 현금만 납입하고 연간 총액은 증여세 연간 공제 한도(2026년 19,000달러)이며 일하는 수혜자에게는 ABLE-to-Work 추가 한도가 있다는 점, 적격 장애 지출 인출의 수익은 비과세이나 비적격 인출의 수익 부분은 과세에 10% 추가세가 붙고 사망 후에는 (f)항에 따라 주 Medicaid가 잔액을 청구할 수 있다는 점입니다. SSI는 처음 100,000달러만 제외하고 초과분은 2,000달러 자원 한도에 잡혀 SSI 현금 급여가 정지될 수 있습니다. 529 플랜은 연간 한도 안에서 ABLE로 한 방향으로만 롤오버할 수 있습니다(제529조 (c)(3)(C)).
+
+### Tiếng Việt（初译待校）
+
+Điều 529A có bốn cột trụ: chương trình đủ điều kiện do bang vận hành (CalABLE ở California); người thụ hưởng hợp lệ mà khuyết tật hoặc mù bắt đầu trước tuổi luật định (46 từ năm 2026), mỗi người chỉ một tài khoản ABLE; chỉ nộp tiền mặt, tổng mức nộp hằng năm bằng mức miễn trừ thuế quà tặng (19.000 đô la năm 2026), người đi làm có thêm mức ABLE-to-Work; và phần lãi của khoản rút cho chi phí khuyết tật đủ điều kiện được miễn thuế, trong khi phần lãi của khoản rút không đủ điều kiện bị đánh thuế cộng 10%, và sau khi qua đời Medicaid của bang có thể đòi phần còn lại theo khoản (f). SSI chỉ bỏ qua 100.000 đô la đầu; phần vượt tính vào giới hạn tài sản 2.000 đô la và có thể làm tạm dừng tiền SSI; kế hoạch 529 chỉ chuyển sang ABLE một chiều, trong hạn mức hằng năm (§529(c)(3)(C)).
+
+### हिन्दी（初译待校）
+
+धारा 529A के चार स्तंभ हैं: राज्य द्वारा संचालित योग्य कार्यक्रम (कैलिफ़ोर्निया में CalABLE); पात्र लाभार्थी जिसकी दिव्यांगता या अंधता वैधानिक आयु (2026 से 46) से पहले शुरू हुई हो, प्रति व्यक्ति केवल एक ABLE खाता; केवल नकद जमा, वार्षिक कुल सीमा उपहार-कर छूट के बराबर (2026 में $19,000), कामकाजी लाभार्थी के लिए ABLE-to-Work अतिरिक्त; और योग्य दिव्यांगता व्यय पर निकासी की आय कर-मुक्त, जबकि अयोग्य निकासी की आय पर कर व 10% अतिरिक्त कर, और मृत्यु के बाद उपधारा (f) के तहत राज्य Medicaid शेष राशि का दावा कर सकता है। SSI केवल पहले $100,000 छोड़ता है; अतिरिक्त राशि $2,000 संसाधन सीमा में गिनी जाती है और SSI नकद भुगतान रुक सकता है; 529 योजना केवल एक दिशा में, वार्षिक सीमा के भीतर, ABLE में जा सकती है (§529(c)(3)(C))।
