@@ -75,3 +75,13 @@ Chương trình kết thúc theo ba đường: chấm dứt tiêu chuẩn theo m
 数据与出处：ERISA 第 4002、4021(b)、4041、4042、4062、4068 条（29 U.S.C. 第 1302、1321(b)、1341、1342、1362、1368 条）；2026 年保费（单雇主定额每人 111 美元、可变每 1,000 美元 UVB 收 52 美元、每人上限 751 美元、多雇主定额每人 40 美元，及 2025 年对照数 106／52／717／39 美元）见 PBGC 官网 Premium Rates 页现行与历史信息表，其中可变费率自 2024 年起不再指数化系 SECURE 2.0 的修改；2026 年最高担保额每年 93,477.24 美元（65 岁单身年金口径）见 PBGC 2026 年最高担保额公告。以 PBGC 官网现行公告为准。
 
 声明：本文为个人学习笔记，不构成税务或法律建议。具体计划的承保资格、保费与担保额请结合计划文件咨询持牌精算师或 ERISA 律师。
+
+## 补译增量（2026-12-19 09:55轮）
+
+中文引导：本节只复述原文已有事实——PBGC由ERISA第四编设立（机构条文29 U.S.C. §1302），只保私人部门确定给付计划、不保401(k)等确定供款计划，排除项见29 U.S.C. §1321(b)；2026年数（原文PBGC官网口径）：单雇主定额保费每人111美元、可变保费每1,000美元未备付既得福利52美元且每人上限751美元、多雇主定额每人40美元、65岁单身年金最高担保额每年93,477.24美元。
+
+English: PBGC, created by ERISA Title IV (29 U.S.C. §1302), insures only private-sector defined benefit plans, not defined contribution plans, with exclusions at 29 U.S.C. §1321(b); the article's 2026 figures are a $111 per-person single-employer flat premium, a $52 per-$1,000 variable premium capped at $751 per person, a $40 multi-employer flat premium, and a maximum guarantee of $93,477.24 per year for a single-life annuity at 65.
+Español（初译待校）: PBGC (ERISA Título IV) asegura solo planes de beneficio definido; cifras 2026 del artículo: 111, 52/1.000 con tope 751, 40 dólares y garantía máxima de 93.477,24 dólares anuales a los 65.
+한국어（初译待校）: PBGC는 확정급여만 보장합니다. 2026 수치: 111달러, 1,000달러당 52달러(상한 751달러), 40달러, 65세 최대 보장 연 93,477.24달러.
+Tiếng Việt（初译待校）: PBGC chỉ bảo hiểm chương trình phúc lợi xác định; số liệu 2026: 111, 52/1.000 tối đa 751, 40 đô la và bảo đảm tối đa 93.477,24 đô la/năm ở tuổi 65.
+हिन्दी（初译待校）: PBGC केवल परिभाषित लाभ योजनाएँ बीमित करता है; 2026 आँकड़े: 111, 52/1,000 अधिकतम 751, 40 डॉलर व 65 वर्ष पर अधिकतम 93,477.24 डॉलर वार्षिक।
