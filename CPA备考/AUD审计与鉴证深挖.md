@@ -384,3 +384,17 @@ Tóm tắt cốt lõi: các phần AU-C đã làm rõ của AICPA điều chỉn
 मुख्य सार: AICPA के स्पष्ट AU-C खंड ग़ैर-जारीकर्ताओं के ऑडिट को नियंत्रित करते हैं: ऑडिट उचित (reasonable) आश्वासन देता है, पूर्ण नहीं, और इसका उद्देश्य यह राय देना है कि वित्तीय विवरण समग्र रूप से महत्वपूर्ण ग़लतबयानी से मुक्त हैं या नहीं; योजना, जोखिम आकलन, साक्ष्य की पर्याप्तता व उपयुक्तता और रिपोर्ट की भाषा AU-C खंडों के अनुसार चलती है, कैलिफ़ोर्निया अभ्यर्थी राज्य लेखा बोर्ड के लाइसेंस संबंध भी नोट करें। (初译待校)
 
 声明：本文为个人学习笔记，不构成专业建议。
+
+## 补译增量（2026-12-19 13:55轮）
+
+本节为补译增量：正文原为段内对照，现补齐六语核心摘要，只复述原文已有事实——AUD 是 CPA Evolution 三门 Core 之一，也是唯一把 Evaluation（评价）列为正式技能层的 Core；它几乎不考计算，考的是判断：风险在哪里、证据够不够、报告该出哪一种；全篇主线是审计风险模型。
+
+**English**: AUD is one of the three CPA Evolution Core sections and the only Core section that formally tests Evaluation, the highest skill level. It involves almost no computation; what it tests is judgment — where the risk sits, whether the evidence is enough, and which report should be issued — and the thread running through it is the audit risk model.
+
+**Español（初译待校）**: AUD es una de las tres secciones Core de CPA Evolution y la única que evalúa formalmente Evaluation, el nivel de habilidad más alto. Casi no tiene cálculos; evalúa el juicio: dónde está el riesgo, si la evidencia basta y qué informe corresponde, con el modelo de riesgo de auditoría como hilo conductor. *(初译待校)*
+
+**한국어（초역, 교정 대기）**: AUD는 CPA Evolution의 세 가지 Core 중 하나이며, 가장 높은 기술 수준인 Evaluation을 공식적으로 평가하는 유일한 Core다. 계산은 거의 없고 판단 — 위험이 어디 있는지, 증거가 충분한지, 어떤 보고서를 낼지 — 을 평가하며, 전체를 관통하는 줄기는 감사위험 모형이다. *(초역, 교정 대기)*
+
+**Tiếng Việt（初译待校）**: AUD là một trong ba môn Core của CPA Evolution và là môn Core duy nhất chính thức kiểm tra Evaluation, cấp kỹ năng cao nhất. Môn này hầu như không có tính toán; nó kiểm tra phán đoán — rủi ro nằm ở đâu, bằng chứng có đủ không, và nên phát hành báo cáo nào — với mô hình rủi ro kiểm toán là sợi chỉ xuyên suốt. *(初译待校)*
+
+**हिन्दी（初译待校）**: AUD, CPA Evolution के तीन Core खंडों में से एक है और एकमात्र Core खंड है जो औपचारिक रूप से Evaluation, सर्वोच्च कौशल स्तर, की परीक्षा लेता है। इसमें गणना लगभग नहीं होती; यह निर्णय की परीक्षा है — जोखिम कहाँ है, साक्ष्य पर्याप्त है या नहीं, और कौन-सी रिपोर्ट जारी हो — और इसका सूत्र लेखापरीक्षा जोखिम मॉडल है। *(初译待校)*

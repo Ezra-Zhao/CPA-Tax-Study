@@ -349,3 +349,17 @@ Resumen central en español (初译待校): REG es una de las tres secciones Cor
 Tóm tắt cốt lõi tiếng Việt (初译待校): REG là một trong ba môn Core của CPA Evolution, dựng trên trục thuế liên bang với luật kinh doanh và đạo đức nghề nghiệp bao quanh. Thứ tự ôn tập hiệu quả là: giao dịch tài sản và cơ sở trước, rồi luân phiên thuế cá nhân và thuế thực thể, cuối cùng khép lại bằng luật kinh doanh và thủ tục đạo đức. Chỉ một kỷ luật chi phối tất cả: mọi con số phải neo vào một điều luật hoặc Blueprints của AICPA — cơ sở, thời gian nắm giữ và tính chất quyết định mọi phép tính về sau — và vạch đậu là điểm quy đổi 75. Mục này là phần bổ sung tóm tắt cốt lõi sáu thứ tiếng; không sửa bất kỳ đoạn nào của văn bản gốc.
 
 हिन्दी मूल सारांश (初译待校): REG, CPA Evolution के तीन Core विषयों में से एक है, जो संघीय कर की रीढ़ पर बना है और उसके चारों ओर वाणिज्य कानून व व्यावसायिक नैतिकता हैं। प्रभावी अध्ययन-क्रम है: पहले संपत्ति लेन-देन और आधार, फिर व्यक्तिगत व इकाई कर बारी-बारी से, और अंत में वाणिज्य कानून व नैतिकता प्रक्रियाएँ। एक ही अनुशासन सब पर लागू है: हर आँकड़ा किसी संहिता-धारा या AICPA Blueprints पर टिकना चाहिए — आधार, धारण अवधि और स्वरूप ही आगे की हर गणना तय करते हैं — और उत्तीर्ण रेखा 75 scaled अंक है। यह खंड छह-भाषा मूल-सारांश पूरक है; यह मूल पाठ के किसी अनुच्छेद को नहीं बदलता।
+
+## 补译增量（2026-12-19 13:55轮）
+
+本节为补译增量：正文原为段内对照，现补齐六语核心摘要，只复述原文已有事实——REG 是 CPA Evolution 三门 Core 里唯一不碰审计与财报口径的一门，把联邦税法、商法与职业伦理装进同一张卷子；它选择题与模拟题最多，内容上有一条占五成半以上的税法主线，复习抓不住主线就会散。
+
+**English**: REG is the one Core section of CPA Evolution that leaves audit and financial-reporting rules behind, packing federal taxation, business law, and professional ethics into a single paper. It has the most multiple-choice questions and the most simulations, organized around a tax thread that carries more than half the paper — lose the thread and the review scatters.
+
+**Español（初译待校）**: REG es la única sección Core de CPA Evolution que no trata normas de auditoría ni de información financiera: reúne la fiscalidad federal, el derecho mercantil y la ética profesional en un solo examen. Es la sección con más preguntas de opción múltiple y más simulaciones, organizada en torno a un hilo fiscal que supera la mitad del examen. *(初译待校)*
+
+**한국어（초역, 교정 대기）**: REG는 CPA Evolution의 세 가지 Core 중 감사와 재무보고 기준을 다루지 않는 유일한 과목으로, 연방 세법·상법·직업윤리를 한 시험지에 담는다. 객관식과 시뮬레이션이 가장 많고, 내용의 절반 이상을 차지하는 세법 주선이 있어 그 줄기를 놓치면 복습이 흩어진다. *(초역, 교정 대기)*
+
+**Tiếng Việt（初译待校）**: REG là môn Core duy nhất của CPA Evolution không chạm tới chuẩn mực kiểm toán và báo cáo tài chính: nó gói thuế liên bang, luật kinh doanh và đạo đức nghề nghiệp vào một bài thi. Đây là môn có nhiều câu trắc nghiệm và bài mô phỏng nhất, tổ chức quanh trục thuế chiếm hơn một nửa bài thi — mất trục là ôn tập tản mát. *(初译待校)*
+
+**हिन्दी（初译待校）**: REG, CPA Evolution के तीन Core खंडों में एकमात्र है जो लेखापरीक्षा और वित्तीय-रिपोर्टिंग नियमों को छोड़ देता है: यह संघीय कराधान, व्यापार विधि और व्यावसायिक नैतिकता को एक ही प्रश्नपत्र में रखता है। इसमें सबसे अधिक बहुविकल्पीय प्रश्न और सिमुलेशन हैं, और कर-सूत्र परीक्षा के आधे से अधिक भाग को धारण करता है — सूत्र छूटा तो पुनरावृत्ति बिखर जाती है। *(初译待校)*
