@@ -1,0 +1,12 @@
+You are an independent fact-checker for US tax law study notes. For each numbered claim below, reply CONFIRMED if correct, or FLAG with a brief reason if wrong or unsupported. Base your judgment on the Internal Revenue Code text (26 USC). Do not invent sources.
+
+C1: IRC 6717(a): any person who refuses to admit entry or refuses to permit any other action by the Secretary authorized by section 4083(d)(1) pays a penalty of $1,000 for such refusal, in addition to any other penalty provided by law.
+C2: IRC 4083(d)(1) authorizes the Secretary to enter any place where taxable fuel is produced or stored (or may be stored) to examine equipment used to determine amount/composition and storage equipment, take and remove samples, inspect books/records/shipping papers, and detain containers containing or possibly containing taxable fuel.
+C3: Under 6717 the counting unit is each refusal (not per day); the text has no cap and no escalation formula; three refusals on one day = 3 x $1,000 = $3,000.
+C4: IRC 6717(b)(1): if the penalty is imposed on a business entity, each officer, employee, or agent of the entity or other contracting party who willfully participated in the act giving rise to the penalty is jointly and severally liable with the entity.
+C5: IRC 6717(b)(2): if the entity is part of an affiliated group as defined in section 1504(a), the parent corporation is jointly and severally liable with the entity.
+C6: IRC 6717(c): no penalty is imposed if the failure is shown to be due to reasonable cause.
+C7: Section 6717 was added by Pub. L. 108-357 (American Jobs Creation Act of 2004), section 859, effective January 1, 2005.
+C8: Neighbor rules: section 6718 penalizes failure to display proof of registration at $500 per vessel per calendar month with cross-month escalation; section 6719 penalizes failure to register at $10,000 initial plus $1,000 per day thereafter.
+C9: Section 4083(d)(3) provides a separate forfeiture track: the section 7342 penalty applies to a refusal with $1,000 substituted for $500.
+C10: California has no state penalty provision corresponding paragraph-by-paragraph to IRC 6717; California fuel taxes are administered by the CDTFA under California's own provisions.
