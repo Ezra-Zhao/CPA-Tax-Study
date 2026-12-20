@@ -55,3 +55,18 @@ Ngưỡng giảm dần chạy hai đường riêng. Ngưỡng AOTC do luật đ�
 चरणबद्ध समाप्ति दो अलग पट्टियों पर चलती है। AOTC सीमाएँ वैधानिक हैं और मुद्रास्फीति से जुड़ी नहीं: MAGI एकल 80,000–90,000 डॉलर, संयुक्त 160,000–180,000 डॉलर। LLC सीमाएँ मुद्रास्फीति-समायोजित हैं (2024: एकल 59,000–69,000, संयुक्त 118,000–138,000 डॉलर; वर्तमान Rev. Proc. से जाँचें)। तीन समन्वय नियम: योग्य व्यय कर-मुक्त सहायता (§§ 117, 127) से घटता है; वही व्यय कर-मुक्त 529/Coverdell वितरण का आधार नहीं बन सकता; और § 25A आधार § 221 छात्र-ऋण ब्याज जैसे अन्य लाभों से अलग रखा जाता है। AOTC का वापसी-योग्य भाग प्रति डॉलर सबसे मूल्यवान है, इसलिए आवंटन में पहले AOTC भरें। कैलिफ़ोर्निया § 25A का अनुसरण नहीं करता: राज्य शिक्षा क्रेडिट नहीं है और 529 वितरण पर राज्य छूट भी नहीं।
 
 > 来源口径：IRC § 25A(b)/(c) 文本、IRS Form 8863 与说明、Rev. Proc. 2023-34（2024 年 LLC 区间）。
+
+
+## 补译增量（2026-12-20 04:55轮）
+
+中文引导：本节只复述原文已有事实，补强韩、越、印等语种的核心摘要，不新增事实。原文要点：AOTC 每生每年最高 2,500 美元、40%（最高 1,000 美元）可退；LLC 每户每年最高 2,000 美元、全部不可退；AOTC 的 MAGI 相位单身 80,000–90,000 美元、合报 160,000–180,000 美元且不随通胀走；同一学生同一年只能选其一、申报走 Form 8863；加州不跟随第 25A 条、无对应州教育抵免。
+
+English summary: This section restates only facts already in the article above. The AOTC is capped at $2,500 per student per year, with 40% (up to $1,000) refundable; the LLC is capped at $2,000 per return and is entirely nonrefundable; the AOTC MAGI phaseout runs $80,000–$90,000 single and $160,000–$180,000 joint and is not inflation-indexed; a student claims only one of the two credits in a year, on Form 8863; and California does not conform to section 25A and has no corresponding state education credit.
+
+Resumen en español（初译待校）: Esta sección solo repite hechos ya presentes en el artículo. El AOTC tiene un máximo de 2.500 dólares por estudiante y año, con un 40% (hasta 1.000) reembolsable; el LLC tiene un máximo de 2.000 dólares por declaración y no es reembolsable; la salida gradual del AOTC por MAGI es de 80.000–90.000 dólares (soltero) y 160.000–180.000 (conjunto) y no se indexa por inflación; un estudiante solo reclama uno de los dos créditos en un año, en el Formulario 8863; y California no sigue la § 25A ni tiene un crédito estatal de educación correspondiente. (初译待校)
+
+한국어 요약（初译待校）: 이 절은 원문에 이미 있는 사실만 다시 적습니다. AOTC는 학생당 연 최대 2,500달러이며 40%(최대 1,000달러)가 환급 가능합니다. LLC는 신고당 최대 2,000달러이며 전액 비환급입니다. AOTC의 MAGI 단계적 소멸 구간은 단독 80,000–90,000달러, 합산 160,000–180,000달러이며 물가조정이 없습니다. 같은 학생은 한 해에 두 공제 중 하나만 선택하고 Form 8863로 신고합니다. 캘리포니아는 제25A조를 따르지 않으며 대응하는 주 교육 공제가 없습니다. (初译待校)
+
+Tóm tắt tiếng Việt（初译待校）: Phần này chỉ nhắc lại các sự kiện đã có trong bài. AOTC tối đa 2.500 đô la mỗi sinh viên mỗi năm, 40% (tối đa 1.000) được hoàn lại; LLC tối đa 2.000 đô la mỗi tờ khai và hoàn toàn không hoàn lại; khoảng giảm dần MAGI của AOTC là 80.000–90.000 đô la (độc thân) và 160.000–180.000 (khai chung), không điều chỉnh lạm phát; mỗi sinh viên mỗi năm chỉ chọn một trong hai tín dụng, khai trên Mẫu 8863; và California không theo Điều 25A, không có tín dụng giáo dục cấp bang tương ứng. (初译待校)
+
+हिन्दी सारांश（初译待校）: यह भाग केवल लेख में पहले से मौजूद तथ्यों को दोहराता है। AOTC प्रति छात्र प्रति वर्ष अधिकतम 2,500 डॉलर है, जिसका 40% (अधिकतम 1,000) वापसी योग्य है; LLC प्रति रिटर्न अधिकतम 2,000 डॉलर है और पूर्णतः अवापसीय है; AOTC की MAGI चरण-समाप्ति सीमा एकल 80,000–90,000 डॉलर और संयुक्त 160,000–180,000 डॉलर है और मुद्रास्फीति से जुड़ी नहीं है; एक छात्र एक वर्ष में दोनों में से केवल एक क्रेडिट ले सकता है, Form 8863 पर; और कैलिफ़ोर्निया धारा 25A का अनुसरण नहीं करता और कोई संगत राज्य शिक्षा क्रेडिट नहीं है। (初译待校)
