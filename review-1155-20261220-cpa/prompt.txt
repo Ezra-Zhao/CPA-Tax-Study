@@ -1,0 +1,14 @@
+You are an independent tax-law reviewer. Review these assertions from two draft articles about IRC section 6052 and two backfill summaries. For each, answer CONFIRMED or FLAG with a one-line reason. Do not invent law.
+
+C1: Section 6052(a): every employer who during a calendar year provides group-term life insurance on an employee's life under a policy carried directly or indirectly by the employer must make a return per the Secretary's forms/regulations, setting forth the cost and the employee's name and address, but only to the extent the cost is includible under section 79(a).
+C2: Section 6052(a) last sentence: inclusion is determined as if that employer were the only employer paying the employee in that form.
+C3: Section 6052(b): the employer must furnish a written statement showing the cost shown on the return to each named employee on or before January 31 of the following year.
+C4: Section 79(a) excludes the cost of the first $50,000 of employer-provided group-term life coverage; only excess coverage cost is includible.
+C5: Reg. 1.6052-1 places this return on Form W-2, and current W-2 instructions report the includible amount in Box 12 Code C.
+C6: Section 6052 sets no penalty of its own; filing failures fall under section 6721 and furnishing failures under section 6722, with section 6724 reasonable cause behind them.
+C7: Section 6052 was added by Pub. L. 88-272 sec. 204(c)(1) in 1964, applicable to insurance provided after Dec. 31, 1963; subsection (b) was amended by Pub. L. 99-514 in 1986.
+C8: Section 6052 sits in Subpart C, sections 6051-6053 (Information Regarding Wages Paid Employees).
+C9: Fictional arithmetic: 300 - 120 = 180; 480 - 80 = 400; coverage exactly $50,000 gives includible amount 0 on these stated facts.
+C10: Backfill 1 restates: section 1(g) kiddie tax, 2025 bands about $1,350 standard deduction slice, next $1,350 at child's rates, above $2,700 at parents' marginal rate; age under 19 or 19-23 full-time student whose earned income does not exceed half of own support; Form 8615 default, Form 8814 election only if income is solely interest/dividends/capital-gain distributions and (2025) more than $1,350 and less than $13,500; California does not simply mirror federal on Form 540/540NR.
+C11: Backfill 2 restates: section 6325(a) 30-day release certificate duty; section 7432(a) knowingly-or-negligently failure suit against the United States in district court; section 7432(b) actual direct economic damages plus costs only, no dollar cap; example 8,500+1,500=10,000 with $20,000 expected profits excluded; section 7433 tiered caps $100,000 negligence and $1,000,000 intentional/reckless; California Government Code section 7170 state tax lien system with FTB/CDTFA procedures.
+C12: Both new articles state California has no clause-by-clause counterpart to section 6052 and state wage reporting runs through the EDD on a separate track.
