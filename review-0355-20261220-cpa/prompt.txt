@@ -1,0 +1,10 @@
+You are an independent fact-checker. For each claim, answer CONFIRMED or FLAG with a one-line reason. Do not rewrite.
+C1 IRC 6704(a): a person who has or may have a duty to report under section 6047(d) and fails to keep records required by regulations under 6047(d) (data base for current or future reporting) pays a penalty for each calendar year of failure.
+C2 IRC 6047(d)(1): Secretary requires returns/reports by (A) employer maintaining or plan administrator (414(g)) of a plan from which designated distributions (3405(e)(1)) may be made, and (B) any person issuing such a contract; no report required where distributions to a person in a year aggregate less than $10.
+C3 IRC 6704(b)(1): penalty = $50 x number of individuals for that calendar year; (b)(2): maximum $50,000 per person per calendar year.
+C4 Arithmetic: 50x240=12,000; 50x1,100=55,000 capped at 50,000 (excess 5,000); cap reached at 1,000 individuals; 240-80=160, 50x160=8,000, reduction 4,000=80x50; headcount diff 860 but penalty diff 38,000.
+C5 IRC 6704(c) exceptions: (1) reasonable cause and not willful neglect; (2) failure attributable to a prior failure already penalized under 6704 where all reasonable efforts to correct were made; (3) failure attributable to a failure occurring before Jan 1, 1983, with all reasonable efforts to correct.
+C6 History: 6704 added by Pub. L. 97-248 sec. 334(c)(1) in 1982 (96 Stat. 627); Pub. L. 99-514 sec. 1848(e)(1) in 1986 changed the reference from 6047(e) to 6047(d).
+C7 IRC 6047(h)(3) cross-references section 6704 for failure to comply with subsection (d).
+C8 Backfill 7803 fictional case arithmetic: 9,200-6,000=3,200; 3,200-1,500=1,700; TAS acts under 7803(c)(2)(A)(i); 7803(a)(3)(C) is the right to pay no more than the correct amount of tax.
+C9 Backfill 1254 fictional case arithmetic: basis 400,000-45,000=355,000; gain 600,000-355,000=245,000; 1254 costs 90,000+30,000+45,000=165,000 ordinary under 1254(a)(1) lesser-of, remaining 80,000 via 1231; only basis-reducing depletion (45,000 of 70,000) counts.

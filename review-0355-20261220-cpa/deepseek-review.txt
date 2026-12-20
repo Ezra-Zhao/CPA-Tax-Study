@@ -1,0 +1,9 @@
+C1 CONFIRMED — matches IRC 6704(a): penalty per calendar year for failure to keep records required under 6047(d).
+C2 CONFIRMED — matches 6047(d)(1): (A) employer/plan administrator and (B) issuer of the contract; $10 de minimis exception.
+C3 CONFIRMED — matches 6704(b): $50 per individual per calendar year, $50,000 cap per person per calendar year.
+C4 CONFIRMED — all arithmetic checks out (12,000; 55,000 capped at 50,000; cap at 1,000; 160×50=8,000, reduction 4,000=80×50; 860 headcount diff vs 38,000 penalty diff).
+C5 CONFIRMED — matches 6704(c) reasonable cause, prior-failure, and pre-1983 exceptions.
+C6 CONFIRMED — Pub. L. 97-248 §334(c)(1) (1982) added 6704; Pub. L. 99-514 §1848(e)(1) (1986) changed 6047(e) to 6047(d).
+C7 CONFIRMED — 6047(h)(3) cross-references 6704 for failures under subsection (d).
+C8 CONFIRMED — arithmetic correct (3,200; 1,700); 7803(c)(2)(A)(i) is TAS authority; 7803(a)(3)(C) is the correct-amount right.
+C9 CONFIRMED — basis 355,000; gain 245,000; 1254 costs 165,000 ordinary (lesser-of), 80,000 via 1231; only the 45,000 basis-reducing depletion counts.
