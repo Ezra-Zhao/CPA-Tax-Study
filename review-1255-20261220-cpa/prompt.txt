@@ -1,0 +1,11 @@
+You are an independent tax-law fact-checker. For each claim reply CONFIRMED or FLAG with a one-line reason. Claims:
+C1. 26 USC 6050D is titled "Returns relating to energy grants and financing" and has only subsections (a) and (b), with no dollar threshold and no payee-statement subsection.
+C2. 6050D(a): every person who administers a Federal, State, or local program a principal purpose of which is to provide subsidized financing or grants for projects to conserve or produce energy must, to the extent required under regulations, file a return with the name and address of each taxpayer receiving financing or a grant and the aggregate amount received.
+C3. 6050D(b): "person" means the officer or employee having control of the program, or the person appropriately designated.
+C4. Reg. 1.6050D-1: return on Form 6497, or Form 1099-G for taxable grants (prescribed under both 6041 and 6050D); contents include recipient name, address, TIN, aggregate amount, and program name for financing/nontaxable grants.
+C5. Reg. 1.6050D-1 filing deadline: on or before the last day of February following the calendar year, March 31 if filed electronically.
+C6. 6050D was added by Pub. L. 96-223, title II, sec. 203(b)(1), April 2, 1980, 94 Stat. 259, effective for taxable years beginning after Dec 31, 1980 and only for financing/grants made after that date.
+C7. 6050D sets no penalty of its own; failures route to sections 6721/6722 with the 6724 reasonable-cause defense.
+C8. Section 367(b) with Reg. 1.367(b)-2 can require a US shareholder exchanging foreign stock in an otherwise tax-free 368 exchange to include the all earnings and profits amount as a deemed dividend.
+C9. Interest, dividends and capital gains are taxed to the beneficial owner; a nominee who receives an information return (1099-INT/DIV/B) for another must report and back out the amount and issue a matching return to the beneficial owner; sections 6721/6722 penalize failures.
+C10. Arithmetic: 12,000+8,500+4,500=25,000; 12,000+8,500=20,500; 25,000-20,500=4,500; Feb 28 to Mar 31 in a non-leap year is 31 days.

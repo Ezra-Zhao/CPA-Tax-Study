@@ -1,0 +1,10 @@
+C1. CONFIRMED — 26 USC 6050D is titled "Returns relating to energy grants and financing," contains only subsections (a) and (b), and has no dollar threshold or payee-statement subsection.
+C2. CONFIRMED — 6050D(a) requires the program administrator, to the extent required by regulations, to file returns showing each recipient's name and address and the aggregate amount of financing or grants.
+C3. CONFIRMED — 6050D(b) defines "person" as the officer or employee having control of the program or the person appropriately designated.
+C4. CONFIRMED — Reg. 1.6050D-1 prescribes Form 6497 (and Form 1099-G for taxable grants under both 6041 and 6050D), with recipient name, address, TIN, aggregate amount, and program name for financing/nontaxable grants.
+C5. CONFIRMED — Reg. 1.6050D-1 sets the deadline as the last day of February following the calendar year, with March 31 for electronic filing.
+C6. CONFIRMED — 6050D was added by Pub. L. 96-223, title II, sec. 203(b)(1), April 2, 1980, 94 Stat. 259, effective for taxable years beginning after Dec 31, 1980, and only for financing/grants made after that date.
+C7. CONFIRMED — 6050D contains no penalty provision of its own; failures fall under 6721/6722 with the 6724 reasonable-cause defense.
+C8. CONFIRMED — Section 367(b) and Reg. 1.367(b)-2 can require a US shareholder exchanging foreign stock in an otherwise tax-free 368 exchange to include the all earnings and profits amount as a deemed dividend.
+C9. CONFIRMED — Interest, dividends, and capital gains are taxed to the beneficial owner; a nominee receiving a 1099 for another must report and back out the amount and issue a matching return, with 6721/6722 penalties for failures.
+C10. CONFIRMED — The arithmetic checks out (25,000; 20,500; 4,500) and Feb 28 to Mar 31 in a non-leap year is 31 days.
