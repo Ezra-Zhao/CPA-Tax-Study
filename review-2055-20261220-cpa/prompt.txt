@@ -1,0 +1,13 @@
+You are an independent fact-checker for two Chinese study-note articles (each with English/Spanish/Korean/Vietnamese/Hindi versions) about 26 U.S.C. § 6050Z (Reports relating to long-term care premium statements). Judge each numbered claim CONFIRMED or FLAG with a one-line reason. Do not rewrite the articles.
+
+C1. §6050Z was added by Pub. L. 117-328, division T (SECURE 2.0 Act), § 334(d)(1), enacted Dec. 29, 2022, 136 Stat. 5371.
+C2. The (a) duty falls only on an issuer of certified long-term care insurance (as defined in §401(a)(39)(C)) who provided a long-term care premium statement wrt a purchaser pursuant to §401(a)(39)(E) for a calendar year; the return is due not later than February 1 of the succeeding calendar year.
+C3. The (a) return has six items: (1) issuer's name and TIN; (2) statement that the coverage is certified LTC insurance as defined in §401(a)(39)(C); (3) name of the owner; (4) identification of the covered individual and relationship to the owner; (5) premiums paid for the calendar year; (6) other information the Secretary may require.
+C4. The (b) statement shows only (1) name/address/phone of the issuer's information contact and (2) aggregate premiums and charges paid during the year under the contract covering the insured individual; it must be furnished on or before January 31 of the following year — one day before the (a) February 1 deadline.
+C5. Under (c), for contracts covering more than one insured, the return and statement identify only the portion of the premium properly allocable to that insured.
+C6. Under (d), if the individual requests before the close of the calendar year, the issuer must furnish the statement on request and at the same time furnish a copy to the Secretary.
+C7. §6050Z has no penalty of its own; it is listed in §6724(d), so failures run through §6721 (returns to IRS) and §6722 (statements to individuals), with reasonable cause under §6724(a).
+C8. Arithmetic: 2,400+3,600+5,000=11,000; 4,000+3,200=7,200; Jan 31 to Feb 1 is one day.
+C9. The IRS created Form 1099-LPS (Long-Term Care Premiums Paid Statement) for this reporting, referenced in a 2026 Federal Register information-collection notice at 91 Fed. Reg. 17836.
+C10. California has no subsection-by-subsection counterpart to §6050Z and no state version of Form 1099-LPS (articles state this only as an absence, with state treatment following California law separately).
+C11. The six language versions in each article are substantively consistent with the Chinese main text, and fictional examples are labeled fictional.
