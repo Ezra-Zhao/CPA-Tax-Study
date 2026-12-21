@@ -1,0 +1,8 @@
+You are an independent tax fact-checker. For each assertion reply CONFIRMED or FLAG with one-line reason. Assertions:
+C1 IRC 6151(a): tax shown on return payable at time/place fixed for filing, determined without regard to extension, without assessment or notice and demand.
+C2 IRC 6651(a)(2) failure-to-pay penalty is 0.5% per month, max 25%; 8000 x 0.5% = 40/month; 8000 x 25% = 2000.
+C3 IRC 6601 interest runs from day after payment due date; rate set with 6621 (federal short-term + 3).
+C4 IRC 6155(a) requires notice and demand after assessment; 6303 requires notice within 60 days after assessment; 6203 covers assessment recording.
+C5 IRC 6151(c) addresses tax payable in installments; estimated tax installments fall Apr/Jun/Sep/next Jan and 6654 underpayment penalty applies per period.
+C6 California estimated tax Form 540-ES installments follow 30/40/0/30 percentages; 12000 splits 3600/4800/0/3600 = 12000.
+C7 Cal. Rev. & Tax. Code 18567 automatic extension extends filing not payment.
