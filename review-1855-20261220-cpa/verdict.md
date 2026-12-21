@@ -1,0 +1,1 @@
+DeepSeek异模型审 C1-C7：C1/C3/C4/C5/C7 CONFIRMED；C2 FLAG部分成立已改稿（自雇400美元门主依据改为第6017条本体、第6012条为总闸门，中英已改）；C6 FLAG经一手源裁定审方误报驳回（第6501条(c)(3)原文 "the tax may be assessed at any time"，本文"评定期间永不启动、可随时评定"与条文一致）。改稿后终局 PASS。
