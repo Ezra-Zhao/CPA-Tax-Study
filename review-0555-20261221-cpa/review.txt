@@ -1,0 +1,11 @@
+C1: CONFIRMED - tracks 6108(a) text (annual statistics on operations of internal revenue laws, classifications, deductions, exemptions, credits, other pertinent facts).
+C2: CONFIRMED - Reg. 301.6108-1 provides the Commissioner prepares and publishes such statistics annually.
+C3: CONFIRMED - matches 6108(b) (special studies on written request, transcripts furnished, reasonable fee).
+C4: CONFIRMED - matches 6108(c) non-identification prohibition.
+C5: CONFIRMED - matches 6108(d) as added by TFA 2019 (NTA request, statistical support incl. validity/methodology review).
+C6: CONFIRMED - amendment and TFA addition citations align with the statute's historical notes.
+C7: CONFIRMED - no penalty in 6108 itself; taxpayer-identifying aggregate violates (c) and 6103 framework.
+C8: CONFIRMED - arithmetic checks out (6; 4,500; 100%).
+C9: CONFIRMED - 6673(a)(1) $25,000 cap, flat not percentage, stacks with 6662/6663, no prior deficiency procedure, 6702 $5,000 filing-stage penalty, $10,000 = 40% of cap, CA RTC 19179 separate.
+C10: FLAG - the parenthetical citation is wrong: nominee reporting is under Reg. 1.6045-1 / 1.6031 not applicable; nominee-backout and 1099-B to nominee are Reg. 1.6045-1(c)(3)(vi) (and 1.6031 for partnership interests), so citing "Reg. 1.6031" as the applicable reporting rule is inaccurate.
+VERDICT: FAIL
