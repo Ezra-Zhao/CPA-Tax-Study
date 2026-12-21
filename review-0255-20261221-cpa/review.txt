@@ -1,0 +1,13 @@
+C1: CONFIRMED - 6075(a) sets estate tax return due date at 9 months after decedent's death.
+C2: CONFIRMED - 6075(b)(1) sets gift tax return due April 15 following calendar year close.
+C3: CONFIRMED - 6075(b)(2) deems subtitle A extension also an extension for gift tax return.
+C4: CONFIRMED - 6075(b)(3) caps gift return at estate return time; Reg. 25.6075-1(b)(2) confirms no affirmative extension where estate date later, only a cap.
+C5: CONFIRMED - 6075 contains no penalty provision; section 6651 provides late-filing consequences.
+C6: CONFIRMED - Amendment history matches (1954 enactment; 1970 15→9 months; 1976 added (b)(2)-(3); 1981 annual April 15 rule for gifts after 1981; 2001 EGTRRA sec.542 temporary rewrite; 2010 sec.301(a) retroactive restoration).
+C7: CONFIRMED - Arithmetic checks: 2026-03-10 + 9 mo = 2026-12-10; Apr 15 to Oct 15 2026 = 183 days; 2026-05-05 + 9 mo = 2027-02-05, 69 days before 2027-04-15.
+C8: CONFIRMED - California has no state estate or gift tax and no counterpart deadline provision.
+C9: CONFIRMED - 45B elements (food/beverage, employer FICA on reported cash tips, excess over $5.15 reference, 7.65% on $2,000 = $153, Form 8846, section 38/39, no double deduction) and distinction from section 224 are accurate.
+C10: CONFIRMED - 108(b) attribute order, 1017 basis reduction, 1017(b)(2) liability floor, post-year effectiveness, 108(b)(5) election, Form 982 reporting are accurate.
+C11: CONFIRMED - 6075(a) runs date-to-date (same day of ninth month), not a flat 270-day count.
+C12: CONFIRMED - 6075 sets timing only; filing duty arises under 6018/6019 (Forms 706/709).
+VERDICT: PASS
