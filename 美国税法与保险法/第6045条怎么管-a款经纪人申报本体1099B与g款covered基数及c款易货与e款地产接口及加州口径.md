@@ -59,3 +59,19 @@ Aviso: Notas personales de estudio; no constituyen asesoría legal, fiscal ni m�
 Tuyên bố: Ghi chú học tập cá nhân, không phải tư vấn pháp lý, thuế hay y tế. (初译待校 / Bản dịch sơ bộ, chờ hiệu đính)
 
 अस्वीकरण: व्यक्तिगत अध्ययन नोट्स; यह कानूनी, कर या चिकित्सा सलाह नहीं है। (初译待校 / प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+## 补译增量（2026-12-21 04:55轮）
+
+本节为存量补译增量，只复述本篇原文已有事实，把核心结论再以韩语、越南语、印地语各作一段摘要，便于三语读者抓主线；原文内容不变。
+
+### 한국어（初译待校）
+
+제6045조 (a)항은 브로커가 고객 매각을 Form 1099-B로 IRS에 신고하게 하며, 2010년에 추가된 (g)항은 covered security에 대해 취득일·조정 기준가·장기/단기 구분까지 신고하게 합니다. 비지정 증권은 총수입만 신고할 수 있고 기준가는 납세자가 입증합니다. 물물교환소는 (c)항 틀, 부동산 결제는 (e)항에 따라 Form 1099-S로 신고합니다. 브로커의 오류·지연 벌칙은 제6721·6722조로 가고, 1099-B의 wash sale 표시는 같은 계좌 안만 잡으므로 계좌 간·IRA 내 wash sale은 납세자가 Form 8949에서 조정합니다(본칙 제1091조). 총수입은 이익이 아니며 이익은 총수입에서 기준가를 뺀 값입니다. 캘리포니아에는 별도의 주 1099-B가 없고 자본이익에 장기 우대세율이 없습니다.
+
+### Tiếng Việt（初译待校）
+
+Điều 6045(a) yêu cầu môi giới khai các giao dịch bán của khách hàng trên Form 1099-B, và khoản (g) bổ sung năm 2010 mở rộng sang giá vốn của covered securities: ngày mua, giá vốn đã điều chỉnh và tính chất dài/ngắn hạn. Chứng khoán không được bao phủ chỉ cần khai tổng tiền bán. Sàn đổi hàng khai theo khung khoản (c), quyết toán bất động sản theo khoản (e) trên Form 1099-S. Lỗi của môi giới đi theo đường phạt §§ 6721/6722; dấu wash sale trên 1099-B chỉ bắt trong cùng tài khoản, nên wash sale khác tài khoản hoặc trong IRA do người nộp thuế tự điều chỉnh trên Form 8949 (quy tắc gốc § 1091). Tổng tiền bán không phải là lãi: lãi bằng tổng tiền bán trừ giá vốn. California không có Form 1099-B riêng của bang và không có thuế suất ưu đãi dài hạn cho lãi vốn.
+
+### हिन्दी（初译待校）
+
+धारा 6045(a) ब्रोकर से ग्राहक-बिक्री की रिपोर्ट Form 1099-B पर माँगती है, और 2010 में जुड़ी उपधारा (g) covered securities के लिए अधिग्रहण-तिथि, समायोजित आधार और दीर्घ/अल्पकालिक स्वरूप भी जो़ड़ती है। गैर-covered प्रतिभूतियों में केवल सकल आय बताई जा सकती है। Barter exchange उपधारा (c) ढाँचे में और अचल संपत्ति निपटान उपधारा (e) के तहत Form 1099-S पर रिपोर्ट होता है। ब्रोकर की त्रुटियाँ §§ 6721/6722 दंड-पथों से जाती हैं; 1099-B का wash-sale चिह्न केवल उसी खाते को पकड़ता है, इसलिए खातों के बीच या IRA के wash sale करदाता Form 8949 पर स्वयं समायोजित करता है (मूल नियम § 1091)। सकल आय लाभ नहीं है — लाभ सकल आय ऋण आधार है। कैलिफ़ोर्निया का अलग 1099-B नहीं है और पूंजीगत लाभ पर दीर्घकालिक छूट नहीं है।
