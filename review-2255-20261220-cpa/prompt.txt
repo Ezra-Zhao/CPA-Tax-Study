@@ -1,0 +1,17 @@
+You are an independent tax-law fact reviewer. Review the following claims (C1-C14) drawn from two draft study articles about IRC section 6060 and two translation-supplement summaries. For each claim, answer CONFIRMED or FLAG with a one-line reason, based on the statute text of 26 U.S.C. 6060, 31 U.S.C. 3124, and general U.S. federal tax law. Do not rewrite the articles; only verdict per claim.
+
+Claims:
+C1. IRC 6060 is captioned "Information returns of tax return preparers" and contains only subsections (a), (b), (c).
+C2. 6060(a): any person who employs a tax return preparer at any time during a return period to prepare any return or claim for refund other than for such person must file a return setting forth the name, TIN, and place of work of each preparer employed at any time during the period.
+C3. 6060(a): an individual acting as a tax return preparer who is not the employee of another preparer is treated as his own employer.
+C4. 6060(a): the return is filed in the manner prescribed by the Secretary by regulations, on or before the first July 31 following the end of the return period.
+C5. 6060(b): in lieu of the (a) return, the Secretary may approve an alternative reporting method if he determines the necessary information is available to him from other sources.
+C6. 6060(c): "return period" means the 12-month period beginning on July 1 of each year.
+C7. History: 6060 was added by Pub. L. 94-455, title XII, sec. 1203(e), Oct. 4, 1976, 90 Stat. 1691.
+C8. History: Pub. L. 110-28, title VIII, sec. 8246(a)(2)(A), May 25, 2007, 121 Stat. 201, substituted "tax return preparer" for "income tax return preparer" in the catchline and subsection (a).
+C9. History: Pub. L. 113-295, div. A, title II, sec. 221(a)(109), Dec. 19, 2014, 128 Stat. 4053, amended subsection (c), removing the sentence that made the first return period Jan. 1, 1977-June 30, 1977.
+C10. The text of section 6060 contains no penalty schedule of its own; the articles do not import section 6695 figures as a 6060 penalty.
+C11. Arithmetic in drafts (fictional): 12 + 5 + 2 = 19 preparers listed; and 26 + 9 = 35 listed with 6 mid-period departures NOT subtracted because the test is employment at any time during the period.
+C12. Implementing regulation cited as Treas. Reg. section 1.6060-1 (reporting requirements for tax return preparers).
+C13. Supplement summary on 31 U.S.C. 3124(a): U.S. stocks and obligations are exempt from state taxation except (1) nondiscriminatory franchise or other nonproperty taxes on corporations and (2) estate and inheritance taxes; cases McCulloch v. Maryland (1819), Weston v. City Council of Charleston (1829), American Bank & Trust Co. v. Dallas County, 463 U.S. 855 (1983); California individuals use Schedule CA and FTB Publication 1001 lists qualifying U.S. obligation interest.
+C14. Supplement summary on worker classification: common-law control test; Rev. Rul. 87-41 twenty factors grouped into behavioral control, financial control, type of relationship; statutory employees under 3121(d)(3); statutory nonemployees under 3508; section 530 of the Revenue Act of 1978 relief takes priority over section 3509; section 3509 reduced rates are 1.5% income tax and 20% of employee FICA, doubled if information returns not filed, employer share never reduced; Form SS-8; Tax Court under 7436; California ABC test is a separate standard.
