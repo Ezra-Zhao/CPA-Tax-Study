@@ -1,0 +1,9 @@
+You are an independent tax fact-checker. For each assertion reply CONFIRMED or FLAG with one-line reason. Assertions:
+C1 IRC section 6019(a) imposes the gift tax return filing duty; the tax itself is imposed by section 2501 and taxable gifts computed under section 2503.
+C2 The section 2503(b) annual exclusion is 19,000 dollars per donee for both 2025 and 2026.
+C3 Section 2503(e) excludes tuition paid directly to an educational institution and medical care paid directly to the provider from gift treatment.
+C4 Form 709 is generally due April 15 of the year following the gift year under section 6075(b).
+C5 Under section 2513 split gifts, both spouses generally file Form 709 for the election year, and the election covers all gifts of that year.
+C6 Section 6501(c)(9) provides that the assessment period for a gift not adequately disclosed does not start until disclosure.
+C7 California currently imposes no state gift tax.
+C8 Fictional arithmetic: 50,000 minus 19,000 equals 31,000; split as 25,000 each minus 19,000 each equals 6,000 each, 12,000 total.
