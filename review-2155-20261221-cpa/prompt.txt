@@ -1,0 +1,7 @@
+You are an independent tax-accuracy reviewer from a different model family. Verify each numbered claim below against your knowledge of the cited primary sources. For each claim reply exactly: "C<n>: CONFIRMED" or "C<n>: FLAG - <specific reason>". Do not rewrite the articles. Claims:
+C1: IRC § 6657 imposes a penalty when a check or other commercial paper tendered in payment of tax is not duly paid; the penalty is 2% of the amount of the check.
+C2: Under IRC § 6657, if the amount of the check is less than $1,250, the penalty is $25 or the amount of the check, whichever is the lesser.
+C3: Arithmetic: $800 check under the small tier = $25; $20 check = $20; $20,000 check at 2% = $400; total $25+$20+$400 = $445. Correct.
+C4: Neighboring provisions: § 6601 is interest on underpayments, § 6621 sets the interest rate, § 6651 covers failure to file/pay, § 6656 covers failure to deposit. Correct as a map.
+C5: IRC § 41 case facts restated in a supplement: QRE components $300,000 wages + $60,000 supplies + 65% of $100,000 contract research ($65,000) = $425,000; contract research counts at 65% under § 41(b)(3); the case compares a $25,000 regular credit with a $31,500 alternative simplified credit.
+C6: IRC § 73(a) includes in the child's own gross income amounts received as compensation for services of the child; § 73(b) treats related parental expenditures as the child's; Lucas v. Earl, 281 U.S. 111 (1930), Holmes, J., is the assignment-of-income root case with the fruit-and-tree metaphor; § 1(g) kiddie tax targets unearned income.

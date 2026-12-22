@@ -1,0 +1,6 @@
+C1: CONFIRMED
+C2: CONFIRMED
+C3: CONFIRMED
+C4: CONFIRMED
+C5: FLAG - The stated arithmetic is internally consistent ($300,000 + $60,000 + $65,000 = $425,000) and the 65% contract-research inclusion under § 41(b)(3) is correct, but the "case" facts cannot be verified against any cited primary source, and the credit comparison ($25,000 regular vs. $31,500 ASC) is not checkable as stated; the claim also asserts a specific case comparison without identifying it.
+C6: CONFIRMED
