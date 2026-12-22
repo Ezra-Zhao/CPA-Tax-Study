@@ -1,0 +1,10 @@
+C1: CONFIRMED
+C2: CONFIRMED
+C3: CONFIRMED
+C4: CONFIRMED
+C5: CONFIRMED
+C6: CONFIRMED
+C7: CONFIRMED
+C8: CONFIRMED
+C9: CONFIRMED
+C10: FLAG - Form 990-C was made obsolete after 2005; exempt farmers' cooperatives now report on Form 990 or 990-EZ (and file Form 1120-C if taxable), so the claim that such cooperatives file Form 990-C annually is outdated.
