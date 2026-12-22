@@ -1,0 +1,12 @@
+You are an independent fact-checker. Verify each claim against 26 USC 7624 and the stated source articles. Answer each as CONFIRMED or FLAG with reason.
+C1: Sec 7624(a): a State/local law enforcement agency providing information to IRS that substantially contributes to recovery of federal taxes re illegal drug activities (or connected money laundering) may be reimbursed for investigation costs incl reasonable expenses, per diem, salary, overtime, capped at 10% of sum recovered.
+C2: Beneficiary is the agency, not individual informants; individuals use Sec 7623 whistleblower awards.
+C3: Fictional math: recovery 2,000,000 x10% = cap 200,000; costs 260,000 reimburse max 200,000, shortfall 60,000; costs 150,000 reimburse 150,000, unused cap 50,000.
+C4: Sec 7624(b): IRS maintains records of receipt of info, notifies agency when monies recovered, agency submits statement detailing investigative costs.
+C5: Sec 7624(b): multiple contributing agencies -> IRS equitably allocates costs, aggregate cap 10% of taxes recovered.
+C6: Fictional allocation illustration (pro rata, labeled fictional): A costs 150,000, B 100,000, total 250,000; A 60% -> 120,000, B 40% -> 80,000, sum 200,000 = cap. Arithmetic correct?
+C7: Sec 7624(c): no reimbursement under this section if agency already reimbursed under Federal/State forfeiture program or State revenue laws.
+C8: History: added Pub L 100-690 title VII sec 7602(a), Nov 18 1988, 102 Stat 4507; applicable to info first provided more than 90 days after Nov 18 1988.
+C9: Backfill 451: 451(b) AFS book-conformity gate (TCJA PL115-97 sec13221, special methods 453/460/475 excepted), 451(c) advance payment deferral max one year, (c)(4) excludes rent/insurance premiums, Reg 1.451-3 and 1.451-8; CA R&TC 17024.5 conformity date Jan 1 2015, CA did not follow TCJA 451(b)(c).
+C10: Backfill 103: 103(a) exclusion, 103(b) three carve-outs (nonqualified private activity 141-150, arbitrage 148, unregistered 149(a)), interest only, qualified PAB interest AMT preference 57(a)(5); CA R&TC 17131 et seq only CA bonds, out-of-state muni interest add-back, Schedule B line 8 / Schedule CA, links 265/57/86.
+C11: Both new articles have 12 language sections (2 parts x 6 languages), fictional examples labeled fictional, CA noted separately, disclaimer present.
