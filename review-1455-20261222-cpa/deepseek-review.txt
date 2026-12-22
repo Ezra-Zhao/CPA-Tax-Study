@@ -1,0 +1,10 @@
+C1: CONFIRMED
+C2: CONFIRMED
+C3: CONFIRMED
+C4: FLAG - The National Taxpayer Advocate reports directly to the Commissioner only in certain respects; the statute (7803(c)(1)(B)) provides the NTA reports directly to the Commissioner but also requires reporting to Congress, and appointment is by the Secretary after consultation with the Commissioner and the Oversight Board — however, the NTA is not to be supervised/controlled by the Commissioner; the "reports directly to the Commissioner" wording is inaccurate because the NTA reports directly to Congress and is independent of the Commissioner.
+C5: CONFIRMED
+C6: CONFIRMED
+C7: CONFIRMED
+C8: FLAG - Cannot be verified from the Tax Code; this is a claim about the structure of two external articles not provided for review.
+C9: CONFIRMED
+C10: FLAG - Section 7431 allows the lesser of $1,000 per act or actual damages (not the greater), plus punitive damages only for willful, not grossly negligent, conduct.
