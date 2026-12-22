@@ -57,3 +57,13 @@ Con là người phụ thuộc khi tự khai thuế sẽ tính khấu trừ tiê
 आश्रित बच्चा अपनी return दाखिल करे तो standard deduction § 63(c)(5) के सूत्र से बनता है: 1,350 डॉलर या earned income + 450 डॉलर में से बड़ा, पर सामान्य standard deduction (2025 में single हेतु 15,750 डॉलर) की सीमा तक। § 6012(a)(1) का दाखिल-कर्तव्य और IRS Publication 501 की आश्रित तालिकाएँ इसी सूत्र से निकलती हैं। केवल वेतन हो और आय उस सीमा के भीतर हो तो सामान्यतः दाखिल आवश्यक नहीं — पर withholding हुआ हो तो refund का एकमात्र रास्ता दाखिल करना है। Unearned income की अपनी रेखा है: 1,350 डॉलर (2025) से अधिक हो तो दाखिल करना होगा; मिश्रित आय Publication 501 worksheet से। Self-employment अलग रेखा है: 400 डॉलर या अधिक net self-employment आय पर standard deduction निरपेक्ष दाखिल व self-employment tax लगता है। California अपने आश्रित thresholds और deduction FTB Form 540 booklet में अलग से प्रकाशित करता है। काल्पनिक उदाहरण: 6,000 डॉलर ग्रीष्म वेतन पर आश्रित standard deduction 6,450 डॉलर, करयोग्य आय शून्य, और गलती से कटा संघीय कर Form 1040 से पूरा वापस।
 
 > 声明：个人学习笔记，不构成法律、税务或医疗建议。 / Disclaimer: Personal study notes only; not legal, tax, or medical advice.
+
+## 补译增量（2026-12-22 00:55轮）
+
+中文引导：本节只把原文已有核心事实再用韩、越、印三语各复述一遍，不新增断言——第 3402 条 (n) 款 EXEMPT 双条件与次年 2 月 15 日重签、FICA 7.65% 不免、第 63 条 (c)(5) 从属人标准扣除公式（1,350 美元与劳动收入加 450 美元取大、封顶一般标准扣除）、自雇净收入 400 美元另线申报。
+
+한국어（초译待校）：원문의 핵심만 다시 적는다. W-4의 EXEMPT는 제3402조 (n)항의 이중 조건(전년도 연방 소득세 부담 0, 올해도 0 예상)을 모두 채울 때만 가능하고 매년 다음 해 2월 15일까지 새로 주장해야 하며, FICA 7.65%는 면제되지 않는다. 종속자의 표준공제는 제63조 (c)(5) 공식으로 1,350달러와 근로소득＋450달러 중 큰 금액을 취하되 일반 표준공제를 넘지 않는다. 자영업 순소득 400달러 이상은 별도 선으로 신고와 자영업세가 붙는다.
+
+Tiếng Việt（初译待校）：Chỉ lặp lại các điểm đã có trong bài gốc. EXEMPT trên W-4 theo điều 3402(n) cần đủ hai điều kiện — năm trước không có thuế thu nhập liên bang và năm nay dự kiến cũng không — phải khai lại trước 15 tháng 2 năm sau, và không miễn FICA 7,65%. Khấu trừ tiêu chuẩn của người phụ thuộc theo công thức điều 63(c)(5): lấy số lớn hơn giữa 1.350 đô la và thu nhập lao động cộng 450 đô la, trần là khấu trừ tiêu chuẩn thông thường. Thu nhập tự doanh ròng từ 400 đô la trở lên đi tuyến riêng: vẫn phải khai và đóng thuế tự doanh.
+
+हिन्दी（初译待校）：केवल मूल लेख के तथ्यों की पुनरावृत्ति। W-4 पर EXEMPT धारा 3402(n) की दोहरी शर्तों पर मिलता है — पिछले वर्ष कोई संघीय आयकर दायित्व नहीं और इस वर्ष भी अपेक्षित नहीं — इसे अगले वर्ष 15 फ़रवरी तक फिर से माँगना होता है, और FICA 7.65% इससे मुक्त नहीं होता। आश्रित का standard deduction § 63(c)(5) सूत्र से बनता है: $1,350 या earned income + $450 में से बड़ा, सामान्य standard deduction की सीमा तक। $400 या अधिक net self-employment आय अलग रेखा है — दाखिल व self-employment tax लगता है।
