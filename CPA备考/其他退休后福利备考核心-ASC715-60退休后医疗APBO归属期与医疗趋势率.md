@@ -361,3 +361,19 @@ Este artículo es solo una nota de estudio personal y no constituye asesoramient
 Bài viết này chỉ là ghi chú học tập cá nhân, không cấu thành tư vấn thuế, tài chính hay kiểm toán. (Bản dịch sơ bộ, chờ hiệu đính)
 
 यह लेख केवल एक व्यक्तिगत अध्ययन नोट है और कर, वित्तीय या लेखापरीक्षा सलाह नहीं है। (प्रारंभिक अनुवाद, मूल-भाषी समीक्षा लंबित)
+
+
+---
+
+## 补译增量（2026-12-22 19:55轮）
+
+> 本节为存量补译：以下韩语、越南语、印地语摘要只复述本篇原文已有事实，不新增事实（初译待校）。
+
+### 한국어（初译待校）
+OPEB는 연금 외 퇴직 후 의료 등을 말하며 ASC 715-60이 규율한다. 측정 대상은 서면 약정뿐 아니라 관행으로 형성된 묵시적 약속까지 포함하는 실질 계획이다. EPBO는 귀속 여부와 관계없이 예상되는 전체 퇴직 후 급부의 보험수리적 현재가치이고, APBO는 측정일까지의 근무에 귀속된 부분이다. 대차대조표의 적립 상태는 APBO로 계산하고 EPBO 자체는 표에 올리지 않는데, 이는 연금 PBO와 가장 헷갈리는 지점이다. 귀속은 급부-근무연수 접근법으로 귀속 기간에 배분한다. 출처는 ASC 715-60, 공시는 ASC 715-20, 표시는 ASU 2017-07이다.
+
+### Tiếng Việt（初译待校）
+OPEB là phúc lợi sau nghỉ hưu ngoài lương hưu, chủ yếu là y tế sau nghỉ hưu, do ASC 715-60 điều chỉnh. Đối tượng đo lường là kế hoạch thực chất, gồm cả cam kết ngầm hình thành từ thông lệ lâu dài. EPBO là giá trị hiện tại tính toán bảo hiểm của toàn bộ phúc lợi dự kiến, bất kể đã thuộc quyền hay chưa; APBO là phần đã thuộc về dịch vụ tính đến ngày đo. Tình trạng tài trợ trên bảng cân đối dùng APBO, còn EPBO không lên bảng—đây là điểm dễ nhầm nhất với PBO của lương hưu. Phân bổ theo phương pháp năm dịch vụ hưởng phúc lợi. Nguồn: ASC 715-60; thuyết minh ASC 715-20; trình bày ASU 2017-07.
+
+### हिन्दी（初译待校）
+OPEB सेवानिवृत्ति-पश्चात पेंशन-इतर लाभ हैं, मुख्यतः सेवानिवृत्ति-पश्चात चिकित्सा, जिन्हें ASC 715-60 नियंत्रित करता है। मापन का विषय वास्तविक योजना है—लिखित शर्तों के साथ दीर्घकालिक व्यवहार से बनी अंतर्निहित प्रतिबद्धता भी। EPBO सभी अपेक्षित लाभों का बीमांकिक वर्तमान मूल्य है, चाहे अर्जित हों या नहीं; APBO वह भाग है जो मापन तिथि तक की सेवा से अर्जित है। बैलेंस शीट की वित्तपोषण स्थिति APBO से बनती है, EPBO स्वयं तालिका में नहीं आता—यही पेंशन PBO से सबसे भ्रमपूर्ण अंतर है। आरोपण लाभ-सेवा-वर्ष पद्धति से होता है। स्रोत: ASC 715-60; प्रकटीकरण ASC 715-20; प्रस्तुति ASU 2017-07।
