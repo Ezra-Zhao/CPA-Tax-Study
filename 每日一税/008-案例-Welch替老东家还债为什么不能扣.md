@@ -77,3 +77,21 @@ Welch v. Helvering, 290 U.S. 111 (1933). Thomas Welch, E. L. Welch Company क�
 - 稿件未做修改。
 - X 版权重：262（规格硬顶 270，距平台上限 280 余量 18），固定披露句逐字未动。
 - 定稿结论：通过（OVH 跨模型交叉审＋一手来源人工复核，2026-10-27）。
+
+---
+
+## 补译增量（2026-12-23 22:55轮）
+
+以下为原文核心事实的韩／越／印三语摘要补译，只复述原文已有内容（初译待校）：Welch v. Helvering, 290 U.S. 111 (1933)，Cardozo 法官执笔；Welch 五年替已破产老东家自愿偿还已免除债务合计 $47,207.86，主张按经营费用扣除；最高法院认为 §162(a) 的 necessary（恰当且有帮助）可以假定成立，但 ordinary（同行通常会这样花）不成立——无法律义务自愿替他人还旧债「在很高程度上 extraordinary」，且为名声与商誉花的钱属资本性支出，不能当年扣除。
+
+### 한국어 (초역, 교정 대기)
+
+Welch v. Helvering, 290 U.S. 111 (1933), Cardozo 대법관 집필. Welch는 파산한 옛 회사의 법적으로 면제된 채무를 5년간 자발적으로 대신 갚았고, 그 합계는 $47,207.86이었으며, 이를 사업비로 공제하려 했습니다. 연방대법원은 §162(a)의 necessary(적절하고 도움이 됨)는 추정할 수 있지만 ordinary(같은 업계에서 통상적으로 하는 지출)는 성립하지 않는다고 보았습니다. 법적 의무 없이 남의 면제된 빚을 갚는 일은 「고도로 비일상적(in a high degree extraordinary)」이고, 명성과 영업권을 위해 쓴 돈은 자본적 지출이라 해당 연도에 공제할 수 없습니다. *정보 제공용이며 세무 조언이 아닙니다.*
+
+### Tiếng Việt (bản dịch sơ bộ, chờ hiệu đính)
+
+Welch v. Helvering, 290 U.S. 111 (1933), do thẩm phán Cardozo chấp bút. Welch tự nguyện trả thay các khoản nợ đã được giải trừ của công ty cũ đã phá sản trong năm năm, tổng cộng $47.207,86, và khai khấu trừ như chi phí kinh doanh. Tòa án Tối cao cho rằng yếu tố necessary (thích đáng và hữu ích) theo Điều 162(a) có thể được giả định, nhưng ordinary (chi tiêu mà người cùng ngành thường làm) thì không đạt: trả nợ đã giải trừ của người khác khi không có nghĩa vụ pháp lý là "phi thường ở mức độ cao" (in a high degree extraordinary), và tiền chi cho danh tiếng cùng lợi thế thương mại là chi phí vốn, không được khấu trừ trong năm. *Chỉ là thông tin, không phải tư vấn thuế.*
+
+### हिन्दी (प्रारंभिक अनुवाद, समीक्षा लंबित)
+
+Welch v. Helvering, 290 U.S. 111 (1933), न्यायमूर्ति Cardozo द्वारा लिखित। Welch ने दिवालिया पुरानी कंपनी के कानूनी रूप से मुक्त ऋण पाँच वर्षों में स्वेच्छा से चुकाए, कुल $47,207.86, और उन्हें व्यावसायिक व्यय के रूप में घटाना चाहा। सर्वोच्च न्यायालय ने माना कि धारा 162(a) का necessary (उचित और सहायक) माना जा सकता है, परंतु ordinary (उसी क्षेत्र में साधारणतः किया जाने वाला ख़र्च) पूरा नहीं होता: बिना कानूनी बाध्यता के किसी और के मुक्त ऋण चुकाना "अत्यधिक असाधारण" (in a high degree extraordinary) है, और प्रतिष्ठा व साख पर ख़र्च पूंजीगत व्यय है, उसी वर्ष नहीं घटाया जा सकता। *केवल जानकारी हेतु; कर सलाह नहीं।*
