@@ -65,3 +65,16 @@ Nếu cả hai vợ chồng cùng sở hữu và cùng tham gia thực chất (�
 ---
 
 *声明：本文为个人学习笔记，不构成法律、税务或医疗建议。*
+
+## 补译增量（2026-12-29 16:55轮）
+
+本节为补译增量，只复述原文已有事实：配偶在自家经营性生意当员工时无 FICA 豁免，雇主与雇员两份照付（2026 年社保各 6.2%、工资基数上限 184,500 美元，医保各 1.45% 无上限），唯一联邦豁免是 FUTA（§3306(c)(5)）；工资扣除须过 §162 的真实服务与合理报酬；夫妻双方都实质参与时可走 §761(f) 合格合资（QJV），但以 LLC 等州法实体名义经营的生意不适用 QJV、加州夫妻先看 Rev. Proc. 2002-69；加州口径为 CUIC §631 下无 UI、ETT、SDI，但 PIT 预扣与申报照旧。
+
+### 한국어 (初译待校)
+핵심 요약: 배우자가 자가 사업체 직원인 경우 FICA 면제는 없으며 고용주·근로자 양쪽 분담분을 모두 냅니다(2026년 사회보장 각 6.2%, 임금상한 184,500달러, 메디케어 각 1.45% 무상한). 유일한 연방 면제는 FUTA(제3306(c)(5)조)입니다. 임금 공제는 제162조의 실제 서비스와 합리적 보수를 통과해야 합니다. 부부 모두 실질 참여하면 제761(f)조 적격합작사업(QJV)을 쓸 수 있으나, LLC 등 주법 실체 명의 사업에는 QJV가 적용되지 않고 캘리포니아 부부는 Rev. Proc. 2002-69를 먼저 봅니다. 캘리포니아는 CUIC 제631조상 UI·ETT·SDI가 없지만 PIT 원천징수와 신고는 그대로입니다.
+
+### Tiếng Việt (初译待校)
+Tóm tắt cốt lõi: vợ/chồng làm nhân viên trong doanh nghiệp của gia đình không được miễn FICA; cả hai phần của chủ và nhân viên đều phải đóng (năm 2026: An sinh xã hội 6,2% mỗi bên, trần lương 184.500 đô la; Medicare 1,45% mỗi bên, không trần). Miễn trừ liên bang duy nhất là FUTA (§3306(c)(5)). Khấu trừ tiền lương phải qua §162 về dịch vụ thật và thù lao hợp lý. Nếu cả hai vợ chồng cùng tham gia thực chất, có thể dùng liên doanh đủ điều kiện §761(f) (QJV), nhưng doanh nghiệp mang tên thực thể luật bang như LLC thì không áp dụng QJV, và cặp vợ chồng California phải xem Rev. Proc. 2002-69 trước. California: theo CUIC §631 không có UI, ETT, SDI, nhưng khấu trừ và báo cáo PIT vẫn giữ nguyên.
+
+### हिन्दी (初译待校)
+मुख्य सारांश: परिवार के व्यवसाय में कर्मचारी जीवनसाथी को कोई FICA छूट नहीं है; नियोक्ता और कर्मचारी दोनों हिस्से देय हैं (2026 में सामाजिक सुरक्षा प्रत्येक 6.2%, मज़दूरी-आधार सीमा 184,500 डॉलर; Medicare प्रत्येक 1.45%, बिना सीमा)। एकमात्र संघीय छूट FUTA है (§3306(c)(5))। वेतन-कटौती को §162 की वास्तविक सेवा और उचित पारिश्रमिक परीक्षा पास करनी होगी। यदि दोनों जीवनसाथी material रूप से भाग लेते हैं तो §761(f) qualified joint venture (QJV) संभव है, परंतु LLC जैसी राज्य-विधि इकाई के नाम पर चलने वाले व्यवसाय पर QJV लागू नहीं होता, और कैलिफ़ोर्निया के दंपति पहले Rev. Proc. 2002-69 देखें। कैलिफ़ोर्निया में CUIC §631 के तहत UI, ETT, SDI नहीं हैं, किंतु PIT withholding और रिपोर्टिंग बनी रहती है।
