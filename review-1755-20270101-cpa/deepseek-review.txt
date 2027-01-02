@@ -1,0 +1,12 @@
+C1: CONFIRMED
+C2: CONFIRMED
+C3: CONFIRMED
+C4: CONFIRMED
+C5: CONFIRMED
+C6: CONFIRMED
+C7: CONFIRMED
+C8: CONFIRMED
+C9: CONFIRMED
+C10: CONFIRMED
+B1: CONFIRMED
+B2: FLAG - Under section 104(a)(2) and the flush language added by the Small Business Job Protection Act of 1996, punitive damages are taxable only if the punitive damages are not for "a case involving physical injury or physical sickness"; here the 40,000 punitive damages arise from the same case involving documented bodily injury, so they are excludable, not fully taxable (totals would be 220,000 excluded, 20,000 taxable).
