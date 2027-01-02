@@ -57,3 +57,30 @@ Hernandez 案管的是「全额对价」的极端情形。日常更常见的是�
 - 审稿结果：A1–A7 全部 CORRECT，总评 PASS（案名引证 490 U.S. 680 (1989) 与判决日 1989-06-05、1972 年价目 $625／$4,250 与账户卡／退款／禁免费等外部特征、对价交换与第 170 条无宗教豁免、第 6115 条 $75 披露门槛、Pub 1771 的 $100／$40／$60 官方示例、American Bar Endowment 双重要件、第 6714 条 $10／$5,000 罚金，逐项对上判决原文、法典条文与 IRS 公开材料）。
 - 稿件修改：审稿无问题项；X 版权重在写稿后由 287 压至 268（删去 X 版中 100 小时价目一句铺陈，核心数字 $625 与披露句未动，完整版保留全部价目）。
 - 定稿结论：通过（Gemini 跨模型独立审＋判决原文／法典／IRS 一手来源人工复核，2026-12-15）。
+
+
+---
+
+## 补译增量（2027-01-01 18:55轮·五语摘要）
+
+本节为存量补译增量：只把本篇已有核心事实用 English、Español、한국어、Tiếng Việt、हिन्दी 再摘要一遍，推进六语齐套，不新增事实、不改原文。核心坐标：Hernandez v. Commissioner, 490 U.S. 680 (1989)——按固定价目购买宗教课程属对价交换、非 § 170 捐赠；IRC § 6115（对价付款超 $75 的书面披露）；American Bar Endowment, 477 U.S. 105 (1986) 双重要件；IRS Publication 1771 示例 $100－$40＝$60；IRC § 6714 罚金每笔 $10、每场最高 $5,000。
+
+### English
+
+Paying a church by a fixed price list is not a charitable gift: in Hernandez v. Commissioner, 490 U.S. 680 (1989), the Supreme Court held that fixed-price payments for Scientology auditing and training were quid pro quo purchases, not a "contribution or gift" under section 170 — the external features controlled (set prices, no free sessions, account cards, refunds for unused services), and section 170 gives religious payments no special exemption. For mixed payments, the excess over fair value is deductible only if it also reflects donative intent (American Bar Endowment, 477 U.S. 105 (1986)). Under section 6115, a quid pro quo contribution over $75 triggers the charity's written disclosure duty; the IRS Publication 1771 example allows at most $60 of a $100 ticket with a $40 value. (初译待校)
+
+### Español (初译待校)
+
+Pagar a una iglesia según una tarifa fija no es una donación: en Hernandez v. Commissioner, 490 U.S. 680 (1989), la Corte Suprema decidió que los pagos a precio fijo por cursos de la Cienciología eran compras con contraprestación, no una «contribución o regalo» del § 170; mandan los rasgos externos (precios fijos, nada gratis, tarjetas de cuenta, reembolsos) y no hay exención especial para pagos religiosos. El exceso sobre el valor justo solo se deduce si además hay intención donativa (American Bar Endowment, 477 U.S. 105 (1986)). El § 6115 impone a la organización un deber de revelación escrita cuando el pago con contraprestación supera los $75. (初译待校)
+
+### 한국어 (初译待校)
+
+교회에 정가표대로 낸 돈은 기부금이 아닙니다. Hernandez v. Commissioner, 490 U.S. 680 (1989)에서 대법원은 사이언톨로지 과정에 대한 고정가격 지급이 § 170의 '기여 또는 증여'가 아니라 대가 교환이라고 판시했습니다. 고정 가격, 무료 제공 금지, 계정 카드, 환불 같은 외부 특징이 기준이며 종교 지급에 대한 특별 면제는 없습니다. 공정가치 초과분은 기부 의사까지 있을 때만 공제됩니다(American Bar Endowment, 477 U.S. 105 (1986)). 대가성 지급이 $75를 넘으면 § 6115에 따라 단체의 서면 고지 의무가 생깁니다. (初译待校)
+
+### Tiếng Việt (初译待校)
+
+Trả tiền cho nhà thờ theo bảng giá cố định không phải là khoản tặng: trong Hernandez v. Commissioner, 490 U.S. 680 (1989), Tòa Tối cao phán quyết các khoản trả giá cố định cho các khóa học của Scientology là mua bán có đối giá, không phải "đóng góp hay tặng cho" theo § 170; các đặc điểm bên ngoài quyết định (giá cố định, không miễn phí, thẻ tài khoản, hoàn tiền) và khoản trả cho tôn giáo không có miễn trừ đặc biệt. Phần vượt giá trị hợp lý chỉ được khấu trừ nếu kèm ý định hiến tặng (American Bar Endowment, 477 U.S. 105 (1986)). § 6115 đặt lên tổ chức nghĩa vụ tiết lộ bằng văn bản khi khoản trả có đối giá vượt $75. (初译待校)
+
+### हिन्दी (初译待校)
+
+चर्च को निश्चित मूल्य-सूची से किया भुगतान दान नहीं है: Hernandez v. Commissioner, 490 U.S. 680 (1989) में सर्वोच्च न्यायालय ने कहा कि साइंटोलॉजी पाठ्यक्रमों के निश्चित-मूल्य भुगतान प्रतिफल-विनिमय थे, § 170 की "contribution or gift" नहीं; बाहरी लक्षण निर्णायक हैं (निश्चित मूल्य, मुफ़्त सेवा नहीं, खाता-कार्ड, वापसी) और धार्मिक भुगतानों को कोई विशेष छूट नहीं। उचित मूल्य से अधिक भाग तभी कटौती योग्य है जब दान-भावना भी हो (American Bar Endowment, 477 U.S. 105 (1986))। प्रतिफल-युक्त भुगतान $75 से अधिक हो तो § 6115 संगठन पर लिखित प्रकटीकरण का कर्तव्य डालता है। (初译待校)
